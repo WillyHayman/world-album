@@ -1,0 +1,331 @@
+{
+  "gsi": {
+    "url": "https://www.gsi.go.jp/kihonjohochousa/pressrelease20230228.html",
+    "publisher": "Geospatial Information Authority of Japan (in Japanese)",
+    "kind": "primary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "npr-islands": {
+    "url": "https://www.npr.org/2023/02/17/1157546403/japan-islands-double-geographers",
+    "publisher": "NPR",
+    "kind": "secondary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "nippon-1964": {
+    "url": "https://www.nippon.com/en/articles/-/17166",
+    "publisher": "Nippon.com",
+    "kind": "secondary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "jt-shinkansen": {
+    "url": "https://www.japantimes.co.jp/news/2004/10/02/business/tokaido-shinkansen-line-fetes-40-years",
+    "publisher": "The Japan Times",
+    "kind": "secondary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "fortune-hotel": {
+    "url": "https://fortune.com/2016/01/26/oldest-hotel-keiunkan/",
+    "publisher": "Fortune",
+    "kind": "secondary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "atlas-hotel": {
+    "url": "https://www.atlasobscura.com/places/nishiyama-onsen-keiunkan",
+    "publisher": "Atlas Obscura",
+    "kind": "secondary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "nintendo-careers": {
+    "url": "https://careers.nintendo.com/our-history/",
+    "publisher": "Nintendo of America",
+    "kind": "primary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "nintendo-history": {
+    "url": "https://www.nintendo.co.jp/corporate/en/history/index.html",
+    "publisher": "Nintendo",
+    "kind": "primary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "nippon-dk": {
+    "url": "https://www.nippon.com/en/articles/-/19251",
+    "publisher": "Nippon.com",
+    "kind": "secondary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "history-dk": {
+    "url": "https://www.history.com/articles/super-mario-history-nintendo-donkey-kong-facts",
+    "publisher": "History",
+    "kind": "secondary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "mit-kana": {
+    "url": "https://ocw.mit.edu/resources/res-21g-01-kana-spring-2010",
+    "publisher": "MIT OpenCourseWare",
+    "kind": "secondary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "caul-kana": {
+    "url": "https://oercollective.caul.edu.au/japanese/?p=306",
+    "publisher": "CAUL OER Collective",
+    "kind": "secondary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "heise-kanji": {
+    "url": "https://heise.de/-11273386",
+    "publisher": "Heise",
+    "kind": "secondary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "x0213": {
+    "url": "https://www.x0213.org/joyo-kanji-code/index.en.html",
+    "publisher": "Project X0213",
+    "kind": "secondary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "mw-emoji": {
+    "url": "https://www.merriam-webster.com/dictionary/emoji",
+    "publisher": "Merriam-Webster",
+    "kind": "primary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "scifri-emoji": {
+    "url": "https://www.sciencefriday.com/articles/the-origin-of-the-word-emoji/",
+    "publisher": "Science Friday",
+    "kind": "secondary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "mofa-flag": {
+    "url": "https://overseas.mofa.go.kr/no-en/brd/m_21237/view.do?seq=13",
+    "publisher": "Ministry of Foreign Affairs, Republic of Korea",
+    "kind": "primary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "unesco-kimjang": {
+    "url": "https://ich.unesco.org/en/RL/00881",
+    "publisher": "UNESCO",
+    "kind": "primary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "aj-age": {
+    "url": "https://www.aljazeera.com/news/2023/6/28/s-koreans-become-younger-after-age-counting-method-changed",
+    "publisher": "Al Jazeera",
+    "kind": "secondary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "vne-age": {
+    "url": "https://e.vnexpress.net/news/world/south-koreans-become-a-year-or-two-younger-as-traditional-way-of-counting-age-scrapped-4622670.html",
+    "publisher": "VnExpress",
+    "kind": "secondary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "samsung-heritage": {
+    "url": "https://www.samsung.com/africa_en/about-us/brand-identity/heritage/",
+    "publisher": "Samsung",
+    "kind": "primary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "ebsco-samsung": {
+    "url": "https://ebsco.com/research-starters/business-and-management/samsung",
+    "publisher": "EBSCO Research Starters",
+    "kind": "secondary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "gsm-samsung": {
+    "url": "https://m.gsmarena.com/from_seafood_trader_to_global_technology_powerhouse__a_glimpse_at_samsungs_history-news-13375.php",
+    "publisher": "GSMArena",
+    "kind": "secondary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "hangeul-museum": {
+    "url": "https://www.hangeul.go.kr/lang/en/html/education/Hangeul.do",
+    "publisher": "National Hangeul Museum",
+    "kind": "primary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "unesco-hangul": {
+    "url": "https://media.unesco.org/sites/default/files/webform/mow001/republic_of_korea_hunmin_chongum.pdf",
+    "publisher": "UNESCO Memory of the World nomination",
+    "kind": "primary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "kt-haerye": {
+    "url": "https://www.koreatimes.co.kr/opinion/20261013/guarding-heritage-hunminjeongeum-haerye",
+    "publisher": "The Korea Times",
+    "kind": "secondary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "mofa-holidays": {
+    "url": "https://overseas.mofa.go.kr/us-atlanta-en/wpge/m_4843/contents.do",
+    "publisher": "Ministry of Foreign Affairs, Republic of Korea",
+    "kind": "primary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "khs-palace": {
+    "url": "https://royal.khs.go.kr/ENG/contents/E101010000.do",
+    "publisher": "Korea Heritage Service",
+    "kind": "primary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "khs-tickets": {
+    "url": "https://royal.khs.go.kr/ENG/contents/E701000000.do",
+    "publisher": "Korea Heritage Service",
+    "kind": "primary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "ethnologue-ng": {
+    "url": "https://www.ethnologue.com/country/NG",
+    "publisher": "Ethnologue",
+    "kind": "primary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "nairametrics-pop": {
+    "url": "https://nairametrics.com/2026/07/11/top-10-most-populous-countries-in-africa-in-2026/",
+    "publisher": "Nairametrics, citing the UN",
+    "kind": "secondary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "statista-pop": {
+    "url": "https://statista.com/statistics/1122838",
+    "publisher": "Statista",
+    "kind": "secondary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "blackpast-abuja": {
+    "url": "https://www.blackpast.org/gah/abuja-nigeria-1991",
+    "publisher": "BlackPast",
+    "kind": "secondary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "archivi-abuja": {
+    "url": "https://archivi.ng/the-archivist/stories/issue-5/nigeria-moved-capital-lagos-to-abuja",
+    "publisher": "Archivi.ng",
+    "kind": "secondary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "aj-flag": {
+    "url": "https://www.aljazeera.com/program/my-nigeria/2015/9/3/i-remember-the-day-i-designed-the-nigerian/",
+    "publisher": "Al Jazeera",
+    "kind": "secondary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "thisday-flag": {
+    "url": "https://www.thisdaylive.com/2023/09/03/taiwo-akinkunmis-flag-flutters-on/",
+    "publisher": "This Day",
+    "kind": "secondary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "un-nollywood": {
+    "url": "https://news.un.org/en/story/2021/10/1102232",
+    "publisher": "UN News",
+    "kind": "primary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "prn-flw": {
+    "url": "https://prnewswire.com/news-releases/flutterwave-closes-usd-250m-in-series-d-funding-valuation-rises-to-over-usd-3bn-301483531.html",
+    "publisher": "Flutterwave press release",
+    "kind": "primary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "tc-flw": {
+    "url": "https://techcrunch.com/2026/06/16/payments-startup-flutterwave-hits-3-2b-valuation-backed-by-ripple/",
+    "publisher": "TechCrunch",
+    "kind": "secondary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "block-flw": {
+    "url": "https://www.theblock.co/news/business/2026-06-16-ripple-flutterwave-series-3-2-billion-valuation-rlusd-integration-404942",
+    "publisher": "The Block",
+    "kind": "secondary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "itsg-flw": {
+    "url": "https://www.itsecurityguru.org/2025/01/27/africas-payment-revolution-a-conversation-with-flutterwaves-olugbenga-gb-agboola/",
+    "publisher": "IT Security Guru, founder interview",
+    "kind": "primary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "uga-yoruba": {
+    "url": "https://africa.uga.edu/Yoruba/tones.html",
+    "publisher": "University of Georgia",
+    "kind": "secondary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "ucl-yoruba": {
+    "url": "https://www.ucl.ac.uk/atlas/yoruba/characters_sounds.html",
+    "publisher": "University College London",
+    "kind": "secondary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "frontiers-drum": {
+    "url": "https://www.frontiersin.org/news/2021/07/27/talking-drum-yoruba-mimic-speech-communication",
+    "publisher": "Frontiers, on its published study",
+    "kind": "primary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "smithsonian-drum": {
+    "url": "https://www.smithsonianmag.com/smart-news/how-west-african-drums-really-talk-180978296/",
+    "publisher": "Smithsonian Magazine",
+    "kind": "secondary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "soas-crowther": {
+    "url": "https://digital.soas.ac.uk/YORUBA/all",
+    "publisher": "SOAS Digital Collections",
+    "kind": "primary",
+    "found": "2026-12-25",
+    "openedBy": null
+  },
+  "wycliffe": {
+    "url": "https://wycliffe.org.uk/story/samuel-crowther",
+    "publisher": "Wycliffe Bible Translators",
+    "kind": "secondary",
+    "found": "2026-12-25",
+    "openedBy": null
+  }
+}

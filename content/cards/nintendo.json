@@ -1,0 +1,56 @@
+{
+  "slug": "nintendo",
+  "name": "Nintendo",
+  "kind": "company",
+  "world": "companies",
+  "album": "technology-giants",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A Kyoto games company that was selling playing cards long before video games existed.",
+  "facts": [
+    {
+      "id": "cards",
+      "text": "Nintendo began in Kyoto in 1889, making playing cards called hanafuda.",
+      "asOf": null,
+      "sources": ["nintendo-careers", "nintendo-history"],
+      "reviewerNote": "A historian quoted by TechRadar found no record of the founder earlier than 1895. 1889 is Nintendo's own date."
+    },
+    {
+      "id": "western",
+      "text": "By Nintendo's account, it made Japan's first Western-style playing cards in 1902.",
+      "asOf": null,
+      "sources": ["nintendo-history"],
+      "reviewerNote": "A company claim about itself, so the wording says so. Keep that."
+    },
+    {
+      "id": "mario",
+      "text": "Mario first appeared in the 1981 arcade game Donkey Kong, as a carpenter known as Jumpman.",
+      "asOf": null,
+      "sources": ["nippon-dk", "history-dk"],
+      "reviewerNote": "Sources differ on whether the first Japanese version named him at all."
+    }
+  ],
+  "question": {
+    "factId": "cards",
+    "text": "What did Nintendo first make?",
+    "correct": "Playing cards",
+    "wrong": ["Radios", "Toy trains"]
+  },
+  "connections": [
+    {
+      "to": "japan",
+      "because": "Its home country"
+    },
+    {
+      "to": "kyoto-monuments",
+      "because": "Started in the same city"
+    }
+  ],
+  "image": {
+    "path": "content/art/nintendo.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

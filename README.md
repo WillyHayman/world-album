@@ -1,4 +1,4 @@
-# World Album
+# Worldful
 
 Collect the world. A collectible knowledge platform: open packs, fill albums, learn as you go.
 
@@ -44,4 +44,4 @@ To preview the mirrored test language at `/ar-XB`, set `ENABLE_PSEUDO_LOCALE=tru
 
 **Pack economy model:** `python3 docs/models/pack_economy.py`
 
-World Album is independent. It shares no code, accounts, data or infrastructure with any other product.
+Worldful is independent. It shares no code, accounts, data or infrastructure with any other product.

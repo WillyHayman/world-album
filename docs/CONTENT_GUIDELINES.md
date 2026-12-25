@@ -33,7 +33,7 @@ Draft → in review → approved → published → archived.
 
 - Whoever writes a card cannot approve it.
 - The reviewer opens every source and confirms it says what the card says.
-- AI may suggest facts, questions and links. AI text enters as a draft, marked as such, with no source filled in by the AI.
+- AI may suggest facts, questions and links. AI text enters as a draft, marked as such. AI may suggest sources, but each stays marked as unopened until a named person has read the page.
 - A card cannot be published without an English title and introduction, three sourced facts, one question, art with a licence, and a rarity.
 
 Recheck yearly; unicorns every three months. Reported mistakes are looked at within three working days, and a card with a serious error is archived until fixed.
@@ -56,10 +56,23 @@ Record creator, source, licence and credit for every image. Accept original work
 
 Sources: [Wikidata licensing](https://www.wikidata.org/wiki/Wikidata:Licensing), [Wikimedia content reuse](https://www.mediawiki.org/wiki/Wikimedia_APIs/Content_reuse), [Commons licensing](https://commons.wikimedia.org/wiki/Commons:Licensing).
 
+## Where cards live
+
+One file per card in `content/cards`, artwork in `content/art`, and all sources in `content/sources.json`. `pnpm test` enforces lengths, sourcing and connections, and will not let a card be marked published while anything is missing. Wikis are rejected as sources.
+
+`pnpm review` builds a review sheet that people can use without touching code.
+
 ## The prototype's 30 cards
 
 They were written from general knowledge to test the experience and have **not** been checked against sources. They must go through this workflow before any reuse.
 
 ## First production run
 
-Make ten cards, spread across all three worlds, through the whole workflow. Time each step. Use the result to plan the other 290.
+The ten pilot cards are drafted: Japan, Nintendo, Japanese, South Korea, Samsung, Hangul, Gyeongbokgung Palace, Nigeria, Flutterwave and Yoruba. They span all three worlds and all six albums.
+
+**Not yet verified.** They were written from search summaries, because the drafting environment could not open the pages. Next steps:
+
+1. A person opens every source and marks each fact.
+2. A Yoruba speaker checks the Yoruba card.
+3. Time the review per card. Use the result to plan the other 290.
+4. Rarity is drawn once each album is complete.

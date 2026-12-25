@@ -1,0 +1,60 @@
+{
+  "slug": "japan",
+  "name": "Japan",
+  "kind": "country",
+  "world": "countries",
+  "album": "countries-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "An island country in East Asia, where some traditions are older than most nations.",
+  "facts": [
+    {
+      "id": "islands",
+      "text": "Japan has 14,125 islands. A digital recount in 2023 more than doubled the old figure of 6,852.",
+      "asOf": "2023-02",
+      "sources": ["gsi", "npr-islands"],
+      "reviewerNote": "Counts natural islands at least 100 metres around. The announcement did not change Japan's territory."
+    },
+    {
+      "id": "shinkansen",
+      "text": "Its first bullet train line opened on 1 October 1964, just days before the Tokyo Olympics.",
+      "asOf": null,
+      "sources": ["nippon-1964", "jt-shinkansen"],
+      "reviewerNote": null
+    },
+    {
+      "id": "hotel",
+      "text": "An inn in Yamanashi, said to date from the year 705, holds the record for the world's oldest hotel.",
+      "asOf": "2024",
+      "sources": ["fortune-hotel", "atlas-hotel"],
+      "reviewerNote": "Superlative. Check the current Guinness World Records entry before approval."
+    }
+  ],
+  "question": {
+    "factId": "islands",
+    "text": "What more than doubled after a recount in 2023?",
+    "correct": "The number of islands",
+    "wrong": ["The number of volcanoes", "The number of cities"]
+  },
+  "connections": [
+    {
+      "to": "japanese",
+      "because": "The language of Japan"
+    },
+    {
+      "to": "nintendo",
+      "because": "Founded in Kyoto"
+    },
+    {
+      "to": "south-korea",
+      "because": "Its neighbour across the sea"
+    }
+  ],
+  "image": {
+    "path": "content/art/japan.svg",
+    "credit": "Flag of Japan, redrawn from the official design",
+    "licence": "See credit"
+  }
+}

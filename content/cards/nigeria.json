@@ -1,0 +1,70 @@
+{
+  "slug": "nigeria",
+  "name": "Nigeria",
+  "kind": "country",
+  "world": "countries",
+  "album": "countries-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "Africa's most populous country, on the Gulf of Guinea.",
+  "facts": [
+    {
+      "id": "people",
+      "text": "About 242 million people live in Nigeria, more than in any other African country.",
+      "asOf": "2026-07",
+      "sources": ["nairametrics-pop", "statista-pop"],
+      "reviewerNote": "A UN estimate. The last census was in 2006. Better source: UN World Population Prospects."
+    },
+    {
+      "id": "languages",
+      "text": "More than 500 languages are spoken in Nigeria.",
+      "asOf": "2026",
+      "sources": ["ethnologue-ng"],
+      "reviewerNote": "Counts range from 520 to 530 by edition. Ethnologue's data is restricted: cite it, do not copy tables."
+    },
+    {
+      "id": "flag",
+      "text": "A student in London, Taiwo Akinkunmi, designed the flag. It was chosen from almost 3,000 entries.",
+      "asOf": null,
+      "sources": ["aj-flag", "thisday-flag"],
+      "reviewerNote": "Confirm that both pages give the number of entries."
+    },
+    {
+      "id": "capital",
+      "text": "The capital moved from Lagos to Abuja in December 1991.",
+      "asOf": null,
+      "sources": ["blackpast-abuja", "archivi-abuja"],
+      "reviewerNote": "Most sources say 12 December. Al Jazeera says 21 December, so the card gives the month."
+    },
+    {
+      "id": "nollywood",
+      "text": "Its film industry, Nollywood, makes around 2,500 films a year.",
+      "asOf": "2021-10",
+      "sources": ["un-nollywood"],
+      "reviewerNote": "A UNESCO estimate. Nigeria's own quarterly count was similar: 635 in the second quarter of 2021."
+    }
+  ],
+  "question": {
+    "factId": "flag",
+    "text": "Who designed Nigeria's flag?",
+    "correct": "A student",
+    "wrong": ["A general", "A fashion house"]
+  },
+  "connections": [
+    {
+      "to": "flutterwave",
+      "because": "Built by Nigerian founders"
+    },
+    {
+      "to": "yoruba",
+      "because": "One of its major languages"
+    }
+  ],
+  "image": {
+    "path": "content/art/nigeria.svg",
+    "credit": "Flag of Nigeria, redrawn from the official design",
+    "licence": "See credit"
+  }
+}

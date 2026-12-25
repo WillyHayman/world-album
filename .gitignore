@@ -10,3 +10,4 @@ __pycache__/
 next-env.d.ts
 *.tsbuildinfo
 .vercel
+content/review.html

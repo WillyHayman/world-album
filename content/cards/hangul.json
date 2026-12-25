@@ -1,0 +1,67 @@
+{
+  "slug": "hangul",
+  "name": "Hangul",
+  "kind": "writing system",
+  "world": "languages",
+  "album": "writing-systems",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "The Korean alphabet. Unlike most scripts, we know who had it made, when and why.",
+  "facts": [
+    {
+      "id": "sejong",
+      "text": "Hangul was completed in 1443 and introduced in 1446, under King Sejong.",
+      "asOf": null,
+      "sources": ["hangeul-museum", "unesco-hangul"],
+      "reviewerNote": "Scholars debate how much Sejong did himself. 'Under' is deliberate."
+    },
+    {
+      "id": "shapes",
+      "text": "Its five basic consonants are drawn from the shapes the mouth makes when saying them.",
+      "asOf": null,
+      "sources": ["hangeul-museum"],
+      "reviewerNote": "Precisely: the shapes of the speech organs."
+    },
+    {
+      "id": "day",
+      "text": "South Korea celebrates its alphabet with a public holiday, Hangeul Day, on 9 October.",
+      "asOf": null,
+      "sources": ["mofa-holidays"],
+      "reviewerNote": null
+    },
+    {
+      "id": "register",
+      "text": "A 1446 book explaining the alphabet joined UNESCO's Memory of the World register in 1997.",
+      "asOf": null,
+      "sources": ["unesco-hangul", "kt-haerye"],
+      "reviewerNote": "A UNESCO Silk Roads page describes a different, older book by mistake. Do not use it."
+    }
+  ],
+  "question": {
+    "factId": "shapes",
+    "text": "What are Hangul's basic consonants modelled on?",
+    "correct": "Shapes made by the mouth",
+    "wrong": ["Animals", "Chinese numbers"]
+  },
+  "connections": [
+    {
+      "to": "south-korea",
+      "because": "Used throughout the country"
+    },
+    {
+      "to": "gyeongbokgung",
+      "because": "The main palace of King Sejong's dynasty"
+    },
+    {
+      "to": "samsung",
+      "because": "Samsung is written 삼성"
+    }
+  ],
+  "image": {
+    "path": "content/art/hangul.svg",
+    "credit": "Outline of the syllable 한 from Noto Sans KR, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

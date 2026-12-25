@@ -69,8 +69,8 @@ Rule: a feature may import from `components` and `lib`, never from another featu
 | | App | Database |
 |---|---|---|
 | Local | `next dev` | Supabase CLI |
-| Development | Preview per branch | `world-album-dev` |
-| Production | Main branch, manual promotion | `world-album-prod` |
+| Development | Preview per branch | `worldful-dev` |
+| Production | Main branch, manual promotion | `worldful-prod` |
 
 Migrations move forward only and are applied by CI. Database types are generated and never edited by hand.
 

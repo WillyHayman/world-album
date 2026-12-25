@@ -1,0 +1,56 @@
+{
+  "slug": "yoruba",
+  "name": "Yoruba",
+  "kind": "language",
+  "world": "languages",
+  "album": "languages-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A West African language in which pitch can change what a word means.",
+  "facts": [
+    {
+      "id": "tones",
+      "text": "Yoruba has three tones: high, mid and low. Changing the tone can change the word.",
+      "asOf": null,
+      "sources": ["uga-yoruba", "ucl-yoruba"],
+      "reviewerNote": "A Yoruba speaker could suggest a good example pair. The one in the source looked doubtful, so it was left out."
+    },
+    {
+      "id": "drums",
+      "text": "Talking drums can imitate Yoruba speech by copying its three tones.",
+      "asOf": null,
+      "sources": ["frontiers-drum", "smithsonian-drum"],
+      "reviewerNote": null
+    },
+    {
+      "id": "crowther",
+      "text": "Samuel Ajayi Crowther, later the first African Anglican bishop, published a Yoruba vocabulary in 1843.",
+      "asOf": null,
+      "sources": ["soas-crowther", "wycliffe"],
+      "reviewerNote": "SOAS dates the volume 1843. A larger edition followed in 1852."
+    }
+  ],
+  "question": {
+    "factId": "drums",
+    "text": "What can imitate Yoruba speech?",
+    "correct": "Talking drums",
+    "wrong": ["Whistling kettles", "Church bells"]
+  },
+  "connections": [
+    {
+      "to": "nigeria",
+      "because": "Spoken mainly in the south-west"
+    },
+    {
+      "to": "latin-alphabet",
+      "because": "Written with Latin letters and extra dots"
+    }
+  ],
+  "image": {
+    "path": "content/art/yoruba.svg",
+    "credit": "Outline of the letter Ẹ from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

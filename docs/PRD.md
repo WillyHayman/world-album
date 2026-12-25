@@ -4,7 +4,7 @@ Version 1.1. This reconciles the original brief with the [agreed decisions](PROD
 
 ## What it is
 
-World Album lets people collect knowledge about the world the way they once collected football stickers. Open a pack, find cards, fill an album, learn something, follow a connection to the next thing.
+Worldful lets people collect knowledge about the world the way they once collected football stickers. Open a pack, find cards, fill an album, learn something, follow a connection to the next thing.
 
 **Audience:** curious adults and young adults, 16 and over, who like trivia, geography, business, technology and collecting. It is entertainment first, not a school product.
 

@@ -14,7 +14,8 @@ Each phase opens when the evidence is there, not on a date.
 - [x] Decisions, architecture, data model, design direction
 - [x] Clickable prototype
 - [ ] Prototype test with 15–25 people
-- [ ] Ten real cards through the full content workflow
+- [x] Ten pilot cards drafted
+- [ ] Pilot cards source-checked and approved by people
 - [ ] Legal review started
 
 ## Phase 1: MVP and invited beta

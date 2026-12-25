@@ -1,0 +1,56 @@
+{
+  "slug": "japanese",
+  "name": "Japanese",
+  "kind": "language",
+  "world": "languages",
+  "album": "languages-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A language that mixes three writing systems, often within a single sentence.",
+  "facts": [
+    {
+      "id": "kana",
+      "text": "It combines kanji with two sets of 46 basic characters, called hiragana and katakana.",
+      "asOf": null,
+      "sources": ["mit-kana", "caul-kana"],
+      "reviewerNote": "The search summary confirmed 46 for hiragana directly. Check that a source says the same for katakana."
+    },
+    {
+      "id": "kanji",
+      "text": "Japan's official list of everyday kanji has 2,136 characters, and pupils study them all at school.",
+      "asOf": "2010-11",
+      "sources": ["heise-kanji", "x0213"],
+      "reviewerNote": "Better source: the Agency for Cultural Affairs list at bunka.go.jp, which the search did not return."
+    },
+    {
+      "id": "emoji",
+      "text": "Emoji is a Japanese word: e means picture and moji means character. It has nothing to do with emotion.",
+      "asOf": null,
+      "sources": ["mw-emoji", "scifri-emoji"],
+      "reviewerNote": null
+    }
+  ],
+  "question": {
+    "factId": "emoji",
+    "text": "What does the word emoji literally combine?",
+    "correct": "Picture and character",
+    "wrong": ["Face and feeling", "Small and smile"]
+  },
+  "connections": [
+    {
+      "to": "japan",
+      "because": "Where it is spoken"
+    },
+    {
+      "to": "hiragana",
+      "because": "One of its three scripts"
+    }
+  ],
+  "image": {
+    "path": "content/art/japanese.svg",
+    "credit": "Outline of the letter あ from Noto Sans JP, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

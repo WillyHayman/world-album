@@ -1,0 +1,56 @@
+{
+  "slug": "samsung",
+  "name": "Samsung",
+  "kind": "company",
+  "world": "companies",
+  "album": "technology-giants",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A South Korean group that went from groceries to televisions to microchips.",
+  "facts": [
+    {
+      "id": "trader",
+      "text": "Samsung started in Daegu in 1938 as a trading company. Its goods included dried fish and noodles.",
+      "asOf": null,
+      "sources": ["samsung-heritage", "ebsco-samsung", "gsm-samsung"],
+      "reviewerNote": null
+    },
+    {
+      "id": "name",
+      "text": "The name means three stars. Its founder wanted the company to be large, strong and long-lasting.",
+      "asOf": null,
+      "sources": ["samsung-heritage"],
+      "reviewerNote": null
+    },
+    {
+      "id": "tv",
+      "text": "Its first electronics product was a black-and-white television, launched in 1970.",
+      "asOf": null,
+      "sources": ["samsung-heritage", "gsm-samsung"],
+      "reviewerNote": "The set was made by Samsung-Sanyo, a joint venture. Some sources say 'first product', which ignores the trading years."
+    }
+  ],
+  "question": {
+    "factId": "trader",
+    "text": "What did Samsung trade when it began?",
+    "correct": "Dried fish and noodles",
+    "wrong": ["Radios", "Bicycles"]
+  },
+  "connections": [
+    {
+      "to": "south-korea",
+      "because": "Its home country"
+    },
+    {
+      "to": "hangul",
+      "because": "Its name in Korean is written 삼성"
+    }
+  ],
+  "image": {
+    "path": "content/art/samsung.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

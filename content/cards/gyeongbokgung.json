@@ -1,0 +1,56 @@
+{
+  "slug": "gyeongbokgung",
+  "name": "Gyeongbokgung Palace",
+  "kind": "landmark",
+  "world": "countries",
+  "album": "landmarks",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "The grandest royal palace in Seoul, lost for centuries and then rebuilt.",
+  "facts": [
+    {
+      "id": "built",
+      "text": "It was established in 1395 as the main palace of the Joseon dynasty.",
+      "asOf": null,
+      "sources": ["khs-palace"],
+      "reviewerNote": null
+    },
+    {
+      "id": "ruins",
+      "text": "Destroyed during the invasion of 1592, it was not fully rebuilt until 1867.",
+      "asOf": null,
+      "sources": ["khs-palace"],
+      "reviewerNote": "The official page says 'the Japanese invasion'. Who set the fire is debated, so the card does not say."
+    },
+    {
+      "id": "hanbok",
+      "text": "Visitors who wear hanbok, traditional Korean dress, get in free.",
+      "asOf": "2026-12",
+      "sources": ["khs-tickets"],
+      "reviewerNote": "Rules can change, and the outfit must be complete. Recheck yearly."
+    }
+  ],
+  "question": {
+    "factId": "hanbok",
+    "text": "How can visitors get into the palace for free?",
+    "correct": "By wearing traditional dress",
+    "wrong": ["By arriving on horseback", "By reciting a poem"]
+  },
+  "connections": [
+    {
+      "to": "south-korea",
+      "because": "In the capital, Seoul"
+    },
+    {
+      "to": "hangul",
+      "because": "The alphabet dates from the same dynasty"
+    }
+  ],
+  "image": {
+    "path": "content/art/gyeongbokgung.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

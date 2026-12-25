@@ -8,3 +8,4 @@ supabase/README.md
 lib/database.types.ts
 playwright-report
 test-results
+content/review.html

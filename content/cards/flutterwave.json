@@ -1,0 +1,56 @@
+{
+  "slug": "flutterwave",
+  "name": "Flutterwave",
+  "kind": "company",
+  "world": "companies",
+  "album": "startup-unicorns",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A payments company that set out to connect Africa's many ways to pay.",
+  "facts": [
+    {
+      "id": "founded",
+      "text": "Flutterwave was founded in 2016.",
+      "asOf": null,
+      "sources": ["prn-flw"],
+      "reviewerNote": null
+    },
+    {
+      "id": "name",
+      "text": "The name comes from the butterfly effect: something tiny that can still make waves.",
+      "asOf": null,
+      "sources": ["itsg-flw"],
+      "reviewerNote": "Explained by co-founder Olugbenga Agboola in a January 2025 interview."
+    },
+    {
+      "id": "value",
+      "text": "Investors valued it at about $3.2 billion in June 2026.",
+      "asOf": "2026-06",
+      "sources": ["tc-flw", "block-flw"],
+      "reviewerNote": "Two outlets reported $3.25 billion. Unicorn cards are rechecked every three months."
+    }
+  ],
+  "question": {
+    "factId": "name",
+    "text": "Which creature inspired the name Flutterwave?",
+    "correct": "A butterfly",
+    "wrong": ["A hummingbird", "A flying fish"]
+  },
+  "connections": [
+    {
+      "to": "nigeria",
+      "because": "Where its founders come from"
+    },
+    {
+      "to": "yoruba",
+      "because": "A major language of Lagos, where it has a base"
+    }
+  ],
+  "image": {
+    "path": "content/art/flutterwave.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

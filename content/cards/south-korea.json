@@ -1,0 +1,60 @@
+{
+  "slug": "south-korea",
+  "name": "South Korea",
+  "kind": "country",
+  "world": "countries",
+  "album": "countries-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A country on the southern half of the Korean Peninsula, equally at home with palaces and microchips.",
+  "facts": [
+    {
+      "id": "flag",
+      "text": "The black symbols in the corners of its flag stand for sky, earth, water and fire.",
+      "asOf": null,
+      "sources": ["mofa-flag"],
+      "reviewerNote": null
+    },
+    {
+      "id": "kimjang",
+      "text": "Making and sharing kimchi before winter is called kimjang. UNESCO listed it as living heritage in 2013.",
+      "asOf": null,
+      "sources": ["unesco-kimjang"],
+      "reviewerNote": "North Korea has its own separate listing for kimchi-making."
+    },
+    {
+      "id": "age",
+      "text": "In June 2023 a law on counting age made most South Koreans officially a year or two younger.",
+      "asOf": "2023-06",
+      "sources": ["aj-age", "vne-age"],
+      "reviewerNote": "Some rules, such as school entry and military service, may still use another method. Check."
+    }
+  ],
+  "question": {
+    "factId": "age",
+    "text": "What changed for most South Koreans in June 2023?",
+    "correct": "They became officially younger",
+    "wrong": ["They gained a new alphabet", "They moved to a new time zone"]
+  },
+  "connections": [
+    {
+      "to": "hangul",
+      "because": "Its alphabet"
+    },
+    {
+      "to": "gyeongbokgung",
+      "because": "A royal palace in its capital"
+    },
+    {
+      "to": "samsung",
+      "because": "Founded in Daegu"
+    }
+  ],
+  "image": {
+    "path": "content/art/south-korea.svg",
+    "credit": "Flag of South Korea, redrawn from the official design",
+    "licence": "See credit"
+  }
+}
