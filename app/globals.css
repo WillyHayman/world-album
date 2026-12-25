@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+/* Tokens from docs/DESIGN_SYSTEM.md. Change them there first. */
+@theme {
+  --color-*: initial;
+  --color-white: #ffffff;
+  --color-sea: #0b5cad;
+  --color-deep: #083f7a;
+  --color-red: #d92d3a;
+  --color-red-dark: #b9202c;
+  --color-night: #10233a;
+  --color-focus: #ffce3a;
+  --color-ink: var(--ink);
+  --color-soft: var(--soft);
+  --color-ground: var(--ground);
+  --color-panel: var(--panel);
+  --color-line: var(--line);
+  --color-butter: #ffd45e;
+  --color-rose: #f7a3b5;
+  --color-mint: #93d9b3;
+  --color-sky: #8fc7f5;
+  --color-apricot: #ffb27d;
+  --color-rare: #9fd0ff;
+  --color-epic: #c9b3f4;
+  --font-title: "Gabarito Variable", system-ui, sans-serif;
+  --font-body: "Figtree Variable", system-ui, sans-serif;
+  --text-sm: 14px;
+  --text-xs: 13px;
+  --radius-art: 7px;
+  --radius-card: 12px;
+  --radius-dialog: 18px;
+  --breakpoint-*: initial;
+  --breakpoint-md: 760px;
+  --breakpoint-lg: 1160px;
+}
+
+:root {
+  color-scheme: light dark;
+  --ink: light-dark(#10233a, #eef6ff);
+  --soft: light-dark(#4a5d73, #a9c0d8);
+  --ground: light-dark(#ffffff, #071d33);
+  --panel: light-dark(#eaf4ff, #0d2b49);
+  --line: light-dark(#ccd8e4, #23415f);
+}
+
+@layer base {
+  body {
+    @apply bg-ground text-ink font-body text-base;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-title leading-tight font-extrabold text-balance;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 3px;
+  }
+}
+
+@utility frame-legendary {
+  background: linear-gradient(135deg, #ffe28a, #e3a81c 45%, #fff0bd 55%, #d99a10);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

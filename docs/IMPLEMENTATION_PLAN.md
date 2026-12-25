@@ -9,6 +9,15 @@ Next.js app, strict TypeScript, linting, formatting, CI, environments, Supabase 
 
 **Exit:** a pull request runs types, lint, unit, database and browser tests, and gets its own preview. A right-to-left test page renders correctly.
 
+**Status:**
+- [x] App, strict types, lint, formatting, unit, browser and database tests
+- [x] Design tokens and first components, shown at `/styleguide`
+- [x] Translation set-up with a mirrored test language, checked by automated tests
+- [x] Local database with closed-by-default permissions, and tests that guard them
+- [x] CI workflow
+- [ ] Preview for every branch (needs the Vercel account)
+- [ ] Development and production databases (need the Supabase projects)
+
 ## Slice 1: explore
 Content tables, access rules, public album and card pages, connections, search. Seeded with the ten pilot cards.
 
@@ -46,13 +55,13 @@ Invitations, 300 published cards, support and correction routine.
 ## Definition of done
 Works end to end, checks permissions in the database, handles empty, slow and failed states, works by keyboard and on a phone, has tests for what could break, sends its events, and the relevant document is updated.
 
-## What is needed to start Slice 0
+## What is needed to finish Slice 0
 
 | Needed | Who |
 |---|---|
 | Two Supabase projects, `world-album-dev` and `world-album-prod`, in an organisation separate from any other product. An EU region suits EU and Israeli testers | Willy |
 | A Vercel account for the project | Willy |
-| A dedicated cloud environment for this repository. The current one is shared with another product and blocks the hosted Supabase service. Docker does run in it, once started by hand | Willy approves, Claude proposes |
+| A dedicated cloud environment for this repository. The current one is shared with another product and blocks the hosted Supabase service. The local database does run in it | Willy approves, Claude proposes |
 | Keys saved in each service's settings, never in chat or GitHub | Willy |
 
 PostHog, Sentry, email and Google sign-in accounts can wait until Slices 3 to 5.

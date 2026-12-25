@@ -1,0 +1,10 @@
+.next
+pnpm-lock.yaml
+prototype
+docs
+README.md
+supabase/config.jsonc
+supabase/README.md
+lib/database.types.ts
+playwright-report
+test-results

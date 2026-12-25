@@ -1,0 +1,39 @@
+{
+  "Common": {
+    "skip": "Skip to content"
+  },
+  "Home": {
+    "title": "Collect the world",
+    "intro": "Open packs, fill albums and find out how everything connects.",
+    "soon": "We are building it now."
+  },
+  "Rarity": {
+    "common": "Common",
+    "uncommon": "Uncommon",
+    "rare": "Rare",
+    "epic": "Epic",
+    "legendary": "Legendary"
+  },
+  "Card": {
+    "missing": "Card {number}, {name}, not collected yet"
+  },
+  "Progress": {
+    "label": "{collected} of {total} collected"
+  },
+  "Styleguide": {
+    "title": "Style guide",
+    "intro": "The building blocks, shown together. This page is not listed anywhere.",
+    "colours": "Colours",
+    "type": "Type",
+    "sample": "Every card leads somewhere",
+    "body": "Nintendo leads to Japan, Japan to Japanese, and Japanese to its three writing systems.",
+    "buttons": "Buttons",
+    "primary": "Open pack",
+    "secondary": "Not now",
+    "disabled": "No packs left",
+    "cards": "Cards",
+    "example": "Example",
+    "kind": "Country",
+    "progress": "Progress"
+  }
+}

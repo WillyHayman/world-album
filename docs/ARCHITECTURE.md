@@ -31,8 +31,9 @@ Browser ── reads ──> Next.js (server-rendered public pages, /admin)
 | Styling | Tailwind CSS with our own components | Logical properties only (`ms-`, `pe-`, `text-start`) for right-to-left |
 | Data and sign-in | Supabase Postgres, Auth, Storage | Use the new publishable and secret keys. The old `anon` and `service_role` keys are being retired |
 | Validation | Zod on the server, constraints in the database | |
-| Translation | `next-intl`, English messages only at launch | |
+| Translation | `next-intl`, English messages only at launch | Address decides the language: `/` is English, `/he` would be Hebrew |
 | Tests | Vitest, pgTAP, Playwright | |
+| Held back on purpose | TypeScript 6.0, ESLint 9 | Next's lint rules do not support TypeScript 7 or ESLint 10 yet |
 | Errors, analytics | Sentry, PostHog in the EU region | |
 | Email | Brevo or equivalent | Its own account, sign-in messages only |
 

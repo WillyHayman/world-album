@@ -63,7 +63,20 @@ The model assumes perfect attendance. Someone who plays every other day takes ab
 | Which 50 countries come first | Willy | Before content production | Spread evenly across regions, not by size |
 | Who writes and who reviews cards | Willy | Before content production | Two different people for every card |
 | Hosting | Technical lead | Slice 1 | Vercel for the beta. See architecture |
-| Name and domain check for "World Album" | Willy | Before beta | Trademark search first, then the domain |
+| Product name | Willy | Before beta | **Worldful**, subject to trademark and domain checks. See below |
+
+## Naming
+
+"World Album" says what it is, but it is generic, hard to protect, and sits among the many World Cup sticker-album apps in search.
+
+| Candidate | For | Against | First web search |
+|---|---|---|---|
+| **Worldful** (recommended) | Short, warm, ownable. A world, and an album that gets full | Slightly abstract without a tagline | No product found with this name |
+| Got Got Need | The playground swapping chant. Instantly right for collectors | Mostly a British phrase, weak on knowledge, odd in translation | No app found with this name |
+| Terrafolio | Earth plus portfolio of cards | Sounds like geography or investing | No product found with this name |
+| Mundipack | Says packs, works across Romance languages | Sounds like a packaging company | No product found with this name |
+
+Rejected: Wonderfolio, already an investing app. These were quick web searches, not trademark or domain checks. The app keeps its name in one file, `lib/brand.ts`.
 
 ## Sources
 
