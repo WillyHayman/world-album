@@ -2,6 +2,7 @@ import { expect, test } from "@playwright/test";
 
 test("a visitor goes from search to a card to a connected card", async ({ page }) => {
   await page.goto("/");
+  await page.getByRole("navigation").getByRole("link", { name: "Search" }).click();
   await page.getByRole("searchbox").fill("hangool");
   await page.getByRole("button", { name: "Search" }).click();
   await page

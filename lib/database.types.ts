@@ -40,6 +40,36 @@ export type Database = {
           },
         ];
       };
+      album_completions: {
+        Row: {
+          album_id: string;
+          completed_at: string;
+          operation_id: string;
+          user_id: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          album_id: string;
+          completed_at?: string;
+          operation_id: string;
+          user_id: string;
+        };
+        Update: {
+          album_id?: string;
+          completed_at?: string;
+          operation_id?: string;
+          user_id?: string;
+        };
+        Relationships: [
+          {
+            foreignKeyName: "album_completions_album_id_fkey";
+            columns: ["album_id"];
+            isOneToOne: false;
+            referencedRelation: "albums";
+            referencedColumns: ["id"];
+          },
+        ];
+      };
       album_translations: {
         Row: {
           album_id: string;
@@ -77,6 +107,7 @@ export type Database = {
           created_at: string;
           id: string;
           position: number;
+          size: number;
           slug: string;
           status: Database["public"]["Enums"]["content_status"];
         };
@@ -87,6 +118,7 @@ export type Database = {
           created_at?: string;
           id?: string;
           position?: number;
+          size?: number;
           slug: string;
           status?: Database["public"]["Enums"]["content_status"];
         };
@@ -96,6 +128,7 @@ export type Database = {
           created_at?: string;
           id?: string;
           position?: number;
+          size?: number;
           slug?: string;
           status?: Database["public"]["Enums"]["content_status"];
         };
@@ -198,6 +231,45 @@ export type Database = {
         };
         Relationships: [];
       };
+      card_ledger: {
+        Row: {
+          at: string;
+          card_id: string;
+          delta: number;
+          id: number;
+          operation_id: string;
+          reason: string;
+          user_id: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          at?: string;
+          card_id: string;
+          delta: number;
+          id?: never;
+          operation_id: string;
+          reason: string;
+          user_id: string;
+        };
+        Update: {
+          at?: string;
+          card_id?: string;
+          delta?: number;
+          id?: never;
+          operation_id?: string;
+          reason?: string;
+          user_id?: string;
+        };
+        Relationships: [
+          {
+            foreignKeyName: "card_ledger_card_id_fkey";
+            columns: ["card_id"];
+            isOneToOne: false;
+            referencedRelation: "cards";
+            referencedColumns: ["id"];
+          },
+        ];
+      };
       cards: {
         Row: {
           created_at: string;
@@ -205,6 +277,7 @@ export type Database = {
           entity_id: string;
           id: string;
           image_id: string;
+          in_packs: boolean;
           is_preview: boolean;
           rarity: Database["public"]["Enums"]["rarity"] | null;
           status: Database["public"]["Enums"]["content_status"];
@@ -216,6 +289,7 @@ export type Database = {
           entity_id: string;
           id?: string;
           image_id: string;
+          in_packs?: boolean;
           is_preview?: boolean;
           rarity?: Database["public"]["Enums"]["rarity"] | null;
           status?: Database["public"]["Enums"]["content_status"];
@@ -226,6 +300,7 @@ export type Database = {
           entity_id?: string;
           id?: string;
           image_id?: string;
+          in_packs?: boolean;
           is_preview?: boolean;
           rarity?: Database["public"]["Enums"]["rarity"] | null;
           status?: Database["public"]["Enums"]["content_status"];
@@ -560,6 +635,179 @@ export type Database = {
         };
         Relationships: [];
       };
+      pack_grants: {
+        Row: {
+          created_at: string;
+          grant_key: string;
+          id: string;
+          opened_at: string | null;
+          pack_type: string;
+          user_id: string;
+          valid_on: string | null;
+        };
+        ComputedFields: never;
+        Insert: {
+          created_at?: string;
+          grant_key: string;
+          id?: string;
+          opened_at?: string | null;
+          pack_type: string;
+          user_id: string;
+          valid_on?: string | null;
+        };
+        Update: {
+          created_at?: string;
+          grant_key?: string;
+          id?: string;
+          opened_at?: string | null;
+          pack_type?: string;
+          user_id?: string;
+          valid_on?: string | null;
+        };
+        Relationships: [
+          {
+            foreignKeyName: "pack_grants_pack_type_fkey";
+            columns: ["pack_type"];
+            isOneToOne: false;
+            referencedRelation: "pack_types";
+            referencedColumns: ["code"];
+          },
+        ];
+      };
+      pack_opening_cards: {
+        Row: {
+          card_id: string;
+          opening_id: string;
+          position: number;
+          was_new: boolean;
+        };
+        ComputedFields: never;
+        Insert: {
+          card_id: string;
+          opening_id: string;
+          position: number;
+          was_new: boolean;
+        };
+        Update: {
+          card_id?: string;
+          opening_id?: string;
+          position?: number;
+          was_new?: boolean;
+        };
+        Relationships: [
+          {
+            foreignKeyName: "pack_opening_cards_card_id_fkey";
+            columns: ["card_id"];
+            isOneToOne: false;
+            referencedRelation: "cards";
+            referencedColumns: ["id"];
+          },
+          {
+            foreignKeyName: "pack_opening_cards_opening_id_fkey";
+            columns: ["opening_id"];
+            isOneToOne: false;
+            referencedRelation: "pack_openings";
+            referencedColumns: ["id"];
+          },
+        ];
+      };
+      pack_openings: {
+        Row: {
+          album_id: string;
+          grant_id: string;
+          id: string;
+          odds: NonNullable<Json>;
+          opened_at: string;
+          user_id: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          album_id: string;
+          grant_id: string;
+          id?: string;
+          odds: NonNullable<Json>;
+          opened_at?: string;
+          user_id: string;
+        };
+        Update: {
+          album_id?: string;
+          grant_id?: string;
+          id?: string;
+          odds?: NonNullable<Json>;
+          opened_at?: string;
+          user_id?: string;
+        };
+        Relationships: [
+          {
+            foreignKeyName: "pack_openings_album_id_fkey";
+            columns: ["album_id"];
+            isOneToOne: false;
+            referencedRelation: "albums";
+            referencedColumns: ["id"];
+          },
+          {
+            foreignKeyName: "pack_openings_grant_id_fkey";
+            columns: ["grant_id"];
+            isOneToOne: true;
+            referencedRelation: "pack_grants";
+            referencedColumns: ["id"];
+          },
+        ];
+      };
+      pack_types: {
+        Row: {
+          active: boolean;
+          code: string;
+          size: number;
+        };
+        ComputedFields: never;
+        Insert: {
+          active?: boolean;
+          code: string;
+          size: number;
+        };
+        Update: {
+          active?: boolean;
+          code?: string;
+          size?: number;
+        };
+        Relationships: [];
+      };
+      profiles: {
+        Row: {
+          age_confirmed_at: string;
+          user_id: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          age_confirmed_at?: string;
+          user_id: string;
+        };
+        Update: {
+          age_confirmed_at?: string;
+          user_id?: string;
+        };
+        Relationships: [];
+      };
+      rarity_rules: {
+        Row: {
+          rarity: Database["public"]["Enums"]["rarity"];
+          swap_price: number;
+          weight: number;
+        };
+        ComputedFields: never;
+        Insert: {
+          rarity: Database["public"]["Enums"]["rarity"];
+          swap_price: number;
+          weight: number;
+        };
+        Update: {
+          rarity?: Database["public"]["Enums"]["rarity"];
+          swap_price?: number;
+          weight?: number;
+        };
+        Relationships: [];
+      };
       source_checks: {
         Row: {
           checked_at: string;
@@ -655,6 +903,69 @@ export type Database = {
         };
         Relationships: [];
       };
+      swaps: {
+        Row: {
+          at: string;
+          card_id: string;
+          operation_id: string;
+          spent: NonNullable<Json>;
+          user_id: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          at?: string;
+          card_id: string;
+          operation_id: string;
+          spent: NonNullable<Json>;
+          user_id: string;
+        };
+        Update: {
+          at?: string;
+          card_id?: string;
+          operation_id?: string;
+          spent?: NonNullable<Json>;
+          user_id?: string;
+        };
+        Relationships: [
+          {
+            foreignKeyName: "swaps_card_id_fkey";
+            columns: ["card_id"];
+            isOneToOne: false;
+            referencedRelation: "cards";
+            referencedColumns: ["id"];
+          },
+        ];
+      };
+      user_cards: {
+        Row: {
+          card_id: string;
+          first_acquired_at: string;
+          quantity: number;
+          user_id: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          card_id: string;
+          first_acquired_at?: string;
+          quantity: number;
+          user_id: string;
+        };
+        Update: {
+          card_id?: string;
+          first_acquired_at?: string;
+          quantity?: number;
+          user_id?: string;
+        };
+        Relationships: [
+          {
+            foreignKeyName: "user_cards_card_id_fkey";
+            columns: ["card_id"];
+            isOneToOne: false;
+            referencedRelation: "cards";
+            referencedColumns: ["id"];
+          },
+        ];
+      };
     };
     Views: {
       [_ in never]: never;
@@ -683,6 +994,7 @@ export type Database = {
         };
         Returns: undefined;
       };
+      confirm_age: { Args: Record<PropertyKey, never>; Returns: undefined };
       import_cards: {
         Args: { cards: Json };
         Returns: {
@@ -691,6 +1003,16 @@ export type Database = {
         }[];
       };
       my_staff_role: { Args: Record<PropertyKey, never>; Returns: Database["public"]["Enums"]["staff_role"] };
+      my_state: { Args: { in_locale?: string }; Returns: Json };
+      open_pack: { Args: { album_slug: string; grant_id: string; in_locale?: string }; Returns: Json };
+      pack_odds: {
+        Args: Record<PropertyKey, never>;
+        Returns: {
+          album: string;
+          percent: number;
+          rarity: Database["public"]["Enums"]["rarity"];
+        }[];
+      };
       publish_card: { Args: { card_slug: string; seen_version: number }; Returns: undefined };
       review_card: {
         Args: { approve: boolean; card_slug: string; note?: string; seen_version: number };
@@ -728,6 +1050,10 @@ export type Database = {
         Returns: undefined;
       };
       submit_card: { Args: { card_slug: string; seen_version: number }; Returns: undefined };
+      swap_cards: {
+        Args: { in_locale?: string; operation_id: string; spend: Json; wanted: string };
+        Returns: Json;
+      };
     };
     Enums: {
       content_status: "draft" | "in_review" | "approved" | "published" | "archived";

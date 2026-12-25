@@ -1,5 +1,7 @@
 import { defineConfig, devices } from "@playwright/test";
 
+// Tests talk to the same local Supabase as the app.
+process.loadEnvFile(".env.local");
 const port = 3100;
 
 export default defineConfig({

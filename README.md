@@ -2,7 +2,7 @@
 
 Collect the world. A collectible knowledge platform: open packs, fill albums, learn as you go.
 
-**Status:** visitors can browse and search (Slice 1), and editors can write, review and publish cards at `/admin` (Slice 2). Nothing is live. Slice 3 is collecting: packs, accounts and albums that fill up.
+**Status:** visitors can browse, search, open packs, fill albums, swap duplicates and keep their collection with an email address (Slices 1 and 3). Editors can write, review and publish cards at `/admin` (Slice 2). Nothing is live. Slice 4 is learning: questions, the learning pack and XP.
 
 | Start here | What it holds |
 |---|---|
@@ -38,12 +38,18 @@ The app opens at `localhost:3000`, with the building blocks at `/styleguide`. It
 | `pnpm seed:build`, then `pnpm db:reset` | Load changed cards from `content/` |
 | `pnpm db:types` | Regenerate database types after a migration |
 
+Emails sent by local Supabase, such as sign-in codes, arrive at `localhost:54324`.
+
 If Supabase images will not download, set `SUPABASE_INTERNAL_IMAGE_REGISTRY=docker.io`.
 To preview the mirrored test language at `/ar-XB`, set `ENABLE_PSEUDO_LOCALE=true`.
 
-## Set up the editors' tool on a new database
+## Set up a new database
 
-1. In Supabase, under Authentication, turn off public sign-ups and turn on authenticator apps (TOTP). Set the minimum password length to 12.
+1. In Supabase, under Authentication:
+   - Turn on sign-ups and anonymous sign-ins, and authenticator apps (TOTP). Set the minimum password length to 12.
+   - **Add the "Before User Created" hook** and choose `private.before_user_created`. Without it, anyone can register an address that is not theirs.
+   - Turn on captcha before inviting anyone. The app does not send captcha answers yet, so this needs a change in `lib/auth-client.ts` first.
+   - Copy the two email templates from `supabase/templates` (Magic Link and Change Email Address), and connect an email provider.
 2. Create your own account there, then run this once in the SQL editor, with your name and email:
 
 ```sql

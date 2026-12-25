@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { notFound } from "next/navigation";
-import { Art } from "@/components/art";
-import { CollectibleCard } from "@/components/collectible-card";
-import { getAlbum } from "@/features/catalogue/queries";
+import { getAlbum, getPackOdds } from "@/features/catalogue/queries";
+import { AlbumCards } from "@/features/player/album-cards";
+import { PackDesk } from "@/features/player/pack-desk";
 import { Link } from "@/i18n/navigation";
 import { ACCENTS, tintOf } from "@/lib/accents";
 import { pageLocale } from "@/lib/page-locale";
@@ -25,7 +25,11 @@ export default async function AlbumPage({ params }: Props) {
   const locale = pageLocale(requested);
   const album = await getAlbum(slug, locale);
   if (!album) notFound();
-  const [t, kinds] = await Promise.all([getTranslations("Album"), getTranslations("Kind")]);
+  const [t, kinds, odds] = await Promise.all([
+    getTranslations("Album"),
+    getTranslations("Kind"),
+    getPackOdds(),
+  ]);
 
   return (
     <>
@@ -38,25 +42,21 @@ export default async function AlbumPage({ params }: Props) {
       </div>
       <div className="mx-auto w-full max-w-[1160px] px-4 py-10">
         {album.cards.length ? (
-          <ul className="grid grid-cols-2 gap-4 md:grid-cols-5">
-            {album.cards.map((card) => (
-              <li key={card.slug}>
-                <Link
-                  href={`/cards/${card.slug}`}
-                  className="rounded-card block transition-transform hover:-translate-y-1"
-                >
-                  <CollectibleCard
-                    number={card.number}
-                    name={card.name}
-                    kind={kinds(card.kind)}
-                    rarity={card.rarity}
-                    tint={tintOf(card.number)}
-                    art={<Art src={card.image} />}
-                  />
-                </Link>
-              </li>
-            ))}
-          </ul>
+          <>
+            {odds[slug] && (
+              <div className="bg-sea rounded-card mb-8 p-5 text-white">
+                <PackDesk albums={[{ slug, title: album.title }]} odds={odds} />
+              </div>
+            )}
+            <AlbumCards
+              album={slug}
+              cards={album.cards.map((card) => ({
+                ...card,
+                kind: kinds(card.kind),
+                tint: tintOf(card.number),
+              }))}
+            />
+          </>
         ) : (
           <p className="text-lg">{t("empty")}</p>
         )}

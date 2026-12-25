@@ -1,4 +1,5 @@
 import "server-only";
+import type { Rarity } from "@/lib/rarity";
 import { publicDatabase } from "@/lib/supabase";
 import { contentLocale, isSlug, pick } from "./text";
 
@@ -42,7 +43,7 @@ export async function getAlbum(slug: string, locale: string) {
     .select(
       `slug, accent, album_translations(locale, title, description),
        categories(slug, category_translations(locale, name)),
-       album_cards(number, cards(rarity, images(path), entities(slug, kind, entity_translations(locale, name))))`,
+       album_cards(number, cards(id, rarity, images(path), entities(slug, kind, entity_translations(locale, name))))`,
     )
     .eq("slug", slug)
     .maybeSingle()
@@ -58,6 +59,7 @@ export async function getAlbum(slug: string, locale: string) {
     cards: data.album_cards
       .sort((a, b) => a.number - b.number)
       .map(({ number, cards: card }) => ({
+        id: card.id,
         number,
         slug: card.entities.slug,
         kind: card.entities.kind,
@@ -75,7 +77,7 @@ export async function getCard(slug: string, locale: string) {
     .from("entities")
     .select(
       `slug, kind, entity_translations(locale, name, intro),
-       cards(edition, rarity, is_preview, created_at, images(path, credit),
+       cards(id, edition, rarity, in_packs, is_preview, created_at, images(path, credit),
          album_cards(number, albums(slug, album_translations(locale, title)))),
        facts(position, as_of, checked_at, fact_translations(locale, text),
          fact_sources(position, sources(url, publisher))),
@@ -98,8 +100,10 @@ export async function getCard(slug: string, locale: string) {
   const checks = facts.map((fact) => fact.checkedAt);
 
   return {
+    id: card.id,
     slug: data.slug,
     kind: data.kind,
+    inPacks: card.in_packs && card.rarity !== null,
     name: pick(data.entity_translations, locale)?.name ?? data.slug,
     intro: pick(data.entity_translations, locale)?.intro ?? "",
     rarity: card.rarity,
@@ -126,6 +130,24 @@ export async function getCard(slug: string, locale: string) {
       };
     }),
   };
+}
+
+/** For every album that has packs: the chance of each rarity, straight from the function that draws the cards. */
+export async function getPackOdds() {
+  const db = publicDatabase();
+  if (!db) return {};
+  const { data } = await db.rpc("pack_odds", {}, { get: true }).throwOnError();
+  const odds: Record<string, { rarity: Rarity; percent: number }[]> = {};
+  for (const { album, rarity, percent } of data) (odds[album] ??= []).push({ rarity, percent });
+  return odds;
+}
+export type PackOdds = Awaited<ReturnType<typeof getPackOdds>>;
+
+export async function getSwapPrices() {
+  const db = publicDatabase();
+  if (!db) return null;
+  const { data } = await db.from("rarity_rules").select("rarity, swap_price").throwOnError();
+  return Object.fromEntries(data.map((rule) => [rule.rarity, rule.swap_price])) as Record<Rarity, number>;
 }
 
 export async function searchCatalogue(term: string, locale: string) {

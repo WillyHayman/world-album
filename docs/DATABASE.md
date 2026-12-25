@@ -2,7 +2,7 @@
 
 Postgres on Supabase. The migrations are the exact truth; this explains the design.
 
-**Built so far (Slices 1 and 2):** the content tables, connections, search, and the editors' side below. Not yet built: questions, `entity_categories`, `link_kinds`, everything under Players and Packs, and columns those slices need (`in_packs`, `difficulty`, `attributes`). For now each connection carries its own short note in `entity_link_translations`, because written notes read better than generated ones.
+**Built so far (Slices 1 to 3):** the content tables, connections, search, the editors' side, and packs, collections, swaps and album completion. Not yet built: questions, progress, XP, achievements, card reports, `entity_categories`, `link_kinds`, and the columns `difficulty` and `attributes`. For now each connection carries its own short note in `entity_link_translations`, because written notes read better than generated ones.
 
 **How editing works.** Staff work on a copy of the whole card, `card_drafts.doc`. `publish_card` copies it into the content tables in one transaction and keeps it as `live_doc`. So a live card stays unchanged while someone edits it, and unpublished text never enters the tables visitors can read. Each card's question stays in `doc` until Slice 4 gives questions their own tables.
 
@@ -61,33 +61,42 @@ This is the plan for all tables. All tables have `created_at`; content tables al
 | `card_reports` | `card_id`, `user_id`, `message`, `status` | |
 | `audit_log` | `actor_id`, `action`, `target`, `before`, `after` | Admin changes |
 
-Album progress is a view over `album_cards` and `user_cards`. No percentage is stored.
+Album progress is counted from `album_cards` and `user_cards`. No percentage is stored. `profiles` holds only the age confirmation so far.
 
 ## Packs
 
 | Table | Key columns | Notes |
 |---|---|---|
-| `pack_types` | `code`, `size`, `odds jsonb`, `active` | Odds must add up to 100 |
-| `swap_prices` | `rarity`, `duplicates` | |
-| `pack_grants` | `user_id`, `pack_type`, `grant_key`, `opened_at` | The right to open one pack. Unique (`user_id`, `grant_key`) |
+| `pack_types` | `code`, `size`, `active` | `starter` 5 cards, `daily` 3 |
+| `rarity_rules` | `rarity`, `weight`, `swap_price` | 55/25/13/6/1 and 2/3/4/6/8. Public |
+| `pack_grants` | `user_id`, `pack_type`, `grant_key`, `valid_on`, `opened_at` | The right to open one pack. Unique (`user_id`, `grant_key`) |
 | `pack_openings` | `grant_id`, `user_id`, `album_id`, `odds jsonb`, `opened_at` | Unique `grant_id`. Keeps the odds as they were |
 | `pack_opening_cards` | `opening_id`, `position`, `card_id`, `was_new` | |
+| `swaps` | `user_id`, `operation_id`, `card_id`, `spent` | One row per finished swap |
 
-`grant_key` examples: `starter`, `daily:2027-01-15`, `learning:2027-01-15`. The unique constraint is what makes one pack a day true.
+`grant_key` examples: `starter`, `daily:2027-01-15`, `learning:2027-01-15`. The unique constraint is what makes one pack a day true. A daily pack opens only on its own UTC day, so they do not pile up.
 
-### `open_pack(grant_id, album_id)`
+Every function below first locks the player for the length of the transaction. One player's requests therefore run one at a time, and different players never wait for each other.
 
-1. Lock the grant row. It must belong to `auth.uid()`.
-2. If it is already opened, return the original result. This makes retries safe.
-3. Check the album is published and has cards available in every rarity.
-4. For each card: pick a rarity by weight, then a card evenly within it, using `gen_random_bytes`.
-5. Write the opening, ledger and inventory. Add XP for new cards.
-6. Record album completion, for every album containing the new cards.
-7. Return the cards and which were new.
+### `my_state()`
 
-### `swap_duplicates(operation_id, card_id, spend[])`
+Hands out the starter pack and today's pack if they are due, then returns packs, cards and finished albums.
 
-`operation_id` makes retries safe. Locks the player's rows in card order to avoid deadlocks. Every spent card must keep a quantity of at least one. The total must equal the price for the wanted card's rarity, and that card must be missing.
+### `open_pack(grant_id, album_slug)`
+
+1. The grant must belong to `auth.uid()`. If it is already opened, return the original result. This makes retries safe.
+2. The pack must be for today, and an account (not a guest) must have confirmed its age.
+3. For each card: pick a rarity by weight, then a card evenly within it, using `gen_random_bytes`.
+4. Write the opening, ledger and inventory, and every album that this finishes.
+5. Return the cards and which were new.
+
+**Young albums:** a rarity that an album does not have yet is left out, and the others share its chance in proportion. `pack_odds()` returns these real odds, and the same code draws the cards, so what is published is always what happens.
+
+**Finishing an album:** `albums.size` says how many cards the finished album has, normally 50. Until that many exist nobody can finish it, so an album cannot be completed with its first three cards.
+
+### `swap_cards(operation_id, wanted, spend)`
+
+`operation_id` makes retries safe. Every spent card must keep a quantity of at least one. The total must equal the price for the wanted card's rarity. That card must be missing and available in packs.
 
 ### `answer_question(question_id, option)`
 
@@ -103,7 +112,7 @@ Row Level Security is on for every table, with no default access.
 |---|---|---|
 | Published content | Everyone | Editors, through the workflow |
 | Unpublished content | Editors and above | Editors |
-| Own cards, packs, XP, progress | The owner | Nobody directly. Functions only |
+| Own cards, packs, XP, progress | The owner, through `my_state()` | Nobody directly. Functions only |
 | Own profile | The owner | The owner, named columns only |
 | Roles, audit log | Admins | Admins; the log is insert-only |
 
@@ -113,6 +122,7 @@ Functions run as `security definer` with an empty `search_path`, take the player
 
 - Content is archived, never deleted, once anyone owns the card. Foreign keys use `restrict`.
 - An archived card stays in collections and leaves packs. Albums it belongs to mark it as not required.
+- Guests who have not opened a pack for 30 days are deleted every night by `pg_cron`.
 - Deleting an account removes the profile, collection, ledgers and attempts.
 
 ## Indexes

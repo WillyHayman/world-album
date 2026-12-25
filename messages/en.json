@@ -3,7 +3,10 @@
     "skip": "Skip to content",
     "menu": "Main",
     "albums": "Albums",
-    "search": "Search"
+    "search": "Search",
+    "collection": "Collection",
+    "account": "Account",
+    "home": "Home"
   },
   "Home": {
     "title": "Collect the world",
@@ -19,7 +22,10 @@
     "legendary": "Legendary"
   },
   "Card": {
-    "missing": "Card {number}, {name}, not collected yet"
+    "missing": "Card {number}, {name}, not collected yet",
+    "new": "New",
+    "again": "You have this one",
+    "copies": "{count} copies"
   },
   "Progress": {
     "label": "{collected} of {total} collected"
@@ -55,7 +61,8 @@
   },
   "Album": {
     "empty": "The first cards for this album are being made.",
-    "others": "See all albums"
+    "others": "See all albums",
+    "finished": "You finished this album."
   },
   "CardPage": {
     "facts": "Worth knowing",
@@ -85,5 +92,98 @@
     "errorText": "This is our fault, not yours. Please try again.",
     "retry": "Try again",
     "home": "Go to the start"
+  },
+  "Pack": {
+    "starter": "Starter pack",
+    "daily": "Daily pack",
+    "cards": "{count} cards",
+    "choose": "Album for this pack",
+    "waiting": "A pack is waiting for you",
+    "first": "Your first pack is free, and you do not need an account.",
+    "open": "Open your {pack}",
+    "opening": "Opening your pack…",
+    "none": "You have opened today's packs",
+    "next": "Your next daily pack arrives {time}. In the meantime, read your new cards or swap your duplicates.",
+    "seeCollection": "See your collection",
+    "odds": "The odds for {album}",
+    "oddsNote": "The chance for each card in the pack. Packs are always free.",
+    "turn": "Turn over your cards",
+    "turnOne": "Turn over card {number}",
+    "all": "Turn over all",
+    "done": "Your new cards: {count}",
+    "doneNone": "All duplicates this time. Swap them for a card you want.",
+    "finished": "You finished {album}!",
+    "another": "Open your {pack}",
+    "close": "Done",
+    "safe": "Your pack is safe",
+    "retry": "Try again"
+  },
+  "Mine": {
+    "have": "In your collection",
+    "copies": "Copies: {count}",
+    "lacking": "Not in your collection yet",
+    "find": "Find it in a pack",
+    "swapTitle": "Swap duplicates for it",
+    "swapNeed": "This card costs {price} duplicates. You have {spare}.",
+    "swapGive": "You give:",
+    "swapItem": "{name}: {count}",
+    "swapKeep": "You always keep one of each.",
+    "swapDo": "Swap for {name}",
+    "swapDone": "{name} is yours.",
+    "noPack": "This card is not in packs at the moment."
+  },
+  "Collection": {
+    "title": "Your collection",
+    "all": "All: {count}",
+    "duplicates": "Duplicates: {count}",
+    "empty": "Your collection starts with your first pack.",
+    "emptyFilter": "No cards here yet.",
+    "open": "Open a pack",
+    "archived": "Taken off the site for now",
+    "spare": "Spare cards you can swap: {count}. Open the page of a card you are missing to swap for it."
+  },
+  "Account": {
+    "title": "Your account",
+    "guestTitle": "Keep your collection",
+    "guestIntro": "You are playing as a guest, and your cards live in this browser only. Add your email to keep them and to play on other devices.",
+    "guestExpiry": "Guest collections are deleted after 30 days without opening a pack.",
+    "email": "Email",
+    "age": "I am 16 or older",
+    "keep": "Email me a code",
+    "codeSent": "We sent a six-digit code to {email}.",
+    "code": "Six-digit code",
+    "finish": "Continue",
+    "other": "Use another email",
+    "signInTitle": "Sign in",
+    "signInIntro": "We email you a code. There is no password to remember.",
+    "newTitle": "New here?",
+    "newIntro": "Open your first pack. You can add your email afterwards.",
+    "guestWarning": "Signing in to another account leaves this guest collection behind.",
+    "signedIn": "Signed in as {email}",
+    "cards": "Different cards: {count}",
+    "albums": "Finished albums: {count}",
+    "signOut": "Sign out",
+    "ageTitle": "Before you open packs",
+    "ageDo": "Confirm",
+    "banner": "These cards live in this browser only.",
+    "bannerLink": "Keep your collection"
+  },
+  "Trouble": {
+    "offline": "The connection failed. Nothing was lost.",
+    "failed": "Something went wrong on our side. Nothing was lost.",
+    "too_many": "Too many tries. Please wait a few minutes.",
+    "not_signed_in": "You are signed out. Sign in to continue.",
+    "pack_not_found": "We could not find that pack.",
+    "pack_expired": "That pack was for yesterday. Today's pack is ready.",
+    "age_not_confirmed": "Please confirm on your account page that you are 16 or older.",
+    "album_not_available": "There are no packs for this album yet. Choose another one.",
+    "card_not_available": "This card is not in packs at the moment.",
+    "already_owned": "You already have this card.",
+    "not_a_duplicate": "Your duplicates have changed. Please look again.",
+    "wrong_price": "Your duplicates have changed. Please look again.",
+    "email_exists": "This email already has an account. Sign in below instead.",
+    "email_address_invalid": "That does not look like a working email address.",
+    "otp_disabled": "We could not find an account with that email.",
+    "otp_expired": "That code is not right, or it is too old."
   }
 }

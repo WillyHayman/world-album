@@ -5,7 +5,8 @@ import { createClient } from "@supabase/supabase-js";
 
 export const LOCAL_PASSWORD = "local-only-password";
 
-export async function createStaff(people) {
+/** Full access to the local database, for tests. Refuses any other address. */
+export function localDatabase() {
   const status = execFileSync("supabase", ["status", "-o", "env"], {
     encoding: "utf8",
     stdio: ["ignore", "pipe", "ignore"],
@@ -14,7 +15,11 @@ export async function createStaff(people) {
   const url = value("API_URL");
   if (!url || !["127.0.0.1", "localhost"].includes(new URL(url).hostname))
     throw new Error("This only works with a local Supabase.");
-  const db = createClient(url, value("SECRET_KEY"), { auth: { persistSession: false } });
+  return createClient(url, value("SECRET_KEY"), { auth: { persistSession: false } });
+}
+
+export async function createStaff(people) {
+  const db = localDatabase();
   for (const { email, name, role } of people) {
     const { data, error } = await db.auth.admin.createUser({
       email,

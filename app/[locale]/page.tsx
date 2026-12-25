@@ -1,7 +1,7 @@
 import { getTranslations } from "next-intl/server";
 import { AlbumGrid } from "@/components/album-tile";
-import { SearchForm } from "@/components/search-form";
-import { listWorlds } from "@/features/catalogue/queries";
+import { getPackOdds, listWorlds } from "@/features/catalogue/queries";
+import { PackDesk } from "@/features/player/pack-desk";
 import { Link } from "@/i18n/navigation";
 import { pageLocale } from "@/lib/page-locale";
 
@@ -9,7 +9,8 @@ export const revalidate = 300;
 
 export default async function HomePage({ params }: PageProps<"/[locale]">) {
   const locale = pageLocale((await params).locale);
-  const [t, worlds] = await Promise.all([getTranslations("Home"), listWorlds(locale)]);
+  const [t, worlds, odds] = await Promise.all([getTranslations("Home"), listWorlds(locale), getPackOdds()]);
+  const openable = worlds.flatMap((world) => world.albums).filter((album) => odds[album.slug]);
 
   return (
     <>
@@ -17,7 +18,9 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
         <div className="mx-auto w-full max-w-[1160px] px-4 py-14">
           <h1 className="text-[clamp(38px,6vw,52px)]">{t("title")}</h1>
           <p className="mt-4 mb-7 max-w-[44ch] text-lg">{worlds.length ? t("intro") : t("soon")}</p>
-          {worlds.length > 0 && <SearchForm />}
+          {openable.length > 0 && (
+            <PackDesk albums={openable.map(({ slug, title }) => ({ slug, title }))} odds={odds} />
+          )}
         </div>
       </section>
       {worlds.length > 0 && (

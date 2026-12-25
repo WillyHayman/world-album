@@ -3,8 +3,9 @@ import { getTranslations } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { Art } from "@/components/art";
 import { CollectibleCard } from "@/components/collectible-card";
-import { getCard } from "@/features/catalogue/queries";
+import { getCard, getSwapPrices } from "@/features/catalogue/queries";
 import { formatPartialDate } from "@/features/catalogue/text";
+import { CardStatus } from "@/features/player/card-status";
 import { Link } from "@/i18n/navigation";
 import { tintOf } from "@/lib/accents";
 import { pageLocale } from "@/lib/page-locale";
@@ -25,7 +26,11 @@ export default async function CardPage({ params }: Props) {
   const locale = pageLocale(requested);
   const card = await getCard(slug, locale);
   if (!card) notFound();
-  const [t, kinds] = await Promise.all([getTranslations("CardPage"), getTranslations("Kind")]);
+  const [t, kinds, prices] = await Promise.all([
+    getTranslations("CardPage"),
+    getTranslations("Kind"),
+    getSwapPrices(),
+  ]);
   const number = card.albums[0]?.number;
 
   return (
@@ -56,6 +61,13 @@ export default async function CardPage({ params }: Props) {
               </Link>
             </p>
           ))}
+
+          <CardStatus
+            id={card.id}
+            name={card.name}
+            album={card.albums[0]?.slug}
+            price={card.inPacks && card.rarity && prices ? prices[card.rarity] : null}
+          />
 
           <h2 className="mt-9 text-2xl">{t("facts")}</h2>
           <ul className="border-line mt-3 border-b">

@@ -39,16 +39,16 @@ insert into public.entity_translations (entity_id, locale, name, intro) values
   ('cce2326f-678c-d429-4f54-79adef899786', 'en', 'Yoruba', 'A West African language in which pitch can change what a word means.');
 
 insert into public.cards (id, entity_id, rarity, image_id, status, is_preview) values
-  ('e10acc73-95cd-4486-adae-83bc0b16ce8f', '2ec5b15b-f28f-e18a-49b2-53d1bac61ab8', null, 'b077c488-2add-4460-7b3b-1288dd60ecc4', 'published', true),
-  ('b395ed72-91b7-ad5b-c62e-3099f924bbd1', '9630003e-a94c-309b-802b-5c84ac959542', null, 'cdbfd4f5-866c-2e23-2441-997d819e31b4', 'published', true),
-  ('1c881f68-0a08-671e-bb76-2fc99bad1715', '74e39c19-1cf0-f06f-e520-e1fd2f1716b8', null, '08d07c30-f227-a375-3023-eb3de1fc46b4', 'published', true),
-  ('9e5ebccd-17b6-bf04-4841-ceec3c274f52', '394a757a-1465-1de6-57aa-ce4a57403f27', null, '41b4ee8c-116b-bf96-d359-879f0fb3a32d', 'published', true),
-  ('a3f603db-1ff7-5b48-4aa8-a70c47daef57', '2f3bfd80-17ca-c1e3-dae1-908cd8e41181', null, '41ac7307-67f3-1ac3-be23-860d10d88c75', 'published', true),
-  ('d4fc812f-1c6d-f2cb-34d2-e0df0d0d366f', 'b0c8e5be-f68b-e998-b411-dc8343258025', null, '96df1bda-3aaa-0fc3-d7c9-e4e28d4bd334', 'published', true),
-  ('8222d077-4a48-49f2-6f74-ef38103b244b', '5ab8081b-0cf6-de2a-64ec-eb5593ab1c23', null, '9edecff1-d295-8c21-e0fb-1d609603f8ee', 'published', true),
-  ('47093d03-30be-1936-9d3a-35d54e0e4904', '32ad0d2f-8280-1e49-fa0d-371207c73ad5', null, 'a5680846-3ffc-48e7-4a8e-cbb7a1c02ce2', 'published', true),
-  ('ba9b2632-b332-27c9-4383-49b67c8323b0', 'd0d5f9bf-7731-f259-b708-c2f40f2c2e5e', null, 'f437e52b-a3eb-0202-778f-7a69accd7e9e', 'published', true),
-  ('b6353aa2-01c8-0c78-3f24-c117445c8654', 'cce2326f-678c-d429-4f54-79adef899786', null, '226378dc-dba7-4557-6708-cdb52ec3f4dc', 'published', true);
+  ('e10acc73-95cd-4486-adae-83bc0b16ce8f', '2ec5b15b-f28f-e18a-49b2-53d1bac61ab8', 'common', 'b077c488-2add-4460-7b3b-1288dd60ecc4', 'published', true),
+  ('b395ed72-91b7-ad5b-c62e-3099f924bbd1', '9630003e-a94c-309b-802b-5c84ac959542', 'common', 'cdbfd4f5-866c-2e23-2441-997d819e31b4', 'published', true),
+  ('1c881f68-0a08-671e-bb76-2fc99bad1715', '74e39c19-1cf0-f06f-e520-e1fd2f1716b8', 'common', '08d07c30-f227-a375-3023-eb3de1fc46b4', 'published', true),
+  ('9e5ebccd-17b6-bf04-4841-ceec3c274f52', '394a757a-1465-1de6-57aa-ce4a57403f27', 'common', '41b4ee8c-116b-bf96-d359-879f0fb3a32d', 'published', true),
+  ('a3f603db-1ff7-5b48-4aa8-a70c47daef57', '2f3bfd80-17ca-c1e3-dae1-908cd8e41181', 'common', '41ac7307-67f3-1ac3-be23-860d10d88c75', 'published', true),
+  ('d4fc812f-1c6d-f2cb-34d2-e0df0d0d366f', 'b0c8e5be-f68b-e998-b411-dc8343258025', 'uncommon', '96df1bda-3aaa-0fc3-d7c9-e4e28d4bd334', 'published', true),
+  ('8222d077-4a48-49f2-6f74-ef38103b244b', '5ab8081b-0cf6-de2a-64ec-eb5593ab1c23', 'common', '9edecff1-d295-8c21-e0fb-1d609603f8ee', 'published', true),
+  ('47093d03-30be-1936-9d3a-35d54e0e4904', '32ad0d2f-8280-1e49-fa0d-371207c73ad5', 'uncommon', 'a5680846-3ffc-48e7-4a8e-cbb7a1c02ce2', 'published', true),
+  ('ba9b2632-b332-27c9-4383-49b67c8323b0', 'd0d5f9bf-7731-f259-b708-c2f40f2c2e5e', 'rare', 'f437e52b-a3eb-0202-778f-7a69accd7e9e', 'published', true),
+  ('b6353aa2-01c8-0c78-3f24-c117445c8654', 'cce2326f-678c-d429-4f54-79adef899786', 'uncommon', '226378dc-dba7-4557-6708-cdb52ec3f4dc', 'published', true);
 
 insert into public.album_cards (album_id, card_id, number) values
   ('18e2bb31-0dcc-1518-d949-cd8a6332367a', 'e10acc73-95cd-4486-adae-83bc0b16ce8f', 1),

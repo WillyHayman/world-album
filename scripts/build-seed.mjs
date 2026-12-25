@@ -17,6 +17,8 @@ const insert = (table, columns, rows) =>
     ? `insert into public.${table} (${columns}) values\n${rows.map((r) => `  (${r.map(sql).join(", ")})`).join(",\n")};\n`
     : "";
 
+const STAND_INS = ["common", "uncommon", "rare"];
+
 export function buildSeed() {
   const sources = read("content/sources.json");
   const cards = readdirSync("content/cards")
@@ -57,7 +59,8 @@ export function buildSeed() {
       cards.map((c) => [
         id("card", c.slug),
         id("entity", c.slug),
-        c.rarity,
+        // Real rarities are drawn at approval. Preview cards get stand-ins, so packs can be tried locally.
+        c.rarity ?? STAND_INS[cards.filter((o) => o.album === c.album).indexOf(c) % STAND_INS.length],
         id("image", c.slug),
         "published",
         preview(c),

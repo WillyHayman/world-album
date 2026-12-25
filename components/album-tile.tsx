@@ -1,5 +1,6 @@
 import { useTranslations } from "next-intl";
 import type { AlbumSummary } from "@/features/catalogue/queries";
+import { AlbumCount } from "@/features/player/album-count";
 import { Link } from "@/i18n/navigation";
 import { ACCENTS } from "@/lib/accents";
 import { Art } from "./art";
@@ -20,7 +21,7 @@ export function AlbumTile({ album }: { album: AlbumSummary }) {
         </span>
         <span className="mt-1">{album.description}</span>
         <span className="mt-auto pt-3 text-sm font-semibold">
-          {album.cardCount ? t("count", { count: album.cardCount }) : t("empty")}
+          {album.cardCount ? <AlbumCount slug={album.slug} total={album.cardCount} /> : t("empty")}
         </span>
       </span>
     </Link>

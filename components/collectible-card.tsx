@@ -18,9 +18,11 @@ type Props = {
   rarity: Rarity | null;
   art?: ReactNode;
   tint?: string;
+  /** A short remark on the art, such as "New" or "3 copies". */
+  badge?: string;
 };
 
-export function CollectibleCard({ number, name, kind, rarity, art, tint = tintFor(name) }: Props) {
+export function CollectibleCard({ number, name, kind, rarity, art, tint = tintFor(name), badge }: Props) {
   const t = useTranslations("Rarity");
   return (
     <div
@@ -28,6 +30,11 @@ export function CollectibleCard({ number, name, kind, rarity, art, tint = tintFo
     >
       {number !== undefined && (
         <span className="absolute start-3 top-3 z-1 rounded-[5px] bg-white px-1.5 text-xs">{number}</span>
+      )}
+      {badge && (
+        <span className="bg-red absolute end-3 top-3 z-1 rounded-[5px] px-1.5 text-xs font-semibold text-white">
+          {badge}
+        </span>
       )}
       <div
         aria-hidden

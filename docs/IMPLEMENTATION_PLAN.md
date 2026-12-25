@@ -41,6 +41,8 @@ Database functions and their tests come first, then the interface.
 
 **Exit:** every test listed in [DATABASE.md](DATABASE.md) passes, including simultaneous requests. A guest opens a pack and keeps the cards after signing up. Cutting the network mid-opening loses nothing.
 
+**Status:** built, and all three exit checks pass locally. Moved out: Google sign-in needs a Google account for the project, and captcha needs a provider key; both come with hosting. Usernames and avatars wait until something shows them. XP moves to Slice 4 as a whole; the ledgers hold what is needed to award it for cards collected before then.
+
 ## Slice 4: learn
 Questions, stages, learning pack, XP, achievements.
 

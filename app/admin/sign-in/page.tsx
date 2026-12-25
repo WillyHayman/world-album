@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import { ActionForm, Field, Notice } from "@/components/form";
-import { signIn } from "@/features/editorial/actions";
+import { Notice } from "@/components/form";
+import { SignInForm } from "@/features/editorial/sign-in-form";
 import { BRAND } from "@/lib/brand";
 
 export const metadata: Metadata = { title: "Sign in" };
@@ -17,10 +17,7 @@ export default async function SignInPage({ searchParams }: PageProps<"/admin/sig
           </Notice>
         </div>
       )}
-      <ActionForm action={signIn} submit="Sign in">
-        <Field label="Email" name="email" type="email" autoComplete="username" required />
-        <Field label="Password" name="password" type="password" autoComplete="current-password" required />
-      </ActionForm>
+      <SignInForm />
     </main>
   );
 }

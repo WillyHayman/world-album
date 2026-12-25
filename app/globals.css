@@ -64,6 +64,15 @@
   background: linear-gradient(135deg, #ffe28a, #e3a81c 45%, #fff0bd 55%, #d99a10);
 }
 
+@utility turn-over {
+  animation: turn-over 300ms ease-out;
+}
+@keyframes turn-over {
+  from {
+    transform: rotateY(90deg);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   ::before,

@@ -7,10 +7,13 @@ for (const path of [
   "/albums",
   "/albums/writing-systems",
   "/cards/south-korea",
+  "/collection",
+  "/account",
   "/search?q=korea",
   "/search?q=zzzzzz",
   "/ar-XB",
   "/ar-XB/cards/south-korea",
+  "/ar-XB/account",
   "/ar-XB/styleguide",
 ]) {
   for (const colorScheme of ["light", "dark"] as const) {

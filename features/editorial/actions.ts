@@ -3,6 +3,7 @@
 import { refresh, updateTag } from "next/cache";
 import { redirect } from "next/navigation";
 import { CONTENT_TAG } from "@/lib/supabase";
+import { endSession } from "@/lib/session-actions";
 import { sessionDatabase } from "@/lib/supabase-session";
 import { type CardDoc, cardDocSchema, importSchema } from "./card-doc";
 import { requireStaff, type StaffRole } from "./staff";
@@ -21,23 +22,6 @@ function explain(error: DbError): { error: string } | null {
 }
 
 // Signing in ----------------------------------------------------------------------------------
-
-export async function signIn(_: unknown, form: FormData): Promise<Result> {
-  const db = await sessionDatabase();
-  const { error } = await db.auth.signInWithPassword({
-    email: String(form.get("email")),
-    password: String(form.get("password")),
-  });
-  // The same answer for a wrong email and a wrong password, so nobody can find out who works here.
-  if (error)
-    return {
-      error:
-        error.status === 429
-          ? "Too many tries. Wait a few minutes."
-          : "That email and password do not match.",
-    };
-  redirect("/admin/two-factor");
-}
 
 export async function startTwoFactor(): Promise<Result<{ factorId: string; qr: string; secret: string }>> {
   const db = await sessionDatabase();
@@ -67,7 +51,7 @@ export async function verifyTwoFactor(_: unknown, form: FormData): Promise<Resul
 }
 
 export async function signOut() {
-  await (await sessionDatabase()).auth.signOut({ scope: "local" });
+  await endSession();
   redirect("/admin/sign-in");
 }
 

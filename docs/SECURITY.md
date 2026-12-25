@@ -9,6 +9,7 @@
 | Player reads quiz answers | Answers sit in a schema the API does not expose |
 | Player predicts draws | Server-side cryptographic randomness |
 | Bots farm guest accounts | Captcha, rate limits, no trading in the MVP, so farmed cards have no outlet |
+| Someone registers an address that is not theirs, then waits for it to be given access | The public can only create guests. An address joins an account only after a code sent to it. Staff access needs a confirmed address |
 | Editor publishes something wrong or harmful | Second-person approval, audit log, quick archive |
 | Admin account is taken over | Two-factor sign-in required for every role above player |
 | Secret key leaks | Server-only variables, secret scanning in CI, documented rotation |
@@ -27,6 +28,8 @@ The secret key bypasses row security. It is used only for scheduled work and acc
 | Product analytics, no name or email | Improving the product | 12 months |
 
 No advertising trackers. No sale of data. No free-text bio in the MVP, which removes a moderation burden.
+
+**A known trade-off:** the sign-in form says when an address has no account, and keeping a collection says when it already has one. It saves people from waiting for a code that never comes, but it lets someone check whether an address is registered. Supabase's rate limits slow down checking many. Decide before beta whether that is acceptable.
 
 ## Obligations to confirm with counsel
 
@@ -51,6 +54,7 @@ WCAG 2.2 AA. Every card is readable without its image. Rarity is written, not on
 
 - [ ] All database tests in [DATABASE.md](DATABASE.md) pass in CI
 - [x] Every table has row security, checked by an automated test
+- [ ] The "Before User Created" hook is on in the hosted project, tried by registering directly
 - [ ] Captcha and rate limits live on sign-up, guest creation, packs and answers
 - [x] Two-factor enforced for staff, by the database on every request
 - [ ] Backup restored once, successfully, as a rehearsal

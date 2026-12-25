@@ -12,6 +12,9 @@ export function sessionClient(store: CookieStore) {
   const { NEXT_PUBLIC_SUPABASE_URL: url, NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: key } = parseEnv(process.env);
   if (!url || !key) return null;
   return createServerClient<Database>(url, key, {
+    global: {
+      fetch: (input, init) => fetch(input, { ...init, signal: init?.signal ?? AbortSignal.timeout(15_000) }),
+    },
     cookies: store,
     cookieOptions: { httpOnly: true, sameSite: "lax", secure: url.startsWith("https://") },
   });
@@ -29,6 +32,6 @@ export async function sessionDatabase() {
       }
     },
   });
-  if (!client) throw new Error("The editors' tool needs a database. See README.md.");
+  if (!client) throw new Error("Accounts need a database. See README.md.");
   return client;
 }
