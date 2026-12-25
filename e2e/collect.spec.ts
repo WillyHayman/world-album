@@ -14,6 +14,18 @@ type State = {
 const stateOf = async (page: Page) => (await (await page.request.get("/api/me")).json()).player as State;
 const total = (state: State) => state.cards.reduce((sum, card) => sum + card.quantity, 0);
 
+/** Replaces a player's collection with copies of one card, in the ledger as well, so the balances stay true. */
+async function giveOnly(player: string, card: string, quantity: number) {
+  const db = localDatabase();
+  await db.from("card_ledger").delete().eq("user_id", player).throwOnError();
+  await db.from("user_cards").delete().eq("user_id", player).throwOnError();
+  await db.from("user_cards").insert({ user_id: player, card_id: card, quantity }).throwOnError();
+  await db
+    .from("card_ledger")
+    .insert({ user_id: player, card_id: card, delta: quantity, reason: "pack", operation_id: randomUUID() })
+    .throwOnError();
+}
+
 async function looksRight(page: Page) {
   const { violations } = await new AxeBuilder({ page }).analyze();
   expect(violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target).join(", ")}`)).toEqual([]);
@@ -161,11 +173,7 @@ test("a player swaps duplicates for a missing card", async ({ page }) => {
     .select("id, entities!inner(slug)")
     .in("entities.slug", ["japan"])
     .throwOnError();
-  await db.from("user_cards").delete().eq("user_id", session.user.id).throwOnError();
-  await db
-    .from("user_cards")
-    .insert({ user_id: session.user.id, card_id: cards[0]!.id, quantity: 4 })
-    .throwOnError();
+  await giveOnly(session.user.id, cards[0]!.id, 4);
 
   await page.goto("/cards/nigeria");
   await expect(page.getByRole("heading", { name: "Not in your collection yet" })).toBeVisible();
@@ -219,10 +227,7 @@ test.describe("requests at the same moment", () => {
       .single()
       .throwOnError();
     // Exactly enough for one swap.
-    await admin
-      .from("user_cards")
-      .insert({ user_id: id, card_id: find("japan").id, quantity: rule.swap_price + 1 })
-      .throwOnError();
+    await giveOnly(id, find("japan").id, rule.swap_price + 1);
     const answers = await Promise.all(
       Array.from({ length: 10 }, () =>
         db.rpc("swap_cards", {
