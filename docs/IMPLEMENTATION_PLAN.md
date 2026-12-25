@@ -1,0 +1,58 @@
+# Implementation plan
+
+Vertical slices. Each ends with something a person can use, and does not close until its exit check passes.
+
+**Gate:** application code starts after the prototype test is reviewed. Slice 0 can run alongside it, because it does not depend on the result.
+
+## Slice 0: foundations
+Next.js app, strict TypeScript, linting, formatting, CI, environments, Supabase locally, design tokens, translation set-up.
+
+**Exit:** a pull request runs types, lint, unit, database and browser tests, and gets its own preview. A right-to-left test page renders correctly.
+
+## Slice 1: explore
+Content tables, access rules, public album and card pages, connections, search. Seeded with the ten pilot cards.
+
+**Exit:** a visitor goes from a search result to a card to a connected card on a phone. Unpublished content is unreachable. Hosting choice confirmed.
+
+## Slice 2: content tools
+Admin sign-in, editing, sources, images, review workflow, bulk import.
+
+**Moved up from fifth.** 300 cards take far longer to produce than the software takes to build, so editors need the tool early.
+
+**Exit:** two people take a card from draft to published without help, and cannot skip review.
+
+## Slice 3: collect
+Packs, inventory, guest accounts, sign-up, daily pack, album progress, swaps, completion.
+
+Database functions and their tests come first, then the interface.
+
+**Exit:** every test listed in [DATABASE.md](DATABASE.md) passes, including simultaneous requests. A guest opens a pack and keeps the cards after signing up. Cutting the network mid-opening loses nothing.
+
+## Slice 4: learn
+Questions, stages, learning pack, XP, achievements.
+
+**Exit:** answers are not visible in any network response before answering. No reward can be paid twice.
+
+## Slice 5: ready for people
+Analytics, error tracking, export and deletion, rate limits, performance, accessibility, search metadata, legal pages.
+
+**Exit:** the [security checklist](SECURITY.md) is complete, the performance budget is met, and five new people reach their first card within a minute.
+
+## Slice 6: invited beta
+Invitations, 300 published cards, support and correction routine.
+
+**Exit:** four weeks of data and a decision on Phase 2.
+
+## Definition of done
+Works end to end, checks permissions in the database, handles empty, slow and failed states, works by keyboard and on a phone, has tests for what could break, sends its events, and the relevant document is updated.
+
+## What is needed to start Slice 0
+
+| Needed | Who |
+|---|---|
+| Two Supabase projects, `world-album-dev` and `world-album-prod`, in an organisation separate from any other product. An EU region suits EU and Israeli testers | Willy |
+| A Vercel account for the project | Willy |
+| A dedicated cloud environment for this repository. The current one is shared with another product and blocks the hosted Supabase service. Docker does run in it, once started by hand | Willy approves, Claude proposes |
+| Keys saved in each service's settings, never in chat or GitHub | Willy |
+
+PostHog, Sentry, email and Google sign-in accounts can wait until Slices 3 to 5.
