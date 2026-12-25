@@ -103,8 +103,7 @@
     "open": "Open your {pack}",
     "opening": "Opening your pack…",
     "none": "You have opened today's packs",
-    "next": "Your next daily pack arrives {time}. In the meantime, read your new cards or swap your duplicates.",
-    "seeCollection": "See your collection",
+    "next": "Your next daily pack arrives {time}.",
     "odds": "The odds for {album}",
     "oddsNote": "The chance for each card in the pack. Packs are always free.",
     "turn": "Turn over your cards",
@@ -116,7 +115,8 @@
     "another": "Open your {pack}",
     "close": "Done",
     "safe": "Your pack is safe",
-    "retry": "Try again"
+    "retry": "Try again",
+    "learning": "Learning pack"
   },
   "Mine": {
     "have": "In your collection",
@@ -184,6 +184,105 @@
     "email_exists": "This email already has an account. Sign in below instead.",
     "email_address_invalid": "That does not look like a working email address.",
     "otp_disabled": "We could not find an account with that email.",
-    "otp_expired": "That code is not right, or it is too old."
+    "otp_expired": "That code is not right, or it is too old.",
+    "card_not_owned": "You can answer once this card is in your collection.",
+    "question_changed": "This question has just been changed. Reload the page to see the new one."
+  },
+  "Learn": {
+    "title": "One question",
+    "notOwned": "Collect this card to answer its question.",
+    "wrong": "Not quite. Look at the facts again and have another go. Wrong answers cost nothing.",
+    "right": "Right!",
+    "mastered": "You mastered this card.",
+    "next": "Next question: {name}",
+    "goal": "Learning pack: {count} of {goal} right answers today",
+    "goalHint": "{goal} right answers in a day earn a free pack. The facts on each card help.",
+    "earned": "You earned today's learning pack.",
+    "openPack": "Open your packs",
+    "answered": "You have answered the questions on all your cards. New cards bring new questions.",
+    "start": "Answer a question about {name}"
+  },
+  "Stage": {
+    "label": "Your progress with this card",
+    "discovered": "Discovered",
+    "collected": "Collected",
+    "explored": "Explored",
+    "mastered": "Mastered",
+    "done": "{stage}, reached",
+    "todo": "{stage}, not yet"
+  },
+  "Rewards": {
+    "xp": "+{xp} XP",
+    "achievement": "New achievement: {name}"
+  },
+  "ProgressPage": {
+    "title": "Your progress",
+    "level": "Level {level}",
+    "xp": "{xp} XP. Level {next} starts at {goal}.",
+    "how": "You earn XP for new cards, for reading and mastering them, and for finishing albums. XP cannot be spent or bought.",
+    "explored": "Explored",
+    "mastered": "Mastered",
+    "collected": "Collected",
+    "albums": "Finished albums",
+    "noAlbums": "No finished albums yet.",
+    "achievements": "Achievements",
+    "unlocked": "Reached",
+    "count": "{value} of {goal}",
+    "empty": "Your progress starts with your first pack.",
+    "link": "See your progress"
+  },
+  "Achievement": {
+    "first_card": {
+      "name": "First find",
+      "how": "Collect a card."
+    },
+    "first_explored": {
+      "name": "Curious",
+      "how": "Read the page of a card you own."
+    },
+    "first_mastered": {
+      "name": "Got it",
+      "how": "Master a card by answering its question."
+    },
+    "three_worlds": {
+      "name": "Three worlds",
+      "how": "Explore a card in three different worlds."
+    },
+    "first_bridge": {
+      "name": "Bridge builder",
+      "how": "Explore two connected cards from different worlds."
+    },
+    "first_learning_pack": {
+      "name": "Learned it, earned it",
+      "how": "Earn a learning pack."
+    },
+    "three_worlds_mastered": {
+      "name": "All-rounder",
+      "how": "Master a card in three different worlds."
+    },
+    "first_swap": {
+      "name": "Fair trade",
+      "how": "Swap duplicates for a card you want."
+    },
+    "five_everywhere": {
+      "name": "At home everywhere",
+      "how": "Explore five cards in every world."
+    },
+    "ten_bridges": {
+      "name": "Web of the world",
+      "how": "Explore ten connections between different worlds."
+    },
+    "fifty_explored": {
+      "name": "Fifty stories",
+      "how": "Explore fifty cards."
+    },
+    "first_album": {
+      "name": "Full album",
+      "how": "Finish an album."
+    },
+    "album_worlds": {
+      "name": "The whole shelf",
+      "how": "Finish an album in three different worlds."
+    }
   }
 }

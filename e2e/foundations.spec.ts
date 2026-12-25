@@ -9,11 +9,13 @@ for (const path of [
   "/cards/south-korea",
   "/collection",
   "/account",
+  "/progress",
   "/search?q=korea",
   "/search?q=zzzzzz",
   "/ar-XB",
   "/ar-XB/cards/south-korea",
   "/ar-XB/account",
+  "/ar-XB/progress",
   "/ar-XB/styleguide",
 ]) {
   for (const colorScheme of ["light", "dark"] as const) {

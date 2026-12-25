@@ -9,17 +9,20 @@ import { inTime } from "@/lib/in-time";
 import { swapCards } from "./actions";
 import { chooseSpend, countSpare } from "./choose-spend";
 import { usePlayer } from "./player-provider";
-import type { Trouble } from "./types";
+import { RewardList } from "./reward-list";
+import { StageTrack } from "./stage-track";
+import type { Opening, Trouble } from "./types";
 
 type Props = {
   id: string;
+  slug: string;
   name: string;
   album?: string;
   /** Null when the card is not in packs. */ price: number | null;
 };
 
 /** What this card means to the player: owned, or missing with the ways to get it. Visitors see nothing. */
-export function CardStatus({ id, name, album, price }: Props) {
+export function CardStatus({ id, slug, name, album, price }: Props) {
   const { state, refresh } = usePlayer();
   const t = useTranslations("Mine");
   const pack = useTranslations("Pack");
@@ -27,7 +30,7 @@ export function CardStatus({ id, name, album, price }: Props) {
   const locale = useLocale();
   const [busy, start] = useTransition();
   const [trouble, setTrouble] = useState<Trouble>();
-  const [finished, setFinished] = useState<string[]>();
+  const [finished, setFinished] = useState<Omit<Opening, "cards">>();
   /** One id per attempt, kept for retries, so a lost answer cannot make the player pay twice. */
   const operation = useRef<string>(undefined);
   if (!state) return null;
@@ -48,7 +51,7 @@ export function CardStatus({ id, name, album, price }: Props) {
         if (result.trouble !== undefined) {
           operation.current = undefined;
           setTrouble(result.trouble);
-        } else setFinished(result.data.completed.map((done) => done.title));
+        } else setFinished(result.data);
         await refresh();
       } catch {
         setTrouble("offline");
@@ -60,15 +63,18 @@ export function CardStatus({ id, name, album, price }: Props) {
     <section className="bg-panel rounded-card mt-6 grid gap-3 p-5">
       {finished && (
         <Notice tone="done">
-          {[t("swapDone", { name }), ...finished.map((title) => pack("finished", { album: title }))].join(
-            " ",
-          )}
+          {[
+            t("swapDone", { name }),
+            ...finished.completed.map((album) => pack("finished", { album: album.title })),
+          ].join(" ")}
         </Notice>
       )}
+      {finished && <RewardList rewards={finished.rewards} />}
       {owned ? (
         <>
           <h2 className="text-xl">{t("have")}</h2>
           {owned.quantity > 1 && <p>{t("copies", { count: owned.quantity })}</p>}
+          <StageTrack stage={state.stages[slug]} />
         </>
       ) : (
         <>

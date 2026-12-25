@@ -1,36 +1,10 @@
 import { randomUUID } from "node:crypto";
-import AxeBuilder from "@axe-core/playwright";
 import { createClient } from "@supabase/supabase-js";
-import { expect, type Page, test } from "@playwright/test";
+import { expect, test } from "@playwright/test";
 import { localDatabase } from "../scripts/local-staff.mjs";
+import { giveOnly, looksRight, playerId, type State, stateOf, total } from "./players";
 
 test.use({ actionTimeout: 8000 });
-
-type State = {
-  packs: { id: string; type: string }[];
-  cards: { id: string; slug: string; rarity: string; quantity: number }[];
-  guest: boolean;
-};
-const stateOf = async (page: Page) => (await (await page.request.get("/api/me")).json()).player as State;
-const total = (state: State) => state.cards.reduce((sum, card) => sum + card.quantity, 0);
-
-/** Replaces a player's collection with copies of one card, in the ledger as well, so the balances stay true. */
-async function giveOnly(player: string, card: string, quantity: number) {
-  const db = localDatabase();
-  await db.from("card_ledger").delete().eq("user_id", player).throwOnError();
-  await db.from("user_cards").delete().eq("user_id", player).throwOnError();
-  await db.from("user_cards").insert({ user_id: player, card_id: card, quantity }).throwOnError();
-  await db
-    .from("card_ledger")
-    .insert({ user_id: player, card_id: card, delta: quantity, reason: "pack", operation_id: randomUUID() })
-    .throwOnError();
-}
-
-async function looksRight(page: Page) {
-  const { violations } = await new AxeBuilder({ page }).analyze();
-  expect(violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target).join(", ")}`)).toEqual([]);
-  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0);
-}
 
 /** Reads the newest code that the local mailbox received for an address. */
 async function emailedCode(address: string) {
@@ -166,14 +140,12 @@ test("a player swaps duplicates for a missing card", async ({ page }) => {
   await page.getByRole("button", { name: "Turn over all" }).click();
   // Make the outcome of the pack certain: four Japans, and Nigeria missing.
   const db = localDatabase();
-  const token = (await page.context().cookies()).find((cookie) => cookie.name.endsWith("auth-token"))!.value;
-  const session = JSON.parse(Buffer.from(token.replace(/^base64-/, ""), "base64url").toString());
   const { data: cards } = await db
     .from("cards")
     .select("id, entities!inner(slug)")
     .in("entities.slug", ["japan"])
     .throwOnError();
-  await giveOnly(session.user.id, cards[0]!.id, 4);
+  await giveOnly(await playerId(page), [cards[0]!.id], 4);
 
   await page.goto("/cards/nigeria");
   await expect(page.getByRole("heading", { name: "Not in your collection yet" })).toBeVisible();
@@ -227,7 +199,7 @@ test.describe("requests at the same moment", () => {
       .single()
       .throwOnError();
     // Exactly enough for one swap.
-    await giveOnly(id, find("japan").id, rule.swap_price + 1);
+    await giveOnly(id, [find("japan").id], rule.swap_price + 1);
     const answers = await Promise.all(
       Array.from({ length: 10 }, () =>
         db.rpc("swap_cards", {

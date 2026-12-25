@@ -6,6 +6,7 @@ import { CollectibleCard } from "@/components/collectible-card";
 import { getCard, getSwapPrices } from "@/features/catalogue/queries";
 import { formatPartialDate } from "@/features/catalogue/text";
 import { CardStatus } from "@/features/player/card-status";
+import { Learn } from "@/features/player/learn";
 import { Link } from "@/i18n/navigation";
 import { tintOf } from "@/lib/accents";
 import { pageLocale } from "@/lib/page-locale";
@@ -63,7 +64,9 @@ export default async function CardPage({ params }: Props) {
           ))}
 
           <CardStatus
+            key={slug}
             id={card.id}
+            slug={slug}
             name={card.name}
             album={card.albums[0]?.slug}
             price={card.inPacks && card.rarity && prices ? prices[card.rarity] : null}
@@ -89,6 +92,7 @@ export default async function CardPage({ params }: Props) {
               </li>
             ))}
           </ul>
+          {card.question && <Learn key={slug} id={card.id} slug={slug} question={card.question} />}
           {card.checkedAt && !card.isPreview && (
             <p className="text-soft mt-3 text-sm">
               {t("checked", { date: formatPartialDate(card.checkedAt, locale) })}

@@ -48,6 +48,8 @@ Questions, stages, learning pack, XP, achievements.
 
 **Exit:** answers are not visible in any network response before answering. No reward can be paid twice.
 
+**Status:** built, and both exit checks pass locally. The questions on the ten pilot cards still need a reviewer, like everything else on them.
+
 ## Slice 5: ready for people
 Analytics, error tracking, export and deletion, rate limits, performance, accessibility, search metadata, legal pages.
 

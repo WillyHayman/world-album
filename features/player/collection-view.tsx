@@ -9,6 +9,7 @@ import { Link } from "@/i18n/navigation";
 import { RARITIES } from "@/lib/rarity";
 import { countSpare } from "./choose-spend";
 import { usePlayer } from "./player-provider";
+import { LevelBar } from "./level-bar";
 import { SaveReminder } from "./save-reminder";
 
 type Filter = "all" | "duplicates" | (typeof RARITIES)[number];
@@ -65,6 +66,7 @@ export function CollectionView() {
   return (
     <>
       <SaveReminder />
+      <LevelBar />
       <div className="mb-6 flex flex-wrap gap-2">
         {filters.map(([value, label]) => (
           <button

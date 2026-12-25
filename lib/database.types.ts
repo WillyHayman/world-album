@@ -3,6 +3,28 @@ export type Json = string | number | boolean | null | { [key: string]: Json | un
 export type Database = {
   public: {
     Tables: {
+      achievements: {
+        Row: {
+          code: string;
+          goal: number;
+          metric: string;
+          position: number;
+        };
+        ComputedFields: never;
+        Insert: {
+          code: string;
+          goal: number;
+          metric: string;
+          position: number;
+        };
+        Update: {
+          code?: string;
+          goal?: number;
+          metric?: string;
+          position?: number;
+        };
+        Relationships: [];
+      };
       album_cards: {
         Row: {
           album_id: string;
@@ -266,6 +288,39 @@ export type Database = {
             columns: ["card_id"];
             isOneToOne: false;
             referencedRelation: "cards";
+            referencedColumns: ["id"];
+          },
+        ];
+      };
+      card_progress: {
+        Row: {
+          discovered_at: string;
+          entity_id: string;
+          explored_at: string | null;
+          mastered_at: string | null;
+          user_id: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          discovered_at?: string;
+          entity_id: string;
+          explored_at?: string | null;
+          mastered_at?: string | null;
+          user_id: string;
+        };
+        Update: {
+          discovered_at?: string;
+          entity_id?: string;
+          explored_at?: string | null;
+          mastered_at?: string | null;
+          user_id?: string;
+        };
+        Relationships: [
+          {
+            foreignKeyName: "card_progress_entity_id_fkey";
+            columns: ["entity_id"];
+            isOneToOne: false;
+            referencedRelation: "entities";
             referencedColumns: ["id"];
           },
         ];
@@ -789,6 +844,103 @@ export type Database = {
         };
         Relationships: [];
       };
+      question_attempts: {
+        Row: {
+          day: string;
+          operation_id: string | null;
+          question_id: string;
+          user_id: string;
+          wrong: number;
+        };
+        ComputedFields: never;
+        Insert: {
+          day: string;
+          operation_id?: string | null;
+          question_id: string;
+          user_id: string;
+          wrong?: number;
+        };
+        Update: {
+          day?: string;
+          operation_id?: string | null;
+          question_id?: string;
+          user_id?: string;
+          wrong?: number;
+        };
+        Relationships: [
+          {
+            foreignKeyName: "question_attempts_question_id_fkey";
+            columns: ["question_id"];
+            isOneToOne: false;
+            referencedRelation: "questions";
+            referencedColumns: ["id"];
+          },
+        ];
+      };
+      question_translations: {
+        Row: {
+          locale: string;
+          options: string[];
+          question_id: string;
+          text: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          locale: string;
+          options: string[];
+          question_id: string;
+          text: string;
+        };
+        Update: {
+          locale?: string;
+          options?: string[];
+          question_id?: string;
+          text?: string;
+        };
+        Relationships: [
+          {
+            foreignKeyName: "question_translations_question_id_fkey";
+            columns: ["question_id"];
+            isOneToOne: false;
+            referencedRelation: "questions";
+            referencedColumns: ["id"];
+          },
+        ];
+      };
+      questions: {
+        Row: {
+          entity_id: string;
+          fact_id: string | null;
+          id: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          entity_id: string;
+          fact_id?: string | null;
+          id?: string;
+        };
+        Update: {
+          entity_id?: string;
+          fact_id?: string | null;
+          id?: string;
+        };
+        Relationships: [
+          {
+            foreignKeyName: "questions_entity_id_fkey";
+            columns: ["entity_id"];
+            isOneToOne: true;
+            referencedRelation: "entities";
+            referencedColumns: ["id"];
+          },
+          {
+            foreignKeyName: "questions_fact_id_fkey";
+            columns: ["fact_id"];
+            isOneToOne: false;
+            referencedRelation: "facts";
+            referencedColumns: ["id"];
+          },
+        ];
+      };
       rarity_rules: {
         Row: {
           rarity: Database["public"]["Enums"]["rarity"];
@@ -936,6 +1088,36 @@ export type Database = {
           },
         ];
       };
+      user_achievements: {
+        Row: {
+          code: string;
+          operation_id: string;
+          unlocked_at: string;
+          user_id: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          code: string;
+          operation_id: string;
+          unlocked_at?: string;
+          user_id: string;
+        };
+        Update: {
+          code?: string;
+          operation_id?: string;
+          unlocked_at?: string;
+          user_id?: string;
+        };
+        Relationships: [
+          {
+            foreignKeyName: "user_achievements_code_fkey";
+            columns: ["code"];
+            isOneToOne: false;
+            referencedRelation: "achievements";
+            referencedColumns: ["code"];
+          },
+        ];
+      };
       user_cards: {
         Row: {
           card_id: string;
@@ -966,11 +1148,64 @@ export type Database = {
           },
         ];
       };
+      xp_ledger: {
+        Row: {
+          amount: number;
+          at: string;
+          operation_id: string;
+          reason: string;
+          reference_id: string;
+          user_id: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          amount: number;
+          at?: string;
+          operation_id: string;
+          reason: string;
+          reference_id: string;
+          user_id: string;
+        };
+        Update: {
+          amount?: number;
+          at?: string;
+          operation_id?: string;
+          reason?: string;
+          reference_id?: string;
+          user_id?: string;
+        };
+        Relationships: [
+          {
+            foreignKeyName: "xp_ledger_reason_fkey";
+            columns: ["reason"];
+            isOneToOne: false;
+            referencedRelation: "xp_rules";
+            referencedColumns: ["reason"];
+          },
+        ];
+      };
+      xp_rules: {
+        Row: {
+          reason: string;
+          xp: number;
+        };
+        ComputedFields: never;
+        Insert: {
+          reason: string;
+          xp: number;
+        };
+        Update: {
+          reason?: string;
+          xp?: number;
+        };
+        Relationships: [];
+      };
     };
     Views: {
       [_ in never]: never;
     };
     Functions: {
+      answer_question: { Args: { answer: string; in_locale?: string; question_id: string }; Returns: Json };
       archive_card: { Args: { card_slug: string; reason: string; seen_version: number }; Returns: undefined };
       card_problems: {
         Args: { card_slug: string };
@@ -1054,6 +1289,7 @@ export type Database = {
         Args: { in_locale?: string; operation_id: string; spend: Json; wanted: string };
         Returns: Json;
       };
+      visit_card: { Args: { card_slug: string }; Returns: Json };
     };
     Enums: {
       content_status: "draft" | "in_review" | "approved" | "published" | "archived";

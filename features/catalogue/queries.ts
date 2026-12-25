@@ -79,6 +79,7 @@ export async function getCard(slug: string, locale: string) {
       `slug, kind, entity_translations(locale, name, intro),
        cards(id, edition, rarity, in_packs, is_preview, created_at, images(path, credit),
          album_cards(number, albums(slug, album_translations(locale, title)))),
+       questions(id, question_translations(locale, text, options)),
        facts(position, as_of, checked_at, fact_translations(locale, text),
          fact_sources(position, sources(url, publisher))),
        links:entity_links!entity_links_from_id_fkey(position, entity_link_translations(locale, note),
@@ -97,6 +98,7 @@ export async function getCard(slug: string, locale: string) {
     checkedAt: fact.checked_at,
     sources: fact.fact_sources.sort(byPosition).map(({ sources }) => sources),
   }));
+  const question = data.questions && pick(data.questions.question_translations, locale);
   const checks = facts.map((fact) => fact.checkedAt);
 
   return {
@@ -115,6 +117,8 @@ export async function getCard(slug: string, locale: string) {
       title: pick(albums.album_translations, locale)?.title ?? albums.slug,
     })),
     facts,
+    question: data.questions &&
+      question && { id: data.questions.id, text: question.text, options: question.options },
     /** The oldest check, so the page never claims to be fresher than its stalest fact. */
     checkedAt: checks.every((date) => date !== null) ? (checks.sort()[0] ?? null) : null,
     connections: data.links.sort(byPosition).flatMap(({ target, entity_link_translations: notes }) => {

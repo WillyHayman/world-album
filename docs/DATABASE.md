@@ -2,9 +2,9 @@
 
 Postgres on Supabase. The migrations are the exact truth; this explains the design.
 
-**Built so far (Slices 1 to 3):** the content tables, connections, search, the editors' side, and packs, collections, swaps and album completion. Not yet built: questions, progress, XP, achievements, card reports, `entity_categories`, `link_kinds`, and the columns `difficulty` and `attributes`. For now each connection carries its own short note in `entity_link_translations`, because written notes read better than generated ones.
+**Built so far (Slices 1 to 4):** the content tables, connections, search, the editors' side, packs, collections, swaps, album completion, questions, stages, XP and achievements. Not yet built: card reports, `entity_categories`, `link_kinds`, and the columns `difficulty` and `attributes`. For now each connection carries its own short note in `entity_link_translations`, because written notes read better than generated ones.
 
-**How editing works.** Staff work on a copy of the whole card, `card_drafts.doc`. `publish_card` copies it into the content tables in one transaction and keeps it as `live_doc`. So a live card stays unchanged while someone edits it, and unpublished text never enters the tables visitors can read. Each card's question stays in `doc` until Slice 4 gives questions their own tables.
+**How editing works.** Staff work on a copy of the whole card, `card_drafts.doc`. `publish_card` copies it into the content tables in one transaction and keeps it as `live_doc`. So a live card stays unchanged while someone edits it, and unpublished text never enters the tables visitors can read. Whenever `live_doc` changes, a trigger writes the card's question and its answer.
 
 | Table | Holds |
 |---|---|
@@ -38,26 +38,26 @@ This is the plan for all tables. All tables have `created_at`; content tables al
 | `album_cards` | `album_id`, `card_id`, `number`, `required` | Unique per album on `card_id` and on `number` |
 | `facts` | `entity_id`, `position`, `as_of`, `checked_at`, `status` | Belong to the entity, so every edition shares them |
 | `sources`, `fact_sources` | `url`, `publisher`, `retrieved_at`, `licence` | A fact can have several sources |
-| `questions` | `entity_id`, `fact_id`, `kind`, `status` | Tied to the reviewed fact behind it |
+| `questions` | `entity_id` (unique), `fact_id` | One for each subject, tied to the reviewed fact behind it |
 | `images` | `path`, `creator`, `source_url`, `licence`, `credit` | Licence and credit are required |
 
 **Translations.** `entity_translations`, `card_translations`, `album_translations`, `category_translations`, `fact_translations`, `question_translations`: parent id, `locale`, and the text. Primary key (`parent_id`, `locale`). English is required to publish.
 
-**Private answers.** `private.question_answers` holds the right option and explanation. The `private` schema is not exposed through the API.
+**Private answers.** `private.question_answers` holds which option is right. The `private` schema is not exposed through the API. The explanation shown after a right answer is the fact itself. Options are stored in alphabetical order, so their order gives nothing away.
 
 ## Players
 
 | Table | Key columns | Notes |
 |---|---|---|
 | `profiles` | `user_id`, `username`, `avatar`, `locale`, `age_confirmed_at` | Username unique, case-insensitive |
-| `player_stats` | `user_id`, `xp` | A cached total, written only by functions |
 | `user_cards` | `user_id`, `card_id`, `quantity`, `first_acquired_at` | Primary key (`user_id`, `card_id`); `quantity > 0` |
 | `card_ledger` | `user_id`, `card_id`, `delta`, `reason`, `operation_id` | Append-only. Explains every change to `user_cards` |
-| `xp_ledger` | `user_id`, `amount`, `reason`, `reference_id` | Append-only. Unique on user, reason, reference: a reward cannot be paid twice |
+| `xp_ledger` | `user_id`, `reason`, `reference_id`, `amount`, `operation_id` | Append-only. Key on user, reason, reference: a reward cannot be paid twice. The total is always added up from here |
+| `xp_rules` | `reason`, `xp` | New card 10, explored 5, mastered 20, album 100 |
 | `card_progress` | `user_id`, `entity_id`, `discovered_at`, `explored_at`, `mastered_at` | |
-| `question_attempts` | `user_id`, `question_id`, `correct`, `day` | |
+| `question_attempts` | `user_id`, `question_id`, `day`, `wrong`, `operation_id` | One row a day for each question. `operation_id` marks the first right answer |
 | `album_completions` | `user_id`, `album_id`, `completed_at` | Primary key on both: rewarded once |
-| `achievements`, `user_achievements` | `code`, `rule jsonb`, `xp` | |
+| `achievements`, `user_achievements` | `code`, `metric`, `goal` | 13 of them. Each is a number from `private.metrics` reaching its goal. They give no XP. Their wording is in `messages/` |
 | `card_reports` | `card_id`, `user_id`, `message`, `status` | |
 | `audit_log` | `actor_id`, `action`, `target`, `before`, `after` | Admin changes |
 
@@ -67,14 +67,14 @@ Album progress is counted from `album_cards` and `user_cards`. No percentage is 
 
 | Table | Key columns | Notes |
 |---|---|---|
-| `pack_types` | `code`, `size`, `active` | `starter` 5 cards, `daily` 3 |
+| `pack_types` | `code`, `size`, `active` | `starter` 5 cards, `daily` 3, `learning` 3 |
 | `rarity_rules` | `rarity`, `weight`, `swap_price` | 55/25/13/6/1 and 2/3/4/6/8. Public |
 | `pack_grants` | `user_id`, `pack_type`, `grant_key`, `valid_on`, `opened_at` | The right to open one pack. Unique (`user_id`, `grant_key`) |
 | `pack_openings` | `grant_id`, `user_id`, `album_id`, `odds jsonb`, `opened_at` | Unique `grant_id`. Keeps the odds as they were |
 | `pack_opening_cards` | `opening_id`, `position`, `card_id`, `was_new` | |
 | `swaps` | `user_id`, `operation_id`, `card_id`, `spent` | One row per finished swap |
 
-`grant_key` examples: `starter`, `daily:2027-01-15`, `learning:2027-01-15`. The unique constraint is what makes one pack a day true. A daily pack opens only on its own UTC day, so they do not pile up.
+`grant_key` examples: `starter`, `daily:2027-01-15`, `learning:2027-01-15`. The unique constraint is what makes one pack a day true. A daily pack opens only on its own UTC day, so they do not pile up. A learning pack was earned, so it waits.
 
 Every function below first locks the player for the length of the transaction. One player's requests therefore run one at a time, and different players never wait for each other.
 
@@ -98,9 +98,17 @@ Hands out the starter pack and today's pack if they are due, then returns packs,
 
 `operation_id` makes retries safe. Every spent card must keep a quantity of at least one. The total must equal the price for the wanted card's rarity. That card must be missing and available in packs.
 
-### `answer_question(question_id, option)`
+### `visit_card(card_slug)`
 
-Records the attempt, returns whether it was right with the explanation, and marks mastery once. On the third different question answered correctly that day it creates the learning grant. Only a player's first correct answer to each question counts, so questions cannot be farmed.
+Called when the end of the facts comes into view. A card the player owns becomes explored; any other becomes discovered.
+
+### `answer_question(question_id, answer)`
+
+The player must own the card. A wrong answer costs nothing and the reply says only that it was wrong. The first right answer marks the card mastered, and explored if it was not. The third in one day creates that day's learning pack. Later right answers to the same question return the same reply and earn nothing, so questions cannot be farmed and a lost reply can be asked for again.
+
+`answer` is the text of the option, not its place, so a page that is slightly out of date cannot turn a right answer into a wrong one.
+
+**Rewards.** Everything an action earns is stored with its `operation_id`. `open_pack`, `swap_cards`, `visit_card` and `answer_question` read it back from there, so a retry shows the same XP and achievements.
 
 Consequence: a player who has mastered every card they own can earn no more learning packs until they find new ones. Phase 2's repeat reviews should lift that limit.
 

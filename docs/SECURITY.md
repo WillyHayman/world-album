@@ -6,7 +6,7 @@
 |---|---|
 | Player gives themselves cards or XP | No direct writes. Database functions only, with row security behind them |
 | Player replays or races a pack request | One-time grants, row locks, stored result returned on retry |
-| Player reads quiz answers | Answers sit in a schema the API does not expose |
+| Player reads quiz answers | Answers sit in a schema the API does not expose. Options are always in alphabetical order. A browser test reads everything the page receives. The facts on the page do hold the answer: that is the point |
 | Player predicts draws | Server-side cryptographic randomness |
 | Bots farm guest accounts | Captcha, rate limits, no trading in the MVP, so farmed cards have no outlet |
 | Someone registers an address that is not theirs, then waits for it to be given access | The public can only create guests. An address joins an account only after a code sent to it. Staff access needs a confirmed address |

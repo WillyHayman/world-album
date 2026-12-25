@@ -11,7 +11,9 @@ import { createGuest } from "@/lib/auth-client";
 import { inTime } from "@/lib/in-time";
 import { storeSession } from "@/lib/session-actions";
 import { openPack } from "./actions";
+import { LearnNext } from "./learn";
 import { usePlayer } from "./player-provider";
+import { RewardList } from "./reward-list";
 import { asTrouble, type Opening, type Pack, type Trouble } from "./types";
 
 type Stage =
@@ -122,15 +124,12 @@ export function PackDesk({ albums, odds }: { albums: { slug: string; title: stri
                   weekday: "long",
                   hour: "numeric",
                   minute: "2-digit",
+                  // The player\'s own clock. Without this it would be the server\'s.
+                  timeZone: Intl.DateTimeFormat().resolvedOptions().timeZone,
                 }),
               })}
             </p>
-            <Link
-              href="/collection"
-              className="mt-2 inline-flex min-h-11 items-center font-semibold underline"
-            >
-              {t("seeCollection")}
-            </Link>
+            <LearnNext />
           </>
         )}
       </div>
@@ -242,6 +241,7 @@ function Reveal({ opening, nextPack, onNext, onClose }: RevealProps) {
               {t("finished", { album: album.title })}
             </p>
           ))}
+        {done && <RewardList rewards={opening.rewards} />}
       </div>
       <ul className="flex flex-wrap justify-center gap-4">
         {opening.cards.map((card, i) => (

@@ -2,7 +2,7 @@
 
 import { contentLocale } from "@/features/catalogue/text";
 import { sessionDatabase } from "@/lib/supabase-session";
-import { asTrouble, type Finished, type Opening, type Trouble } from "./types";
+import { asTrouble, type Answer, type Opening, type Rewards, type Trouble } from "./types";
 
 type Result<T> = { trouble: Trouble; data?: undefined } | { trouble?: undefined; data: T };
 
@@ -28,7 +28,7 @@ export async function swapCards(
   wanted: string,
   spend: Record<string, number>,
   locale: string,
-): Promise<Result<{ completed: Finished }>> {
+): Promise<Result<Omit<Opening, "cards">>> {
   const db = await sessionDatabase();
   const { data, error } = await db.rpc("swap_cards", {
     operation_id: operationId,
@@ -36,7 +36,27 @@ export async function swapCards(
     spend,
     in_locale: contentLocale(locale),
   });
-  return error ? { trouble: troubleOf(error) } : { data: data as { completed: Finished } };
+  return error ? { trouble: troubleOf(error) } : { data: data as Omit<Opening, "cards"> };
+}
+
+/** Records that the player read a card's page. */
+export async function visitCard(slug: string): Promise<Result<Rewards>> {
+  const { data, error } = await (await sessionDatabase()).rpc("visit_card", { card_slug: slug });
+  return error ? { trouble: troubleOf(error) } : { data: data as Rewards };
+}
+
+export async function answerQuestion(
+  questionId: string,
+  answer: string,
+  locale: string,
+): Promise<Result<Answer>> {
+  const db = await sessionDatabase();
+  const { data, error } = await db.rpc("answer_question", {
+    question_id: questionId,
+    answer,
+    in_locale: contentLocale(locale),
+  });
+  return error ? { trouble: troubleOf(error) } : { data: data as Answer };
 }
 
 export async function confirmAge(): Promise<Result<true>> {

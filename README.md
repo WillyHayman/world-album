@@ -2,7 +2,7 @@
 
 Collect the world. A collectible knowledge platform: open packs, fill albums, learn as you go.
 
-**Status:** visitors can browse, search, open packs, fill albums, swap duplicates and keep their collection with an email address (Slices 1 and 3). Editors can write, review and publish cards at `/admin` (Slice 2). Nothing is live. Slice 4 is learning: questions, the learning pack and XP.
+**Status:** visitors can browse, search, open packs, fill albums, swap duplicates, answer questions to earn more packs, and keep their collection with an email address (Slices 1, 3 and 4). Editors can write, review and publish cards at `/admin` (Slice 2). Nothing is live. Slice 5 makes it ready for people: analytics, export and deletion, rate limits and legal pages.
 
 | Start here | What it holds |
 |---|---|
