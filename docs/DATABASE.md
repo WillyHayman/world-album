@@ -1,6 +1,12 @@
 # Database
 
-Postgres on Supabase. This is the design for the first migrations. All tables have `created_at`; content tables also have `updated_at`.
+Postgres on Supabase. The migrations are the exact truth; this explains the design.
+
+**Built so far (Slice 1):** the content tables, connections, search and their access rules. Not yet built: questions, `entity_categories`, `link_kinds`, everything under Players and Packs, and columns those slices need (`in_packs`, `difficulty`, `attributes`). For now each connection carries its own short note in `entity_link_translations`, because written notes read better than generated ones.
+
+**Preview cards.** Unchecked cards carry `is_preview`, and their pages say so. The database refuses them unless the session sets `app.allow_preview`, which only the local seed file does.
+
+This is the plan for all tables. All tables have `created_at`; content tables also have `updated_at`.
 
 ## Content
 

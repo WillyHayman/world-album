@@ -1,11 +1,15 @@
 {
   "Common": {
-    "skip": "Skip to content"
+    "skip": "Skip to content",
+    "menu": "Main",
+    "albums": "Albums",
+    "search": "Search"
   },
   "Home": {
     "title": "Collect the world",
-    "intro": "Open packs, fill albums and find out how everything connects.",
-    "soon": "We are building it now."
+    "intro": "Every card is a small discovery, and every discovery leads to another.",
+    "browse": "Browse the albums",
+    "soon": "The albums are on their way."
   },
   "Rarity": {
     "common": "Common",
@@ -35,5 +39,51 @@
     "example": "Example",
     "kind": "Country",
     "progress": "Progress"
+  },
+  "Kind": {
+    "company": "Company",
+    "country": "Country",
+    "landmark": "Landmark",
+    "language": "Language",
+    "writing_system": "Writing system"
+  },
+  "Albums": {
+    "title": "Albums",
+    "intro": "Pick a world and start anywhere.",
+    "count": "Cards: {count}",
+    "empty": "No cards yet"
+  },
+  "Album": {
+    "empty": "The first cards for this album are being made.",
+    "others": "See all albums"
+  },
+  "CardPage": {
+    "facts": "Worth knowing",
+    "asOf": "As of {date}",
+    "sources": "Sources:",
+    "connections": "Where it leads",
+    "inAlbum": "Number {number} in",
+    "checked": "Facts last checked on {date}.",
+    "preview": "Draft card. Its facts have not been checked against their sources yet.",
+    "credit": "Artwork: {credit}"
+  },
+  "Search": {
+    "title": "Search",
+    "label": "Search cards and albums",
+    "placeholder": "Try Japan or Hangul",
+    "submit": "Search",
+    "found": "Results for “{term}”: {count}",
+    "none": "Nothing found for “{term}”",
+    "hint": "Check the spelling, or browse the albums instead.",
+    "short": "Type at least two letters.",
+    "album": "Album"
+  },
+  "Problem": {
+    "missingTitle": "We could not find that page",
+    "missingText": "It may have moved, or never existed.",
+    "errorTitle": "Something went wrong",
+    "errorText": "This is our fault, not yours. Please try again.",
+    "retry": "Try again",
+    "home": "Go to the start"
   }
 }

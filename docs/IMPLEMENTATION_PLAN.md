@@ -23,6 +23,8 @@ Content tables, access rules, public album and card pages, connections, search. 
 
 **Exit:** a visitor goes from a search result to a card to a connected card on a phone. Unpublished content is unreachable. Hosting choice confirmed.
 
+**Status:** built and tested locally, started before the prototype test at the owner's request. Still open: hosting, which needs the Supabase and Vercel accounts, and human checks of the ten cards.
+
 ## Slice 2: content tools
 Admin sign-in, editing, sources, images, review workflow, bulk import.
 

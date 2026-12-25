@@ -49,7 +49,7 @@
     }
   ],
   "image": {
-    "path": "content/art/flutterwave.svg",
+    "path": "/art/flutterwave.svg",
     "credit": "Original drawing for Worldful",
     "licence": "Owned"
   }

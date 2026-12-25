@@ -53,7 +53,7 @@ const fact = (
 ${f.reviewerNote ? `<p class="note"><b>Check:</b> ${esc(f.reviewerNote)}</p>` : ""}${check(`${card.slug}.${f.id}`, `Result for ${label(f.id)}`)}</li>`;
 
 const section = (card, i) => `<section id="${card.slug}"><div class="wrap card-row"><div><div class="card">
-<div class="art" style="background:${tints[i % 5]}">${readFileSync(card.image.path, "utf8").replace("<svg", '<svg role="img" aria-label="Card artwork"')}</div>
+<div class="art" style="background:${tints[i % 5]}">${readFileSync(`public${card.image.path}`, "utf8").replace("<svg", '<svg role="img" aria-label="Card artwork"')}</div>
 <b>${esc(card.name)}</b><span>${label(card.kind)}</span></div><p class="credit">${label(card.album)}. ${esc(card.image.credit)}.</p></div>
 <div><h2>${esc(card.name)}</h2><p class="intro">${esc(card.intro)}</p><ul>${card.facts.map((f) => fact(card, f)).join("")}</ul>
 <h3>${esc(card.question.text)}</h3><p><b>${esc(card.question.correct)}</b> (right), ${card.question.wrong.map(esc).join(", ")}</p>

@@ -49,7 +49,7 @@
     }
   ],
   "image": {
-    "path": "content/art/samsung.svg",
+    "path": "/art/samsung.svg",
     "credit": "Original drawing for Worldful",
     "licence": "Owned"
   }

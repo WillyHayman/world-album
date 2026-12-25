@@ -2,7 +2,7 @@
 
 Collect the world. A collectible knowledge platform: open packs, fill albums, learn as you go.
 
-**Status:** foundations in place (Slice 0). The game itself starts with Slice 1, after the prototype test.
+**Status:** visitors can browse albums and cards and search (Slice 1), using ten draft cards. Nothing is live. Slice 2 is the editors' tool.
 
 | Start here | What it holds |
 |---|---|
@@ -25,14 +25,15 @@ pnpm install
 pnpm dev
 ```
 
-The app opens at `localhost:3000`, with the building blocks at `/styleguide`. It runs without a database.
+The app opens at `localhost:3000`, with the building blocks at `/styleguide`. It runs without a database, but then there are no albums to show.
 
 | Command | What it does |
 |---|---|
 | `pnpm check` | Formatting, lint, types and unit tests |
-| `pnpm test:e2e` | Browser tests: accessibility, screen fit, right-to-left |
+| `pnpm test:e2e` | Browser tests, needing local Supabase: accessibility, screen fit, right-to-left |
 | `pnpm db:start`, `pnpm db:test` | Local database and its security tests |
-| `pnpm supabase:start` | The full local Supabase. Copy the URL and publishable key into `.env.local` |
+| `pnpm supabase:start`, then `pnpm supabase:env` | Local Supabase with the ten cards, and the app pointed at it |
+| `pnpm seed:build`, then `pnpm db:reset` | Load changed cards from `content/` |
 | `pnpm db:types` | Regenerate database types after a migration |
 
 If Supabase images will not download, set `SUPABASE_INTERNAL_IMAGE_REGISTRY=docker.io`.

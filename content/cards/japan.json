@@ -53,7 +53,7 @@
     }
   ],
   "image": {
-    "path": "content/art/japan.svg",
+    "path": "/art/japan.svg",
     "credit": "Flag of Japan, redrawn from the official design",
     "licence": "See credit"
   }

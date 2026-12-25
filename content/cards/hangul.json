@@ -60,7 +60,7 @@
     }
   ],
   "image": {
-    "path": "content/art/hangul.svg",
+    "path": "/art/hangul.svg",
     "credit": "Outline of the syllable 한 from Noto Sans KR, SIL Open Font License",
     "licence": "See credit"
   }

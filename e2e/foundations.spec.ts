@@ -1,7 +1,18 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
 
-for (const path of ["/", "/styleguide", "/ar-XB", "/ar-XB/styleguide"]) {
+for (const path of [
+  "/",
+  "/styleguide",
+  "/albums",
+  "/albums/writing-systems",
+  "/cards/south-korea",
+  "/search?q=korea",
+  "/search?q=zzzzzz",
+  "/ar-XB",
+  "/ar-XB/cards/south-korea",
+  "/ar-XB/styleguide",
+]) {
   for (const colorScheme of ["light", "dark"] as const) {
     test(`${path} is accessible and fits the screen in ${colorScheme}`, async ({ page }) => {
       await page.emulateMedia({ colorScheme });
@@ -21,7 +32,7 @@ for (const path of ["/", "/styleguide", "/ar-XB", "/ar-XB/styleguide"]) {
 test("the right-to-left page is truly mirrored", async ({ page }) => {
   const numberSide = async (path: string) => {
     await page.goto(path);
-    const card = page.locator("article").first();
+    const card = page.locator(".aspect-5\\/7").first();
     const [box, number] = [await card.boundingBox(), await card.locator("span").first().boundingBox()];
     return number!.x + number!.width / 2 < box!.x + box!.width / 2 ? "left" : "right";
   };
@@ -31,7 +42,8 @@ test("the right-to-left page is truly mirrored", async ({ page }) => {
 });
 
 test("unknown languages and pages return 404", async ({ request }) => {
-  for (const path of ["/xx/styleguide", "/nope"]) expect((await request.get(path)).status()).toBe(404);
+  for (const path of ["/xx/styleguide", "/nope", "/albums/nope", "/cards/nope", "/cards/Bad%20Slug"])
+    expect((await request.get(path)).status()).toBe(404);
 });
 
 test("health and security headers are in place", async ({ request }) => {

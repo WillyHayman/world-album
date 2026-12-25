@@ -1,0 +1,138 @@
+import "server-only";
+import { publicDatabase } from "@/lib/supabase";
+import { contentLocale, isSlug, pick } from "./text";
+
+const byPosition = (a: { position: number }, b: { position: number }) => a.position - b.position;
+
+export async function listWorlds(locale: string) {
+  const db = publicDatabase();
+  if (!db) return [];
+  const { data } = await db
+    .from("categories")
+    .select(
+      `slug, position, category_translations(locale, name, description),
+       albums(slug, accent, position, album_translations(locale, title, description),
+         album_cards(number, cards(images(path))))`,
+    )
+    .is("parent_id", null)
+    .order("position")
+    .throwOnError();
+
+  return data.map((world) => ({
+    slug: world.slug,
+    name: pick(world.category_translations, locale)?.name ?? world.slug,
+    description: pick(world.category_translations, locale)?.description ?? "",
+    albums: world.albums.sort(byPosition).map((album) => ({
+      slug: album.slug,
+      accent: album.accent,
+      title: pick(album.album_translations, locale)?.title ?? album.slug,
+      description: pick(album.album_translations, locale)?.description ?? "",
+      cardCount: album.album_cards.length,
+      cover: album.album_cards.sort((a, b) => a.number - b.number)[0]?.cards?.images?.path ?? null,
+    })),
+  }));
+}
+export type AlbumSummary = Awaited<ReturnType<typeof listWorlds>>[number]["albums"][number];
+
+export async function getAlbum(slug: string, locale: string) {
+  const db = isSlug(slug) ? publicDatabase() : null;
+  if (!db) return null;
+  const { data } = await db
+    .from("albums")
+    .select(
+      `slug, accent, album_translations(locale, title, description),
+       categories(slug, category_translations(locale, name)),
+       album_cards(number, cards(rarity, images(path), entities(slug, kind, entity_translations(locale, name))))`,
+    )
+    .eq("slug", slug)
+    .maybeSingle()
+    .throwOnError();
+  if (!data) return null;
+
+  return {
+    slug: data.slug,
+    accent: data.accent,
+    title: pick(data.album_translations, locale)?.title ?? data.slug,
+    description: pick(data.album_translations, locale)?.description ?? "",
+    world: pick(data.categories.category_translations, locale)?.name ?? data.categories.slug,
+    cards: data.album_cards
+      .sort((a, b) => a.number - b.number)
+      .map(({ number, cards: card }) => ({
+        number,
+        slug: card.entities.slug,
+        kind: card.entities.kind,
+        name: pick(card.entities.entity_translations, locale)?.name ?? card.entities.slug,
+        rarity: card.rarity,
+        image: card.images.path,
+      })),
+  };
+}
+
+export async function getCard(slug: string, locale: string) {
+  const db = isSlug(slug) ? publicDatabase() : null;
+  if (!db) return null;
+  const { data } = await db
+    .from("entities")
+    .select(
+      `slug, kind, entity_translations(locale, name, intro),
+       cards(edition, rarity, is_preview, created_at, images(path, credit),
+         album_cards(number, albums(slug, album_translations(locale, title)))),
+       facts(position, as_of, checked_at, fact_translations(locale, text),
+         fact_sources(position, sources(url, publisher))),
+       links:entity_links!entity_links_from_id_fkey(position, entity_link_translations(locale, note),
+         target:entities!entity_links_to_id_fkey(slug, kind, entity_translations(locale, name),
+           cards(rarity, images(path))))`,
+    )
+    .eq("slug", slug)
+    .maybeSingle()
+    .throwOnError();
+  const card = data?.cards.sort((a, b) => a.created_at.localeCompare(b.created_at))[0];
+  if (!data || !card) return null;
+
+  const facts = data.facts.sort(byPosition).map((fact) => ({
+    text: pick(fact.fact_translations, locale)?.text ?? "",
+    asOf: fact.as_of,
+    checkedAt: fact.checked_at,
+    sources: fact.fact_sources.sort(byPosition).map(({ sources }) => sources),
+  }));
+  const checks = facts.map((fact) => fact.checkedAt);
+
+  return {
+    slug: data.slug,
+    kind: data.kind,
+    name: pick(data.entity_translations, locale)?.name ?? data.slug,
+    intro: pick(data.entity_translations, locale)?.intro ?? "",
+    rarity: card.rarity,
+    isPreview: card.is_preview,
+    image: card.images,
+    albums: card.album_cards.map(({ number, albums }) => ({
+      number,
+      slug: albums.slug,
+      title: pick(albums.album_translations, locale)?.title ?? albums.slug,
+    })),
+    facts,
+    /** The oldest check, so the page never claims to be fresher than its stalest fact. */
+    checkedAt: checks.every((date) => date !== null) ? (checks.sort()[0] ?? null) : null,
+    connections: data.links.sort(byPosition).flatMap(({ target, entity_link_translations: notes }) => {
+      const targetCard = target.cards[0];
+      if (!targetCard) return [];
+      return {
+        slug: target.slug,
+        kind: target.kind,
+        name: pick(target.entity_translations, locale)?.name ?? target.slug,
+        note: pick(notes, locale)?.note ?? "",
+        rarity: targetCard.rarity,
+        image: targetCard.images.path,
+      };
+    }),
+  };
+}
+
+export async function searchCatalogue(term: string, locale: string) {
+  const db = publicDatabase({ cached: false });
+  if (!db || term.trim().length < 2) return [];
+  const { data } = await db
+    .rpc("search_catalogue", { term: term.slice(0, 60), in_locale: contentLocale(locale) }, { get: true })
+    .throwOnError();
+  return data;
+}

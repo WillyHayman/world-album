@@ -49,7 +49,7 @@
     }
   ],
   "image": {
-    "path": "content/art/nintendo.svg",
+    "path": "/art/nintendo.svg",
     "credit": "Original drawing for Worldful",
     "licence": "Owned"
   }

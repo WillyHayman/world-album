@@ -14,7 +14,7 @@ for (const file of files)
 describe.each([...cards])("%s", (name, card) => {
   it("has a matching file name and its artwork", () => {
     expect(card.slug).toBe(name);
-    expect(existsSync(card.image.path)).toBe(true);
+    expect(existsSync(`public${card.image.path}`)).toBe(true);
   });
   it("supports every fact with known, sufficient sources", () => {
     for (const fact of card.facts) {

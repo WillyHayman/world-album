@@ -49,7 +49,7 @@
     }
   ],
   "image": {
-    "path": "content/art/gyeongbokgung.svg",
+    "path": "/art/gyeongbokgung.svg",
     "credit": "Original drawing for Worldful",
     "licence": "Owned"
   }

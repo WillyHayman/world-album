@@ -6,6 +6,7 @@ import { AlbumProgress } from "@/components/album-progress";
 import { Button } from "@/components/button";
 import { CardSlot, CollectibleCard } from "@/components/collectible-card";
 import { routing } from "@/i18n/routing";
+import { tintOf } from "@/lib/accents";
 import { RARITIES } from "@/lib/rarity";
 
 const SWATCHES = {
@@ -71,6 +72,7 @@ export default async function StyleguidePage({ params }: PageProps<"/[locale]/st
             <CollectibleCard
               key={rarity}
               number={i + 1}
+              tint={tintOf(i + 1)}
               name={t("example")}
               kind={t("kind")}
               rarity={rarity}

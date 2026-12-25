@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { useTranslations } from "next-intl";
+import { tintFor } from "@/lib/accents";
 import type { Rarity } from "@/lib/rarity";
 
 const frames: Record<Rarity, string> = {
@@ -10,33 +11,40 @@ const frames: Record<Rarity, string> = {
   legendary: "frame-legendary",
 };
 
-export const TINTS = ["bg-butter", "bg-rose", "bg-mint", "bg-sky", "bg-apricot"] as const;
+type Props = {
+  number?: number;
+  name: string;
+  kind: string;
+  rarity: Rarity | null;
+  art?: ReactNode;
+  tint?: string;
+};
 
-type Props = { number: number; name: string; kind: string; rarity: Rarity; art?: ReactNode };
-
-export function CollectibleCard({ number, name, kind, rarity, art }: Props) {
+export function CollectibleCard({ number, name, kind, rarity, art, tint = tintFor(name) }: Props) {
   const t = useTranslations("Rarity");
   return (
-    <article
-      className={`rounded-card border-night/15 text-night relative flex aspect-5/7 w-full flex-col border p-[7px] ${frames[rarity]}`}
+    <div
+      className={`rounded-card border-night/15 text-night relative flex aspect-5/7 w-full flex-col border p-[7px] ${frames[rarity ?? "common"]}`}
     >
-      <span className="absolute start-3 top-3 z-1 rounded-[5px] bg-white px-1.5 text-xs">{number}</span>
+      {number !== undefined && (
+        <span className="absolute start-3 top-3 z-1 rounded-[5px] bg-white px-1.5 text-xs">{number}</span>
+      )}
       <div
         aria-hidden
-        className={`rounded-art grid min-h-0 flex-1 place-items-center overflow-hidden ${TINTS[(number - 1) % TINTS.length]}`}
+        className={`rounded-art grid min-h-0 flex-1 place-items-center overflow-hidden ${tint}`}
       >
         {art}
       </div>
-      <h3 className="px-1 pt-2 text-lg leading-tight">{name}</h3>
+      <p className="font-title px-1 pt-2 text-lg leading-tight font-extrabold">{name}</p>
       <p className="flex flex-wrap justify-between gap-x-2 px-1 text-xs">
         <span>{kind}</span>
-        <span>{t(rarity)}</span>
+        {rarity && <span>{t(rarity)}</span>}
       </p>
-    </article>
+    </div>
   );
 }
 
-export function CardSlot({ number, name }: Pick<Props, "number" | "name">) {
+export function CardSlot({ number, name }: { number: number; name: string }) {
   const t = useTranslations("Card");
   return (
     <div

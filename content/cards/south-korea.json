@@ -53,7 +53,7 @@
     }
   ],
   "image": {
-    "path": "content/art/south-korea.svg",
+    "path": "/art/south-korea.svg",
     "credit": "Flag of South Korea, redrawn from the official design",
     "licence": "See credit"
   }

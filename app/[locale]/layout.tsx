@@ -6,15 +6,15 @@ import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { directionOf } from "@/i18n/locales";
+import { Link } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 import { BRAND } from "@/lib/brand";
 
-export const dynamicParams = false;
 export const generateStaticParams = () => routing.locales.map((locale) => ({ locale }));
 
 export const metadata: Metadata = {
   title: { default: BRAND.name, template: `%s | ${BRAND.name}` },
-  // Nothing is public yet. Remove when Slice 1 ships.
+  // Hidden from search engines until launch: content is not checked yet. See Slice 5.
   robots: { index: false },
 };
 
@@ -27,17 +27,29 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
   return (
     <html lang={locale} dir={directionOf(locale)}>
       <body className="flex min-h-dvh flex-col">
-        <a href="#main" className="sr-only focus:not-sr-only focus:p-3">
-          {t("skip")}
-        </a>
-        <header className="bg-deep text-white">
-          <p className="font-title mx-auto flex min-h-15 max-w-[1160px] items-center px-4 text-xl font-extrabold">
-            {BRAND.name}
-          </p>
-        </header>
-        <main id="main" className="flex flex-1 flex-col">
-          <NextIntlClientProvider>{children}</NextIntlClientProvider>
-        </main>
+        <NextIntlClientProvider>
+          <a href="#main" className="sr-only focus:not-sr-only focus:p-3">
+            {t("skip")}
+          </a>
+          <header className="bg-deep text-white">
+            <div className="mx-auto flex min-h-15 max-w-[1160px] items-center gap-2 px-4">
+              <Link href="/" className="font-title me-auto flex min-h-11 items-center text-xl font-extrabold">
+                {BRAND.name}
+              </Link>
+              <nav aria-label={t("menu")} className="flex font-semibold">
+                <Link href="/albums" className="flex min-h-11 items-center px-3 hover:underline">
+                  {t("albums")}
+                </Link>
+                <Link href="/search" className="flex min-h-11 items-center px-3 hover:underline">
+                  {t("search")}
+                </Link>
+              </nav>
+            </div>
+          </header>
+          <main id="main" className="flex flex-1 flex-col">
+            {children}
+          </main>
+        </NextIntlClientProvider>
       </body>
     </html>
   );

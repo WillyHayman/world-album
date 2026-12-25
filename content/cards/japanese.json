@@ -49,7 +49,7 @@
     }
   ],
   "image": {
-    "path": "content/art/japanese.svg",
+    "path": "/art/japanese.svg",
     "credit": "Outline of the letter あ from Noto Sans JP, SIL Open Font License",
     "licence": "See credit"
   }

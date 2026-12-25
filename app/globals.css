@@ -15,6 +15,7 @@
   --color-ground: var(--ground);
   --color-panel: var(--panel);
   --color-line: var(--line);
+  --color-link: var(--link);
   --color-butter: #ffd45e;
   --color-rose: #f7a3b5;
   --color-mint: #93d9b3;
@@ -41,6 +42,7 @@
   --ground: light-dark(#ffffff, #071d33);
   --panel: light-dark(#eaf4ff, #0d2b49);
   --line: light-dark(#ccd8e4, #23415f);
+  --link: light-dark(#0b5cad, #8fc7f5);
 }
 
 @layer base {

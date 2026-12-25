@@ -58,7 +58,7 @@ Sources: [Wikidata licensing](https://www.wikidata.org/wiki/Wikidata:Licensing),
 
 ## Where cards live
 
-One file per card in `content/cards`, artwork in `content/art`, and all sources in `content/sources.json`. `pnpm test` enforces lengths, sourcing and connections, and will not let a card be marked published while anything is missing. Wikis are rejected as sources.
+One file per card in `content/cards`, artwork in `public/art`, and all sources in `content/sources.json`. `pnpm test` enforces lengths, sourcing and connections, and will not let a card be marked published while anything is missing. Wikis are rejected as sources.
 
 `pnpm review` builds a review sheet that people can use without touching code.
 
