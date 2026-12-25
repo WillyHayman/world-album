@@ -2,7 +2,24 @@
 
 Postgres on Supabase. The migrations are the exact truth; this explains the design.
 
-**Built so far (Slice 1):** the content tables, connections, search and their access rules. Not yet built: questions, `entity_categories`, `link_kinds`, everything under Players and Packs, and columns those slices need (`in_packs`, `difficulty`, `attributes`). For now each connection carries its own short note in `entity_link_translations`, because written notes read better than generated ones.
+**Built so far (Slices 1 and 2):** the content tables, connections, search, and the editors' side below. Not yet built: questions, `entity_categories`, `link_kinds`, everything under Players and Packs, and columns those slices need (`in_packs`, `difficulty`, `attributes`). For now each connection carries its own short note in `entity_link_translations`, because written notes read better than generated ones.
+
+**How editing works.** Staff work on a copy of the whole card, `card_drafts.doc`. `publish_card` copies it into the content tables in one transaction and keeps it as `live_doc`. So a live card stays unchanged while someone edits it, and unpublished text never enters the tables visitors can read. Each card's question stays in `doc` until Slice 4 gives questions their own tables.
+
+| Table | Holds |
+|---|---|
+| `staff` | Who may edit, as editor, reviewer or admin. Each role includes the ones before it. Replaces the planned `user_roles` |
+| `card_drafts` | The working copy, its status, its version number, and everyone who changed this version |
+| `source_checks` | Who confirmed that a source supports a fact, and the exact wording they checked |
+| `audit_log` | Every change, with before and after. Cannot be edited or deleted |
+
+Rules held by the database:
+- Nobody may check sources for, or approve, a version they changed or imported.
+- Rewording a fact cancels its source checks.
+- Any edit after approval needs a new review.
+- An old copy cannot overwrite a newer one.
+- Approval draws a rarity from the places left in the album: 22 common, 14 uncommon, 8 rare, 4 epic, 2 legendary.
+- Staff access needs a two-factor session, checked on every request.
 
 **Preview cards.** Unchecked cards carry `is_preview`, and their pages say so. The database refuses them unless the session sets `app.allow_preview`, which only the local seed file does.
 
@@ -33,7 +50,6 @@ This is the plan for all tables. All tables have `created_at`; content tables al
 | Table | Key columns | Notes |
 |---|---|---|
 | `profiles` | `user_id`, `username`, `avatar`, `locale`, `age_confirmed_at` | Username unique, case-insensitive |
-| `user_roles` | `user_id`, `role` | editor, reviewer, admin. Written only by admins |
 | `player_stats` | `user_id`, `xp` | A cached total, written only by functions |
 | `user_cards` | `user_id`, `card_id`, `quantity`, `first_acquired_at` | Primary key (`user_id`, `card_id`); `quantity > 0` |
 | `card_ledger` | `user_id`, `card_id`, `delta`, `reason`, `operation_id` | Append-only. Explains every change to `user_cards` |

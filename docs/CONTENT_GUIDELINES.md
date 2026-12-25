@@ -48,7 +48,7 @@ Recheck yearly; unicorns every three months. Reported mistakes are looked at wit
 
 **Companies.** Neutral, never promotional or an investment opinion. Say clearly that cards are not made or endorsed by the companies.
 
-**Rarity.** Assigned by a random draw within each album, so nobody chooses which country is "common". Reviewers check the result for awkward patterns.
+**Rarity.** Drawn at random when a card is approved, from the places left in its album, so nobody chooses which country is "common" and a full album always has the planned mix. Look over the result for awkward patterns once an album is complete.
 
 ## Images
 
@@ -58,7 +58,7 @@ Sources: [Wikidata licensing](https://www.wikidata.org/wiki/Wikidata:Licensing),
 
 ## Where cards live
 
-One file per card in `content/cards`, artwork in `public/art`, and all sources in `content/sources.json`. `pnpm test` enforces lengths, sourcing and connections, and will not let a card be marked published while anything is missing. Wikis are rejected as sources.
+Cards are written, reviewed and published at `/admin`. The ten pilot cards also exist as files, which feed the local database and can be imported with `pnpm import:build`: one file per card in `content/cards`, artwork in `public/art`, and all sources in `content/sources.json`. `pnpm test` enforces lengths, sourcing and connections, and will not let a card be marked published while anything is missing. Wikis are rejected as sources.
 
 `pnpm review` builds a review sheet that people can use without touching code.
 
@@ -75,4 +75,3 @@ The ten pilot cards are drafted: Japan, Nintendo, Japanese, South Korea, Samsung
 1. A person opens every source and marks each fact.
 2. A Yoruba speaker checks the Yoruba card.
 3. Time the review per card. Use the result to plan the other 290.
-4. Rarity is drawn once each album is complete.

@@ -50,9 +50,9 @@ WCAG 2.2 AA. Every card is readable without its image. Rarity is written, not on
 ## Before beta
 
 - [ ] All database tests in [DATABASE.md](DATABASE.md) pass in CI
-- [ ] Every table has row security, checked by an automated test
+- [x] Every table has row security, checked by an automated test
 - [ ] Captcha and rate limits live on sign-up, guest creation, packs and answers
-- [ ] Two-factor enforced for staff
+- [x] Two-factor enforced for staff, by the database on every request
 - [ ] Backup restored once, successfully, as a rehearsal
 - [ ] Export and deletion tested end to end
 - [ ] Privacy policy, terms, takedown address and correction route published

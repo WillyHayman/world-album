@@ -32,6 +32,8 @@ Admin sign-in, editing, sources, images, review workflow, bulk import.
 
 **Exit:** two people take a card from draft to published without help, and cannot skip review.
 
+**Status:** built and tested locally. Two real people still have to try it without help, which needs hosting. Reported mistakes move to Slice 5, when there are visitors to report them.
+
 ## Slice 3: collect
 Packs, inventory, guest accounts, sign-up, daily pack, album progress, swaps, completion.
 

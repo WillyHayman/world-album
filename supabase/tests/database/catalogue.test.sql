@@ -25,9 +25,9 @@ insert into album_cards (album_id, card_id, number) values
   ('00000000-0000-0000-0000-0000000000a1', '00000000-0000-0000-0000-0000000000d1', 1), ('00000000-0000-0000-0000-0000000000a1', '00000000-0000-0000-0000-0000000000d2', 2);
 insert into sources (id, url, publisher, is_primary, found_at) values
   ('00000000-0000-0000-0000-000000000051', 'https://t.test/open', 't', true, now()), ('00000000-0000-0000-0000-000000000052', 'https://t.test/shut', 't', true, now());
-insert into facts (id, entity_id, position, status) values
-  ('00000000-0000-0000-0000-0000000000b1', '00000000-0000-0000-0000-0000000000e1', 0, 'published'),
-  ('00000000-0000-0000-0000-0000000000b2', '00000000-0000-0000-0000-0000000000e1', 1, 'in_review');
+insert into facts (id, entity_id, key, position, status) values
+  ('00000000-0000-0000-0000-0000000000b1', '00000000-0000-0000-0000-0000000000e1', 'a', 0, 'published'),
+  ('00000000-0000-0000-0000-0000000000b2', '00000000-0000-0000-0000-0000000000e1', 'b', 1, 'in_review');
 insert into fact_translations select id, 'en', 't fact ' || position from facts where id::text like '00000000-%b_';
 insert into fact_sources values
   ('00000000-0000-0000-0000-0000000000b1', '00000000-0000-0000-0000-000000000051'), ('00000000-0000-0000-0000-0000000000b2', '00000000-0000-0000-0000-000000000052');

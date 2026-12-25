@@ -109,6 +109,95 @@ export type Database = {
           },
         ];
       };
+      audit_log: {
+        Row: {
+          action: string;
+          actor_id: string | null;
+          actor_name: string | null;
+          after: Json | null;
+          at: string;
+          before: Json | null;
+          id: number;
+          kind: string;
+          target: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          action: string;
+          actor_id?: string | null;
+          actor_name?: string | null;
+          after?: Json | null;
+          at?: string;
+          before?: Json | null;
+          id?: never;
+          kind: string;
+          target: string;
+        };
+        Update: {
+          action?: string;
+          actor_id?: string | null;
+          actor_name?: string | null;
+          after?: Json | null;
+          at?: string;
+          before?: Json | null;
+          id?: never;
+          kind?: string;
+          target?: string;
+        };
+        Relationships: [];
+      };
+      card_drafts: {
+        Row: {
+          ai_assisted: boolean;
+          contributors: string[];
+          doc: NonNullable<Json>;
+          live_doc: Json | null;
+          published_at: string | null;
+          rarity: Database["public"]["Enums"]["rarity"] | null;
+          review_note: string | null;
+          reviewed_at: string | null;
+          reviewed_by: string | null;
+          slug: string;
+          status: Database["public"]["Enums"]["content_status"];
+          updated_at: string;
+          updated_by: string | null;
+          version: number;
+        };
+        ComputedFields: never;
+        Insert: {
+          ai_assisted?: boolean;
+          contributors?: string[];
+          doc: NonNullable<Json>;
+          live_doc?: Json | null;
+          published_at?: string | null;
+          rarity?: Database["public"]["Enums"]["rarity"] | null;
+          review_note?: string | null;
+          reviewed_at?: string | null;
+          reviewed_by?: string | null;
+          slug: string;
+          status?: Database["public"]["Enums"]["content_status"];
+          updated_at?: string;
+          updated_by?: string | null;
+          version?: number;
+        };
+        Update: {
+          ai_assisted?: boolean;
+          contributors?: string[];
+          doc?: NonNullable<Json>;
+          live_doc?: Json | null;
+          published_at?: string | null;
+          rarity?: Database["public"]["Enums"]["rarity"] | null;
+          review_note?: string | null;
+          reviewed_at?: string | null;
+          reviewed_by?: string | null;
+          slug?: string;
+          status?: Database["public"]["Enums"]["content_status"];
+          updated_at?: string;
+          updated_by?: string | null;
+          version?: number;
+        };
+        Relationships: [];
+      };
       cards: {
         Row: {
           created_at: string;
@@ -410,6 +499,7 @@ export type Database = {
           checked_at: string | null;
           entity_id: string;
           id: string;
+          key: string;
           position: number;
           status: Database["public"]["Enums"]["content_status"];
         };
@@ -419,6 +509,7 @@ export type Database = {
           checked_at?: string | null;
           entity_id: string;
           id?: string;
+          key: string;
           position: number;
           status?: Database["public"]["Enums"]["content_status"];
         };
@@ -427,6 +518,7 @@ export type Database = {
           checked_at?: string | null;
           entity_id?: string;
           id?: string;
+          key?: string;
           position?: number;
           status?: Database["public"]["Enums"]["content_status"];
         };
@@ -468,6 +560,48 @@ export type Database = {
         };
         Relationships: [];
       };
+      source_checks: {
+        Row: {
+          checked_at: string;
+          checked_by: string;
+          fact_key: string;
+          fact_text: string;
+          note: string | null;
+          ok: boolean;
+          slug: string;
+          url: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          checked_at?: string;
+          checked_by: string;
+          fact_key: string;
+          fact_text: string;
+          note?: string | null;
+          ok: boolean;
+          slug: string;
+          url: string;
+        };
+        Update: {
+          checked_at?: string;
+          checked_by?: string;
+          fact_key?: string;
+          fact_text?: string;
+          note?: string | null;
+          ok?: boolean;
+          slug?: string;
+          url?: string;
+        };
+        Relationships: [
+          {
+            foreignKeyName: "source_checks_slug_fkey";
+            columns: ["slug"];
+            isOneToOne: false;
+            referencedRelation: "card_drafts";
+            referencedColumns: ["slug"];
+          },
+        ];
+      };
       sources: {
         Row: {
           found_at: string;
@@ -496,11 +630,83 @@ export type Database = {
         };
         Relationships: [];
       };
+      staff: {
+        Row: {
+          active: boolean;
+          created_at: string;
+          name: string;
+          role: Database["public"]["Enums"]["staff_role"];
+          user_id: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          active?: boolean;
+          created_at?: string;
+          name: string;
+          role: Database["public"]["Enums"]["staff_role"];
+          user_id: string;
+        };
+        Update: {
+          active?: boolean;
+          created_at?: string;
+          name?: string;
+          role?: Database["public"]["Enums"]["staff_role"];
+          user_id?: string;
+        };
+        Relationships: [];
+      };
     };
     Views: {
       [_ in never]: never;
     };
     Functions: {
+      archive_card: { Args: { card_slug: string; reason: string; seen_version: number }; Returns: undefined };
+      card_problems: {
+        Args: { card_slug: string };
+        Returns: {
+          problem: string;
+          stage: string;
+        }[];
+      };
+      change_staff: {
+        Args: { is_active: boolean; new_role: Database["public"]["Enums"]["staff_role"]; person: string };
+        Returns: undefined;
+      };
+      check_source: {
+        Args: {
+          card_slug: string;
+          in_fact_key: string;
+          in_note?: string;
+          in_ok: boolean;
+          in_url: string;
+          seen_version: number;
+        };
+        Returns: undefined;
+      };
+      import_cards: {
+        Args: { cards: Json };
+        Returns: {
+          result: string;
+          slug: string;
+        }[];
+      };
+      my_staff_role: { Args: Record<PropertyKey, never>; Returns: Database["public"]["Enums"]["staff_role"] };
+      publish_card: { Args: { card_slug: string; seen_version: number }; Returns: undefined };
+      review_card: {
+        Args: { approve: boolean; card_slug: string; note?: string; seen_version: number };
+        Returns: undefined;
+      };
+      save_album: {
+        Args: {
+          album_slug: string;
+          in_accent: string;
+          in_description: string;
+          in_title: string;
+          world_slug: string;
+        };
+        Returns: undefined;
+      };
+      save_card: { Args: { card_slug: string; new_doc: Json; seen_version: number }; Returns: number };
       search_catalogue: {
         Args: { in_locale?: string; term: string };
         Returns: {
@@ -512,11 +718,22 @@ export type Database = {
           type: string;
         }[];
       };
+      set_staff: {
+        Args: {
+          email: string;
+          is_active: boolean;
+          new_role: Database["public"]["Enums"]["staff_role"];
+          staff_name: string;
+        };
+        Returns: undefined;
+      };
+      submit_card: { Args: { card_slug: string; seen_version: number }; Returns: undefined };
     };
     Enums: {
       content_status: "draft" | "in_review" | "approved" | "published" | "archived";
       entity_kind: "company" | "country" | "landmark" | "language" | "writing_system";
       rarity: "common" | "uncommon" | "rare" | "epic" | "legendary";
+      staff_role: "editor" | "reviewer" | "admin";
     };
     CompositeTypes: {
       [_ in never]: never;
@@ -630,6 +847,7 @@ export const Constants = {
       content_status: ["draft", "in_review", "approved", "published", "archived"],
       entity_kind: ["company", "country", "landmark", "language", "writing_system"],
       rarity: ["common", "uncommon", "rare", "epic", "legendary"],
+      staff_role: ["editor", "reviewer", "admin"],
     },
   },
 } as const;

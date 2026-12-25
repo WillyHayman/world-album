@@ -2,7 +2,7 @@
 
 Collect the world. A collectible knowledge platform: open packs, fill albums, learn as you go.
 
-**Status:** visitors can browse albums and cards and search (Slice 1), using ten draft cards. Nothing is live. Slice 2 is the editors' tool.
+**Status:** visitors can browse and search (Slice 1), and editors can write, review and publish cards at `/admin` (Slice 2). Nothing is live. Slice 3 is collecting: packs, accounts and albums that fill up.
 
 | Start here | What it holds |
 |---|---|
@@ -33,11 +33,27 @@ The app opens at `localhost:3000`, with the building blocks at `/styleguide`. It
 | `pnpm test:e2e` | Browser tests, needing local Supabase: accessibility, screen fit, right-to-left |
 | `pnpm db:start`, `pnpm db:test` | Local database and its security tests |
 | `pnpm supabase:start`, then `pnpm supabase:env` | Local Supabase with the ten cards, and the app pointed at it |
+| `pnpm staff:local` | Test accounts for `/admin`, in the local database only |
+| `pnpm import:build` | Turn `content/cards` into a file the editors' tool can import |
 | `pnpm seed:build`, then `pnpm db:reset` | Load changed cards from `content/` |
 | `pnpm db:types` | Regenerate database types after a migration |
 
 If Supabase images will not download, set `SUPABASE_INTERNAL_IMAGE_REGISTRY=docker.io`.
 To preview the mirrored test language at `/ar-XB`, set `ENABLE_PSEUDO_LOCALE=true`.
+
+## Set up the editors' tool on a new database
+
+1. In Supabase, under Authentication, turn off public sign-ups and turn on authenticator apps (TOTP). Set the minimum password length to 12.
+2. Create your own account there, then run this once in the SQL editor, with your name and email:
+
+```sql
+insert into public.staff (user_id, name, role)
+select id, 'Your name', 'admin' from auth.users where email = 'you@example.com';
+```
+
+3. Sign in at `/admin` and set up two-factor sign-in. Add everyone else under People.
+
+If someone loses their phone, delete their factor in Supabase. They set up a new one at the next sign-in.
 
 ## Other material
 
