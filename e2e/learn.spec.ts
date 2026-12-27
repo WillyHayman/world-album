@@ -113,10 +113,13 @@ test("an answer that gets lost is not paid twice", async ({ page }) => {
 
 test("nothing the browser receives says which answer is right", async ({ page }) => {
   await playerWith(page, ["samsung"]);
-  const bodies: Promise<string>[] = [];
-  page.on("response", (response) => {
-    const type = response.headers()["content-type"] ?? "";
-    if (/html|json|x-component/.test(type)) bodies.push(response.text().catch(() => ""));
+  // Every reply passes through here before the browser gets it, so none can be missed.
+  const bodies: string[] = [];
+  await page.route("**/*", async (route) => {
+    if (!["document", "fetch", "xhr"].includes(route.request().resourceType())) return route.continue();
+    const response = await route.fetch({ maxRedirects: 0 });
+    bodies.push(await response.text());
+    await route.fulfill({ response });
   });
   const { correct, wrong } = questionOf("samsung");
   await page.goto("/cards/samsung");
@@ -128,8 +131,8 @@ test("nothing the browser receives says which answer is right", async ({ page })
   // Alphabetical order, whichever is right.
   expect((await question.getByRole("button").allTextContents()).sort()).toEqual([correct, ...wrong].sort());
   await page.waitForLoadState("networkidle");
-  // Every reply must have been read in full, or a leak could be missed.
-  const all = (await Promise.all(bodies)).join("\n");
+  await page.unrouteAll({ behavior: "wait" });
+  const all = bodies.join("\n");
   expect(all).toContain(correct);
   // The word only appears as the verdict on the wrong answer.
   expect(all.match(/\\?"correct\\?":\s*[^,}]+/g)?.map((m) => m.replace(/\\/g, ""))).toEqual([
