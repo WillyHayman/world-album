@@ -62,6 +62,12 @@ select id, 'Your name', 'admin' from auth.users where email = 'you@example.com';
 
 If someone loses their phone, delete their factor in Supabase. They set up a new one at the next sign-in.
 
+## Host the app
+
+The site runs on Vercel, connected to this repository. Every push to the production branch builds and publishes it. It needs two environment variables, set in Vercel before the build: `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` (the `sb_publishable_` key, never a secret one). After changing them, deploy again: they are built into the pages.
+
+`/api/health` says whether the app is up and can reach its database. Then set the site's address as the Site URL in Supabase, under Authentication, URL Configuration.
+
 ## Other material
 
 **Prototype:** open `prototype/index.html` in a browser. It needs no build step.
