@@ -45,19 +45,20 @@ To preview the mirrored test language at `/ar-XB`, set `ENABLE_PSEUDO_LOCALE=tru
 
 ## Set up a new database
 
-1. In Supabase, under Authentication:
+1. In Supabase, under Project Settings, Integrations, connect this repository with working directory `.` and turn on "Deploy to production". Every push to the chosen branch then applies new migrations. It does not load the test cards or change the settings below.
+2. Under Authentication:
    - Turn on sign-ups and anonymous sign-ins, and authenticator apps (TOTP). Set the minimum password length to 12.
    - **Add the "Before User Created" hook** and choose `private.before_user_created`. Without it, anyone can register an address that is not theirs.
    - Turn on captcha before inviting anyone. The app does not send captcha answers yet, so this needs a change in `lib/auth-client.ts` first.
-   - Copy the two email templates from `supabase/templates` (Magic Link and Change Email Address), and connect an email provider.
-2. Create your own account there, then run this once in the SQL editor, with your name and email:
+   - Connect an email provider, then copy the two email templates from `supabase/templates` (Magic Link and Change Email Address). Without both, guests can play but cannot save their collection to an email address.
+3. Create your own account there, then run this once in the SQL editor, with your name and email:
 
 ```sql
 insert into public.staff (user_id, name, role)
 select id, 'Your name', 'admin' from auth.users where email = 'you@example.com';
 ```
 
-3. Sign in at `/admin` and set up two-factor sign-in. Add everyone else under People.
+4. Sign in at `/admin` and set up two-factor sign-in. Add everyone else under People.
 
 If someone loses their phone, delete their factor in Supabase. They set up a new one at the next sign-in.
 
