@@ -1,0 +1,50 @@
+{
+  "technology-giants": [
+    "nintendo",
+    "samsung",
+    "nokia",
+    "asml",
+    "nvidia",
+    "spotify",
+    "logitech",
+    "sony",
+    "infosys"
+  ],
+  "startup-unicorns": ["flutterwave", "canva", "stripe", "rappi", "zipline", "bolt"],
+  "countries-of-the-world": [
+    "japan",
+    "nigeria",
+    "south-korea",
+    "finland",
+    "switzerland",
+    "vietnam",
+    "indonesia",
+    "netherlands",
+    "peru",
+    "india",
+    "ethiopia",
+    "france"
+  ],
+  "landmarks": [
+    "gyeongbokgung",
+    "machu-picchu",
+    "taj-mahal",
+    "borobudur",
+    "lalibela",
+    "petra",
+    "sydney-opera-house",
+    "eiffel-tower"
+  ],
+  "languages-of-the-world": [
+    "japanese",
+    "yoruba",
+    "arabic",
+    "hebrew",
+    "hindi",
+    "vietnamese",
+    "swahili",
+    "quechua",
+    "amharic"
+  ],
+  "writing-systems": ["hangul", "latin-alphabet", "hiragana", "devanagari", "ethiopic", "georgian-scripts"]
+}

@@ -31,6 +31,12 @@ describe.each([...cards])("%s", (name, card) => {
   });
 });
 
+it("gives every card one fixed number in its own album. Add new cards at the end", () => {
+  const albums = z.record(z.string(), z.array(z.string())).parse(read("content/albums.json"));
+  const listed = Object.entries(albums).flatMap(([album, slugs]) => slugs.map((slug) => `${album}/${slug}`));
+  expect(listed.sort()).toEqual([...cards.values()].map((card) => `${card.album}/${card.slug}`).sort());
+});
+
 it("has no unused sources", () => {
   const used = new Set([...cards.values()].flatMap((card) => card.facts.flatMap((fact) => fact.sources)));
   expect(Object.keys(sources).filter((key) => !used.has(key))).toEqual([]);

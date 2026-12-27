@@ -24,6 +24,7 @@
     "db:test": "supabase test db",
     "db:types": "supabase gen types --local --schema public > lib/database.types.ts && prettier --write --ignore-path /dev/null lib/database.types.ts",
     "seed:build": "node scripts/build-seed.mjs",
+    "seed:add": "node scripts/build-seed.mjs",
     "import:build": "node scripts/build-import.mjs",
     "staff:local": "node scripts/local-staff.mjs",
     "supabase:env": "node scripts/local-env.mjs",

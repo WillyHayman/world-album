@@ -1,0 +1,56 @@
+{
+  "slug": "sydney-opera-house",
+  "name": "Sydney Opera House",
+  "kind": "landmark",
+  "world": "countries",
+  "album": "landmarks",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A home for music and theatre beside the harbour in Sydney, Australia. It opened in 1973.",
+  "facts": [
+    {
+      "id": "tiles",
+      "text": "Its roof is covered with 1,056,006 tiles, made in Sweden.",
+      "asOf": null,
+      "sources": ["sydney-opera-house-tiles", "sydney-opera-house-facts"],
+      "reviewerNote": null
+    },
+    {
+      "id": "chicken",
+      "text": "In the 1980s, a live chicken walked off the stage and landed on a cello player. A net was then added.",
+      "asOf": null,
+      "sources": ["sydney-opera-house-myths"],
+      "reviewerNote": "During the opera Boris Godunov. The official page says only 'a bird'; other pages say chicken. Check that the net, above the orchestra, is still there."
+    },
+    {
+      "id": "late",
+      "text": "Building it was expected to take 4 years. It took 14, and a lottery paid for most of the cost.",
+      "asOf": null,
+      "sources": ["sydney-opera-house-facts"],
+      "reviewerNote": "The planned cost was 7 million Australian dollars and the final cost was 102 million."
+    }
+  ],
+  "question": {
+    "factId": "chicken",
+    "text": "What landed on a musician during an opera in the 1980s?",
+    "correct": "A live chicken",
+    "wrong": ["A wooden sword", "A heavy curtain"]
+  },
+  "connections": [
+    {
+      "to": "canva",
+      "because": "This design company also has its head office in Sydney"
+    },
+    {
+      "to": "eiffel-tower",
+      "because": "Both have become symbols of their cities"
+    }
+  ],
+  "image": {
+    "path": "/art/sydney-opera-house.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

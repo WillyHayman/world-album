@@ -1,0 +1,56 @@
+{
+  "slug": "bolt",
+  "name": "Bolt",
+  "kind": "company",
+  "world": "companies",
+  "album": "startup-unicorns",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A company from Estonia. Its app lets people order car rides and rent electric scooters.",
+  "facts": [
+    {
+      "id": "start",
+      "text": "Markus Villig was 19 when he started the company in 2013. A family loan of €5,000 helped him build the first app.",
+      "asOf": null,
+      "sources": ["bolt-cnbc", "bolt-irishtimes", "bolt-e15"],
+      "reviewerNote": "Accounts differ on whether he had just finished school or was still there. His brother Martin and Oliver Leisalu are also named as founders in some sources."
+    },
+    {
+      "id": "name",
+      "text": "Bolt was called Taxify until 2019. The new name was first used for its electric scooters in Paris.",
+      "asOf": null,
+      "sources": ["bolt-techcrunch", "bolt-quartz", "bolt-err"],
+      "reviewerNote": "The Paris scooters started in September 2018. Before Taxify, the service was called mTakso."
+    },
+    {
+      "id": "size",
+      "text": "Bolt now works in more than 50 countries and says it has over 200 million customers.",
+      "asOf": "2026-12",
+      "sources": ["bolt-company", "bolt-careers"],
+      "reviewerNote": "The company's own figures; the pages carry no date. Its pages disagree on the number of cities (600 or 850), so it was left out. Bolt was still private in November 2026."
+    }
+  ],
+  "question": {
+    "factId": "name",
+    "text": "What was Bolt called before 2019?",
+    "correct": "Taxify",
+    "wrong": ["Ridely", "Cabster"]
+  },
+  "connections": [
+    {
+      "to": "france",
+      "because": "The Bolt name first appeared on scooters in Paris"
+    },
+    {
+      "to": "finland",
+      "because": "Just across the sea from Estonia, Bolt's home country"
+    }
+  ],
+  "image": {
+    "path": "/art/bolt.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

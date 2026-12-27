@@ -1,0 +1,60 @@
+{
+  "slug": "nokia",
+  "name": "Nokia",
+  "kind": "company",
+  "world": "companies",
+  "album": "technology-giants",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A Finnish company whose story runs from paper and rubber boots to mobile phones and networks.",
+  "facts": [
+    {
+      "id": "mill",
+      "text": "Nokia began in 1865 as a wood pulp mill in Finland. The pulp was used to make paper.",
+      "asOf": null,
+      "sources": ["nokia-thisisfinland", "nokia-sciencemuseum"],
+      "reviewerNote": "1865 is the founding year Nokia uses. The mill started production in 1866. Rubber boots in the introduction came from Finnish Rubber Works, formally merged into Nokia in 1967."
+    },
+    {
+      "id": "tune",
+      "text": "Its famous ringtone comes from Gran Vals, a guitar piece written in 1902 by the Spaniard Francisco Tárrega.",
+      "asOf": null,
+      "sources": ["nokia-classicfm", "nokia-quartz"],
+      "reviewerNote": "Tárrega's phrase may itself echo a Chopin waltz, so the card does not call it fully original."
+    },
+    {
+      "id": "moon",
+      "text": "In March 2025, a Nokia mobile network ran on the Moon for about 25 minutes. Its lander had tipped over.",
+      "asOf": null,
+      "sources": ["nokia-moon", "nokia-moon-fierce", "nokia-moon-converge"],
+      "reviewerNote": "The 25 minutes come from Fierce Network, quoting Nokia Bell Labs. The planned phone call was not made. Nokia calls it the first mobile network on the Moon."
+    }
+  ],
+  "question": {
+    "factId": "tune",
+    "text": "What kind of music did the famous Nokia ringtone come from?",
+    "correct": "A piece for guitar",
+    "wrong": ["A song from a film", "A march for brass band"]
+  },
+  "connections": [
+    {
+      "to": "finland",
+      "because": "Its home country"
+    },
+    {
+      "to": "samsung",
+      "because": "Another famous maker of mobile phones"
+    },
+    {
+      "to": "spotify",
+      "because": "Another technology company from the Nordic countries"
+    }
+  ],
+  "image": {
+    "path": "/art/nokia.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

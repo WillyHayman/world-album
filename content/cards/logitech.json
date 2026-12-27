@@ -1,0 +1,60 @@
+{
+  "slug": "logitech",
+  "name": "Logitech",
+  "kind": "company",
+  "world": "companies",
+  "album": "technology-giants",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A Swiss company best known for the computer mice and keyboards on desks around the world.",
+  "facts": [
+    {
+      "id": "farm",
+      "text": "Logitech's first office, in 1981, was in a farm building in a Swiss village called Apples.",
+      "asOf": null,
+      "sources": ["logitech-45", "logitech-history"],
+      "reviewerNote": null
+    },
+    {
+      "id": "name",
+      "text": "The Logi in its name comes from logiciel, the French word for software.",
+      "asOf": null,
+      "sources": ["logitech-45", "logitech-history"],
+      "reviewerNote": "The founders first wanted Softech, but that name was already registered."
+    },
+    {
+      "id": "billion",
+      "text": "By December 2008, Logitech had shipped one billion computer mice.",
+      "asOf": null,
+      "sources": ["logitech-billion"],
+      "reviewerNote": null
+    }
+  ],
+  "question": {
+    "factId": "farm",
+    "text": "What kind of building was Logitech's first office in?",
+    "correct": "A farm building",
+    "wrong": ["A railway station", "A village school"]
+  },
+  "connections": [
+    {
+      "to": "switzerland",
+      "because": "Founded there, in the village of Apples"
+    },
+    {
+      "to": "infosys",
+      "because": "Founded in the same year, 1981"
+    },
+    {
+      "to": "france",
+      "because": "Its name comes partly from a French word"
+    }
+  ],
+  "image": {
+    "path": "/art/logitech.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

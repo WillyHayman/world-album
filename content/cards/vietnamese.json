@@ -1,0 +1,60 @@
+{
+  "slug": "vietnamese",
+  "name": "Vietnamese",
+  "kind": "language",
+  "world": "languages",
+  "album": "languages-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "The main language of Vietnam. The melody of a word is part of its meaning.",
+  "facts": [
+    {
+      "id": "tones",
+      "text": "Northern Vietnamese has six tones. Depending on the tone, \"ma\" can mean ghost, mother or tomb.",
+      "asOf": null,
+      "sources": ["vietnamese-msu-tones", "vietnamese-omniglot"],
+      "reviewerNote": "Many southern speakers merge two tones and have five. Ghost is ma, mother is má, tomb is mả."
+    },
+    {
+      "id": "family",
+      "text": "People often say \"older brother\" or \"aunt\" for \"you\", even to strangers. The choice depends partly on age.",
+      "asOf": null,
+      "sources": ["vietnamese-tourism", "vietnamese-niu"],
+      "reviewerNote": "NIU supports family words used in place of 'I' and 'you'. The tourism page supports using them with strangers."
+    },
+    {
+      "id": "dictionary",
+      "text": "A Vietnamese dictionary printed in Rome in 1651 helped shape the Latin-based script used today.",
+      "asOf": null,
+      "sources": ["vietnamese-rhodes-paper", "vietnamese-vns"],
+      "reviewerNote": "By Alexandre de Rhodes, building on earlier work by Portuguese Jesuits. Do not call him the inventor of the script. Check that both pages give the place and year."
+    }
+  ],
+  "question": {
+    "factId": "tones",
+    "text": "What can turn the Vietnamese word for \"ghost\" into the word for \"mother\"?",
+    "correct": "A different tone",
+    "wrong": ["An extra consonant", "A second syllable"]
+  },
+  "connections": [
+    {
+      "to": "vietnam",
+      "because": "The official language of Vietnam"
+    },
+    {
+      "to": "latin-alphabet",
+      "because": "Written with Latin letters and extra marks"
+    },
+    {
+      "to": "yoruba",
+      "because": "Also uses tones to change the meaning of a word"
+    }
+  ],
+  "image": {
+    "path": "/art/vietnamese.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

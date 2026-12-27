@@ -1,0 +1,64 @@
+{
+  "slug": "netherlands",
+  "name": "Netherlands",
+  "kind": "country",
+  "world": "countries",
+  "album": "countries-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A low, flat country in western Europe, where people have turned water into land for centuries.",
+  "facts": [
+    {
+      "id": "airport",
+      "text": "Amsterdam's main airport lies on the bottom of a former lake, about four metres below sea level.",
+      "asOf": null,
+      "sources": ["netherlands-schiphol-facts", "netherlands-flevoland-lake"],
+      "reviewerNote": "Schiphol says 'over four metres', another Schiphol page 'around four'. The lake was drained in 1852."
+    },
+    {
+      "id": "bicycles",
+      "text": "The Netherlands has more bicycles than people: about 1.3 for each person.",
+      "asOf": "2018-05",
+      "sources": ["netherlands-gov-bikes", "netherlands-dutchnews-bikes"],
+      "reviewerNote": "The government page (22.8 million bicycles, at least 17 million people) has no date. Newer estimates are near 24 million, with a similar ratio."
+    },
+    {
+      "id": "skating",
+      "text": "A famous Dutch skating race passes through 11 cities. It needs thick natural ice and was last held in 1997.",
+      "asOf": "2026-01",
+      "sources": [
+        "netherlands-dutchnews-skating",
+        "netherlands-springer-skating",
+        "netherlands-nltimes-skating"
+      ],
+      "reviewerNote": "The race is the Elfstedentocht. The ice must be at least 15 cm thick. Check that it was not held in early 2027."
+    }
+  ],
+  "question": {
+    "factId": "airport",
+    "text": "What was once in the place where Amsterdam's main airport is now?",
+    "correct": "A lake",
+    "wrong": ["A forest", "A castle"]
+  },
+  "connections": [
+    {
+      "to": "asml",
+      "because": "A Dutch company, based in Veldhoven"
+    },
+    {
+      "to": "switzerland",
+      "because": "The river Rhine flows through both countries"
+    },
+    {
+      "to": "latin-alphabet",
+      "because": "Dutch is written with it"
+    }
+  ],
+  "image": {
+    "path": "/art/netherlands.svg",
+    "credit": "Flag of the Netherlands, redrawn from the official design",
+    "licence": "See credit"
+  }
+}

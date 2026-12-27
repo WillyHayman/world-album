@@ -1,0 +1,56 @@
+{
+  "slug": "finland",
+  "name": "Finland",
+  "kind": "country",
+  "world": "countries",
+  "album": "countries-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A northern European country of forests, lakes and very long summer days.",
+  "facts": [
+    {
+      "id": "saunas",
+      "text": "Finland has about 3.3 million saunas for 5.5 million people. That is more than one for every two people.",
+      "asOf": "2020",
+      "sources": ["finland-unesco-sauna", "finland-gov-sauna"],
+      "reviewerNote": "An estimate. UNESCO says 3.3 million; the Finnish ministry says about 3.2 million. The last sentence is our own arithmetic and holds for both."
+    },
+    {
+      "id": "midnight-sun",
+      "text": "In Utsjoki, in the far north, the sun stays above the horizon for about 70 days each summer.",
+      "asOf": null,
+      "sources": ["finland-rcinet-sun", "finland-finnair-sun"],
+      "reviewerNote": "One report counts 71 days in 2017, Finnair says about 70. No official weather institute page was found."
+    },
+    {
+      "id": "santa-post",
+      "text": "Santa Claus has a post office on the Arctic Circle in Finland. About 500,000 letters arrive there every year.",
+      "asOf": "2026",
+      "sources": ["finland-posti-santa", "finland-fmt-santa"],
+      "reviewerNote": "Worded so that it is safe for young readers. Posti is the Finnish postal service and runs the office."
+    }
+  ],
+  "question": {
+    "factId": "saunas",
+    "text": "What does Finland have about 3.3 million of?",
+    "correct": "Saunas",
+    "wrong": ["Castles", "Volcanoes"]
+  },
+  "connections": [
+    {
+      "to": "nokia",
+      "because": "Named after a Finnish town"
+    },
+    {
+      "to": "latin-alphabet",
+      "because": "Finnish uses it, with the extra letters ä and ö"
+    }
+  ],
+  "image": {
+    "path": "/art/finland.svg",
+    "credit": "Flag of Finland, redrawn from the official design",
+    "licence": "See credit"
+  }
+}

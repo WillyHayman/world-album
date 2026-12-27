@@ -25,4 +25,9 @@ describe("seed", () => {
   it("matches the card files. If this fails, run: pnpm seed:build", () => {
     expect(readFileSync("supabase/seed.sql", "utf8")).toBe(buildSeed());
   });
+  it("can add one card to a database that already has the others", () => {
+    const sql = buildSeed(["japan"]);
+    expect(sql).toContain("'/art/japan.svg'");
+    expect(sql).not.toContain("'/art/nigeria.svg'");
+  });
 });

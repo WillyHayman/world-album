@@ -1,0 +1,60 @@
+{
+  "slug": "taj-mahal",
+  "name": "Taj Mahal",
+  "kind": "landmark",
+  "world": "countries",
+  "album": "landmarks",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A white marble tomb in Agra, built in the 1600s by the emperor Shah Jahan for his wife, Mumtaz Mahal.",
+  "facts": [
+    {
+      "id": "graves",
+      "text": "The two decorated tombs in the main hall are not the real graves. Those are in a chamber below.",
+      "asOf": null,
+      "sources": ["taj-mahal-unesco"],
+      "reviewerNote": "UNESCO calls the upper tombs 'illusory'."
+    },
+    {
+      "id": "letters",
+      "text": "The writing higher on its walls is slightly larger, so it looks more even to people standing below.",
+      "asOf": null,
+      "sources": ["taj-mahal-calligraphy"],
+      "reviewerNote": "Some travel sites give exact letter sizes. These could not be confirmed, so the card has none."
+    },
+    {
+      "id": "clay",
+      "text": "To clean the marble, workers cover it with a thin layer of clay paste, then wash it off.",
+      "asOf": null,
+      "sources": ["taj-mahal-parliament", "taj-mahal-cbs"],
+      "reviewerNote": "The method is Fuller's earth, in use since the 1990s. Some critics doubt that it helps in the long term. Check that it is still used."
+    }
+  ],
+  "question": {
+    "factId": "clay",
+    "text": "What do workers put on the marble to clean it?",
+    "correct": "Clay paste",
+    "wrong": ["Warm milk", "Lemon juice"]
+  },
+  "connections": [
+    {
+      "to": "india",
+      "because": "In the city of Agra, in northern India"
+    },
+    {
+      "to": "arabic",
+      "because": "Its walls carry verses in Arabic"
+    },
+    {
+      "to": "devanagari",
+      "because": "Its name in Hindi is written ताज महल"
+    }
+  ],
+  "image": {
+    "path": "/art/taj-mahal.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

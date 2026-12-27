@@ -1,0 +1,60 @@
+{
+  "slug": "eiffel-tower",
+  "name": "Eiffel Tower",
+  "kind": "landmark",
+  "world": "countries",
+  "album": "landmarks",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "An iron tower in Paris, 330 metres high, built for the World's Fair of 1889.",
+  "facts": [
+    {
+      "id": "radio",
+      "text": "It was meant to stand for only 20 years. Its use as a radio antenna saved it.",
+      "asOf": null,
+      "sources": ["eiffel-tower-radio"],
+      "reviewerNote": null
+    },
+    {
+      "id": "yellow",
+      "text": "The tower has changed colour many times. In 1899 it was yellow, darker at the bottom and lighter at the top.",
+      "asOf": null,
+      "sources": ["eiffel-tower-colours"],
+      "reviewerNote": "Five shades, from orange-yellow to light yellow."
+    },
+    {
+      "id": "names",
+      "text": "It carries the names of 72 scientists, all men. In January 2026, Paris presented 72 women to add.",
+      "asOf": "2026-01",
+      "sources": ["eiffel-tower-women", "eiffel-tower-physics-today"],
+      "reviewerNote": "The women were proposals that still needed approval. Sources give 2026 or 2027 for adding them. Check whether the names are now in place."
+    }
+  ],
+  "question": {
+    "factId": "radio",
+    "text": "What saved the tower from being taken down?",
+    "correct": "Its use as a radio antenna",
+    "wrong": ["Its use as a lighthouse", "Its use as a clock tower"]
+  },
+  "connections": [
+    {
+      "to": "france",
+      "because": "In the capital, Paris"
+    },
+    {
+      "to": "latin-alphabet",
+      "because": "The names on the tower are written with it"
+    },
+    {
+      "to": "sydney-opera-house",
+      "because": "Both have become symbols of their cities"
+    }
+  ],
+  "image": {
+    "path": "/art/eiffel-tower.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

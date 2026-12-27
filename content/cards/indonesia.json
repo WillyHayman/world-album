@@ -1,0 +1,60 @@
+{
+  "slug": "indonesia",
+  "name": "Indonesia",
+  "kind": "country",
+  "world": "countries",
+  "album": "countries-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A country of thousands of islands around the equator, between Asia and Australia.",
+  "facts": [
+    {
+      "id": "hand",
+      "text": "The outline of a hand in an Indonesian cave is at least 67,800 years old. It is the oldest known rock art.",
+      "asOf": "2026-01",
+      "sources": ["indonesia-natgeo-stencil", "indonesia-aljazeera-stencil", "indonesia-archaeology-stencil"],
+      "reviewerNote": "Superlative by age, reported in Nature in January 2026. The cave is on Muna island, near Sulawesi. 'Oldest known' can change with new finds."
+    },
+    {
+      "id": "komodo",
+      "text": "Komodo dragons, the largest lizards alive, live in the wild only in Indonesia. They can grow to 3 metres.",
+      "asOf": null,
+      "sources": ["indonesia-unesco-komodo", "indonesia-iucn-komodo", "indonesia-cambridge-komodo"],
+      "reviewerNote": "Superlative by size. Maximum lengths differ: about 3 metres in one source, over 3.6 metres in another."
+    },
+    {
+      "id": "flower",
+      "text": "The world's largest single flower grows here. One was 111 centimetres wide. It smells like rotten meat.",
+      "asOf": "2020-01",
+      "sources": ["indonesia-gwr-flower", "indonesia-inquirer-flower", "indonesia-discoverwildlife-flower"],
+      "reviewerNote": "Rafflesia arnoldii, on Sumatra. Superlative by width of one flower. It also grows on Borneo. Some sources report slightly larger flowers."
+    }
+  ],
+  "question": {
+    "factId": "hand",
+    "text": "What does the oldest known rock art, found in Indonesia, show?",
+    "correct": "The outline of a hand",
+    "wrong": ["The shape of a boat", "The face of a tiger"]
+  },
+  "connections": [
+    {
+      "to": "borobudur",
+      "because": "A huge Buddhist temple on its island of Java"
+    },
+    {
+      "to": "latin-alphabet",
+      "because": "Indonesian is written with it"
+    },
+    {
+      "to": "vietnam",
+      "because": "Both are members of ASEAN, a group of Asian countries"
+    }
+  ],
+  "image": {
+    "path": "/art/indonesia.svg",
+    "credit": "Flag of Indonesia, redrawn from the official design",
+    "licence": "See credit"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "hindi",
+  "name": "Hindi",
+  "kind": "language",
+  "world": "languages",
+  "album": "languages-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A major language of India. Its verbs can tell you something about the person speaking.",
+  "facts": [
+    {
+      "id": "shampoo",
+      "text": "The English word \"shampoo\" comes from a Hindi word about pressing. It first meant a massage, not washing hair.",
+      "asOf": null,
+      "sources": ["hindi-merriam-webster", "hindi-dictionary-com"],
+      "reviewerNote": "Merriam-Webster gives the origin as Hindi and Urdu. Both dictionaries trace it to a verb meaning to press."
+    },
+    {
+      "id": "gender",
+      "text": "A man says \"I go\" as \"main jata hoon\". A woman says \"main jati hoon\". The verb shows the speaker's gender.",
+      "asOf": null,
+      "sources": ["hindi-unc-grammar", "hindi-colorado-gender"],
+      "reviewerNote": "A Hindi speaker should check the spelling in Latin letters."
+    },
+    {
+      "id": "day",
+      "text": "Hindi Day is 14 September. On that date in 1949, Hindi was chosen as an official language of India's government.",
+      "asOf": null,
+      "sources": ["hindi-constitution", "hindi-vikaspedia", "hindi-quint"],
+      "reviewerNote": "The constitution (Article 343) covers the status only; the other two cover the date. Hindi is not India's 'national language', and English is also used officially. Keep the wording neutral."
+    }
+  ],
+  "question": {
+    "factId": "shampoo",
+    "text": "Which English word comes from a Hindi word about pressing?",
+    "correct": "Shampoo",
+    "wrong": ["Perfume", "Sponge"]
+  },
+  "connections": [
+    {
+      "to": "india",
+      "because": "An official language of India's government"
+    },
+    {
+      "to": "devanagari",
+      "because": "The script used to write Hindi"
+    },
+    {
+      "to": "taj-mahal",
+      "because": "The Taj Mahal is in Agra, a city where Hindi is widely spoken"
+    }
+  ],
+  "image": {
+    "path": "/art/hindi.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

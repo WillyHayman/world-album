@@ -1,0 +1,60 @@
+{
+  "slug": "amharic",
+  "name": "Amharic",
+  "kind": "language",
+  "world": "languages",
+  "album": "languages-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A language of Ethiopia, spoken by millions of people. How you greet someone depends on who they are.",
+  "facts": [
+    {
+      "id": "greeting",
+      "text": "To ask a man how he is, say \"Dehna neh?\" To ask a woman, say \"Dehna nesh?\"",
+      "asOf": null,
+      "sources": ["amharic-wisconsin", "amharic-remitly"],
+      "reviewerNote": "Spelling in Latin letters varies. There is another form for groups and for politeness. An Amharic speaker should check."
+    },
+    {
+      "id": "family",
+      "text": "Amharic is a relative of Arabic and Hebrew. All three are Semitic languages.",
+      "asOf": null,
+      "sources": ["amharic-cambridge", "amharic-springer"],
+      "reviewerNote": null
+    },
+    {
+      "id": "verb",
+      "text": "The verb usually comes last in an Amharic sentence. The order is like \"I coffee drink\".",
+      "asOf": null,
+      "sources": ["amharic-aethiopica", "amharic-kiraz"],
+      "reviewerNote": "Other orders exist, so keep 'usually'. The English example is ours, not from a source."
+    }
+  ],
+  "question": {
+    "factId": "verb",
+    "text": "What kind of word usually comes last in an Amharic sentence?",
+    "correct": "The verb",
+    "wrong": ["The subject", "The object"]
+  },
+  "connections": [
+    {
+      "to": "ethiopia",
+      "because": "Spoken in many parts of Ethiopia"
+    },
+    {
+      "to": "ethiopic",
+      "because": "The script used to write Amharic"
+    },
+    {
+      "to": "arabic",
+      "because": "A relative in the Semitic language family"
+    }
+  ],
+  "image": {
+    "path": "/art/amharic.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "ethiopic",
+  "name": "Ethiopic script",
+  "kind": "writing system",
+  "world": "languages",
+  "album": "writing-systems",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A script first made for the ancient language Ge'ez. Today it is used for Amharic and other languages.",
+  "facts": [
+    {
+      "id": "forms",
+      "text": "Each consonant has seven basic forms. The shape changes to show which vowel follows.",
+      "asOf": null,
+      "sources": ["ethiopic-unicode-standard", "ethiopic-penn"],
+      "reviewerNote": "Penn describes Tigrinya, which uses the same script. One of the seven can also mean no vowel. Some consonants have extra forms."
+    },
+    {
+      "id": "words",
+      "text": "Words were traditionally separated by a special mark, not a space. Some writers still use it.",
+      "asOf": null,
+      "sources": ["ethiopic-w3c", "ethiopic-ishida"],
+      "reviewerNote": "The mark is Unicode character U+1361. Left out of the text because some fonts cannot show it. Richard Ishida also worked on the W3C pages, so these two sources are not independent. Find a third."
+    },
+    {
+      "id": "gospels",
+      "text": "Two Gospel books in an Ethiopian monastery are among the oldest illustrated Christian books known.",
+      "asOf": null,
+      "sources": ["ethiopic-heritage-fund", "ethiopic-ucl", "ethiopic-history-information"],
+      "reviewerNote": "The Garima Gospels, written in Ge'ez. Tests point to roughly 330 to 660, but sources differ. Some say 'the oldest'; that is debated."
+    }
+  ],
+  "question": {
+    "factId": "forms",
+    "text": "How many basic forms does each Ethiopic consonant have?",
+    "correct": "Seven",
+    "wrong": ["Three", "Twelve"]
+  },
+  "connections": [
+    {
+      "to": "amharic",
+      "because": "Amharic is written in this script"
+    },
+    {
+      "to": "ethiopia",
+      "because": "Seen on signs and in books across Ethiopia"
+    },
+    {
+      "to": "devanagari",
+      "because": "Its consonants also carry signs for the vowels"
+    }
+  ],
+  "image": {
+    "path": "/art/ethiopic.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

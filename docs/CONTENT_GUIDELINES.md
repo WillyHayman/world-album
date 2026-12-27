@@ -58,7 +58,7 @@ Sources: [Wikidata licensing](https://www.wikidata.org/wiki/Wikidata:Licensing),
 
 ## Where cards live
 
-Cards are written, reviewed and published at `/admin`. The ten pilot cards also exist as files, which feed the local database and can be imported with `pnpm import:build`: one file per card in `content/cards`, artwork in `public/art`, and all sources in `content/sources.json`. `pnpm test` enforces lengths, sourcing and connections, and will not let a card be marked published while anything is missing. Wikis are rejected as sources.
+Cards are written, reviewed and published at `/admin`. The first fifty cards also exist as files, which feed the local database and can be imported with `pnpm import:build`: one file per card in `content/cards`, artwork in `public/art`, and all sources in `content/sources.json`. `pnpm test` enforces lengths, sourcing and connections, and will not let a card be marked published while anything is missing. Wikis are rejected as sources.
 
 `pnpm review` builds a review sheet that people can use without touching code.
 
@@ -66,12 +66,14 @@ Cards are written, reviewed and published at `/admin`. The ten pilot cards also 
 
 They were written from general knowledge to test the experience and have **not** been checked against sources. They must go through this workflow before any reuse.
 
-## First production run
+## First 50 cards
 
-The ten pilot cards are drafted: Japan, Nintendo, Japanese, South Korea, Samsung, Hangul, Gyeongbokgung Palace, Nigeria, Flutterwave and Yoruba. They span all three worlds and all six albums.
+Fifty cards are drafted: twelve countries, eight landmarks, nine technology giants, six startup unicorns, nine languages and six writing systems. `content/albums.json` holds each card's fixed number in its album. Add new cards at the end, so numbers never move.
 
-**Not yet verified.** They were written from search summaries, because the drafting environment could not open the pages. Next steps:
+**Not yet verified.** They were written from search summaries, because the drafting environment could not open the pages. Every fact lists its sources, and doubts are in its reviewer note. Next steps:
 
 1. A person opens every source and marks each fact.
-2. A Yoruba speaker checks the Yoruba card.
-3. Time the review per card. Use the result to plan the other 290.
+2. Speakers check the language cards: Amharic, Arabic, Hebrew, Hindi, Quechua, Swahili, Vietnamese and Yoruba.
+3. Time the review per card. Use the result to plan the rest.
+
+Recheck before publishing: Rappi (a possible sale was reported in December 2026), and the user numbers for Spotify and Bolt.

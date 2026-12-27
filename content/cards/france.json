@@ -1,0 +1,60 @@
+{
+  "slug": "france",
+  "name": "France",
+  "kind": "country",
+  "world": "countries",
+  "album": "countries-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A country in western Europe that also has islands and lands in several oceans.",
+  "facts": [
+    {
+      "id": "time-zones",
+      "text": "Counting its lands overseas, France uses 12 time zones. No other country has more.",
+      "asOf": "2026-12",
+      "sources": ["france-guinness-zones", "france-timeanddate"],
+      "reviewerNote": "Superlative. Guinness says 12, and 13 for part of the year. Some counts reach 13 with an Antarctic claim, which the card leaves out. Mainland France uses one."
+    },
+    {
+      "id": "metre",
+      "text": "In the 1790s, French scientists based the metre on the distance from the North Pole to the equator.",
+      "asOf": null,
+      "sources": ["france-nist-metre", "france-npl-metre"],
+      "reviewerNote": "Precisely: one ten-millionth of that distance, on a line through Paris. Proposed in 1791. The metre is defined differently today."
+    },
+    {
+      "id": "lascaux",
+      "text": "In 1940, four teenagers found prehistoric paintings in Lascaux cave. Visitors now see a copy, to protect the original.",
+      "asOf": null,
+      "sources": ["france-lascaux-discoverers", "france-lascaux-visit"],
+      "reviewerNote": "The cave has been closed to visitors since 1963. There are two copies on site, Lascaux II and Lascaux IV."
+    }
+  ],
+  "question": {
+    "factId": "metre",
+    "text": "What did French scientists measure to decide the length of the first metre?",
+    "correct": "The distance from pole to equator",
+    "wrong": ["The height of the tallest mountain", "The length of the longest river"]
+  },
+  "connections": [
+    {
+      "to": "eiffel-tower",
+      "because": "Stands in the capital, Paris"
+    },
+    {
+      "to": "switzerland",
+      "because": "A neighbour where French is an official language"
+    },
+    {
+      "to": "latin-alphabet",
+      "because": "French is written with it"
+    }
+  ],
+  "image": {
+    "path": "/art/france.svg",
+    "credit": "Flag of France, redrawn from the official design",
+    "licence": "See credit"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "arabic",
+  "name": "Arabic",
+  "kind": "language",
+  "world": "languages",
+  "album": "languages-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A language of the Middle East and North Africa, written from right to left in joined letters.",
+  "facts": [
+    {
+      "id": "shapes",
+      "text": "Most Arabic letters change shape. A letter can look different at the start, middle or end of a word, or alone.",
+      "asOf": null,
+      "sources": ["arabic-r12a", "arabic-ibm", "arabic-msu"],
+      "reviewerNote": null
+    },
+    {
+      "id": "two",
+      "text": "Arabic has a special form for exactly two things. One ending can turn 'a man' into 'two men'.",
+      "asOf": null,
+      "sources": ["arabic-dual-transparent", "arabic-dual-pmc"],
+      "reviewerNote": "True of the standard language. Many spoken varieties use the form less. An Arabic speaker should check this card."
+    },
+    {
+      "id": "words",
+      "text": "The English words 'sugar' and 'cotton' came from Arabic. In Arabic they are 'sukkar' and 'qutn'.",
+      "asOf": null,
+      "sources": ["arabic-etym-sugar", "arabic-etym-cotton", "arabic-theweek"],
+      "reviewerNote": "Both reached English through other languages, such as French. 'Sukkar' itself came from Persian and Sanskrit."
+    }
+  ],
+  "question": {
+    "factId": "two",
+    "text": "Arabic nouns have a special form for a certain kind of group. What is it?",
+    "correct": "Exactly two things",
+    "wrong": ["Things that are far away", "Things that are very old"]
+  },
+  "connections": [
+    {
+      "to": "taj-mahal",
+      "because": "Verses in Arabic decorate its walls"
+    },
+    {
+      "to": "hebrew",
+      "because": "A related language, also written from right to left"
+    },
+    {
+      "to": "swahili",
+      "because": "Swahili has many words from Arabic"
+    }
+  ],
+  "image": {
+    "path": "/art/arabic.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

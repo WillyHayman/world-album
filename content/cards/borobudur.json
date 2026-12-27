@@ -1,0 +1,60 @@
+{
+  "slug": "borobudur",
+  "name": "Borobudur",
+  "kind": "landmark",
+  "world": "countries",
+  "album": "landmarks",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A huge Buddhist temple in Java, built in the 700s and 800s as a stepped mountain of stone.",
+  "facts": [
+    {
+      "id": "stupas",
+      "text": "Near the top stand 72 stone domes with openings in them. Each holds a statue of the Buddha.",
+      "asOf": null,
+      "sources": ["borobudur-unesco"],
+      "reviewerNote": "The domes are called stupas. Some statues are damaged or missing today, so check that 'each holds' is still fair."
+    },
+    {
+      "id": "ship",
+      "text": "A wooden ship modelled on carvings at the temple sailed from Indonesia to Ghana in 2003 and 2004.",
+      "asOf": null,
+      "sources": ["borobudur-ship-museum", "borobudur-ship-ministry"],
+      "reviewerNote": "The Samudra Raksa. It left Jakarta in August 2003 and reached Accra on 23 February 2004. Its design differs a little from the carvings."
+    },
+    {
+      "id": "repair",
+      "text": "In a repair that ended in 1983, workers took stones and statues off the temple, treated them and put them back.",
+      "asOf": null,
+      "sources": ["borobudur-mow", "borobudur-unesco"],
+      "reviewerNote": "The nomination form says every stone was removed. Other sources suggest only parts were taken down, so the card does not say 'every'."
+    }
+  ],
+  "question": {
+    "factId": "ship",
+    "text": "Which African country did a ship modelled on the temple carvings reach in 2004?",
+    "correct": "Ghana",
+    "wrong": ["Egypt", "Morocco"]
+  },
+  "connections": [
+    {
+      "to": "indonesia",
+      "because": "On the Indonesian island of Java"
+    },
+    {
+      "to": "latin-alphabet",
+      "because": "Indonesian, spoken here today, is written with it"
+    },
+    {
+      "to": "lalibela",
+      "because": "Another holy place made from volcanic stone"
+    }
+  ],
+  "image": {
+    "path": "/art/borobudur.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

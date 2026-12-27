@@ -1,0 +1,60 @@
+{
+  "slug": "petra",
+  "name": "Petra",
+  "kind": "landmark",
+  "world": "countries",
+  "album": "landmarks",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "An ancient trading city in the dry hills of Jordan, with tall buildings carved into sandstone cliffs.",
+  "facts": [
+    {
+      "id": "urn",
+      "text": "The stone urn on the Treasury has bullet marks. People shot at it, hoping to find treasure inside.",
+      "asOf": null,
+      "sources": ["petra-visit-treasury", "petra-pdtra-treasury"],
+      "reviewerNote": "The date of the shooting is unclear: some sources say the 1800s, others the early 1900s. The building was probably a tomb."
+    },
+    {
+      "id": "pool",
+      "text": "In this dry place, the Nabataean people made a garden with a swimming pool 43 metres long.",
+      "asOf": null,
+      "sources": ["petra-psu-pool", "petra-penn-pool"],
+      "reviewerNote": "Penn Museum gives 43 by 23 metres and 2.5 metres deep."
+    },
+    {
+      "id": "platform",
+      "text": "In 2016, scientists used satellites and drones to reveal a huge stone platform near the city centre.",
+      "asOf": null,
+      "sources": ["petra-natgeo-platform", "petra-npr-platform"],
+      "reviewerNote": "2016 is the year of publication. It is about 800 metres south of the centre."
+    }
+  ],
+  "question": {
+    "factId": "pool",
+    "text": "What did the Nabataeans build in their garden in the dry city?",
+    "correct": "A large pool",
+    "wrong": ["A tall lighthouse", "A glass house"]
+  },
+  "connections": [
+    {
+      "to": "arabic",
+      "because": "The official language of Jordan, where Petra stands"
+    },
+    {
+      "to": "lalibela",
+      "because": "Also carved into rock from the top down"
+    },
+    {
+      "to": "machu-picchu",
+      "because": "Its builders also guided water with great skill"
+    }
+  ],
+  "image": {
+    "path": "/art/petra.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

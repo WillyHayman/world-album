@@ -1,0 +1,56 @@
+{
+  "slug": "asml",
+  "name": "ASML",
+  "kind": "company",
+  "world": "companies",
+  "album": "technology-giants",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A Dutch company that builds the machines other companies use to make computer chips.",
+  "facts": [
+    {
+      "id": "shed",
+      "text": "ASML began in 1984 in a leaky shed next to a Philips office in Eindhoven, the Netherlands.",
+      "asOf": null,
+      "sources": ["asml-founding"],
+      "reviewerNote": null
+    },
+    {
+      "id": "tin",
+      "text": "Its most advanced machines make light by hitting about 50,000 tiny drops of tin with a laser every second.",
+      "asOf": "2026-12",
+      "sources": ["asml-light"],
+      "reviewerNote": "The light is extreme ultraviolet (EUV). In 2026 ASML announced a source with about 100,000 drops a second, planned for around 2030."
+    },
+    {
+      "id": "mirrors",
+      "text": "The mirrors inside are very smooth. If one were as big as Germany, its highest bump would be 1 mm at most.",
+      "asOf": null,
+      "sources": ["asml-mirrors", "asml-zeiss"],
+      "reviewerNote": "ASML says 1 mm. ZEISS, which makes the mirrors, says 0.1 mm. 'At most' covers both."
+    }
+  ],
+  "question": {
+    "factId": "tin",
+    "text": "What do ASML's most advanced machines hit with a laser to make light?",
+    "correct": "Drops of tin",
+    "wrong": ["Grains of sand", "Flakes of gold"]
+  },
+  "connections": [
+    {
+      "to": "netherlands",
+      "because": "Its home country"
+    },
+    {
+      "to": "nvidia",
+      "because": "Its machines are used to make NVIDIA's chips"
+    }
+  ],
+  "image": {
+    "path": "/art/asml.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

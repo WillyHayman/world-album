@@ -1,0 +1,64 @@
+{
+  "slug": "ethiopia",
+  "name": "Ethiopia",
+  "kind": "country",
+  "world": "countries",
+  "album": "countries-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A country of high mountains in East Africa, with its own calendar and its own writing.",
+  "facts": [
+    {
+      "id": "calendar",
+      "text": "The Ethiopian year has 13 months. Twelve have 30 days, and the last has only five or six.",
+      "asOf": null,
+      "sources": [
+        "ethiopia-embassy-calendar",
+        "ethiopia-timeanddate-calendar",
+        "ethiopia-howstuffworks-calendar"
+      ],
+      "reviewerNote": "The short month is Pagume. It has six days in a leap year."
+    },
+    {
+      "id": "barefoot",
+      "text": "In 1960, Abebe Bikila of Ethiopia won the Olympic marathon in Rome. He ran it without shoes.",
+      "asOf": null,
+      "sources": ["ethiopia-wa-bikila", "ethiopia-ioc-bikila"],
+      "reviewerNote": null
+    },
+    {
+      "id": "lucy",
+      "text": "Lucy, a 3.2-million-year-old skeleton found in Ethiopia in 1974, was named after a song by the Beatles.",
+      "asOf": null,
+      "sources": ["ethiopia-natgeo-lucy", "ethiopia-history-lucy", "ethiopia-asu-lucy"],
+      "reviewerNote": "Lucy is an early relative of humans, Australopithecus afarensis. The skeleton is partial."
+    }
+  ],
+  "question": {
+    "factId": "calendar",
+    "text": "How many months are there in the Ethiopian year?",
+    "correct": "13",
+    "wrong": ["10", "14"]
+  },
+  "connections": [
+    {
+      "to": "lalibela",
+      "because": "Its churches carved out of solid rock"
+    },
+    {
+      "to": "amharic",
+      "because": "An official language of the country"
+    },
+    {
+      "to": "ethiopic",
+      "because": "The script used to write Amharic"
+    }
+  ],
+  "image": {
+    "path": "/art/ethiopia.svg",
+    "credit": "Flag of Ethiopia, redrawn from the official design",
+    "licence": "See credit"
+  }
+}

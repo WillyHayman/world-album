@@ -1,0 +1,56 @@
+{
+  "slug": "stripe",
+  "name": "Stripe",
+  "kind": "company",
+  "world": "companies",
+  "album": "startup-unicorns",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A company that helps websites and apps take payments. It was started by two brothers from Ireland.",
+  "facts": [
+    {
+      "id": "croma",
+      "text": "At 16, co-founder Patrick Collison won Ireland's Young Scientist prize. He had made his own programming language.",
+      "asOf": null,
+      "sources": ["stripe-irishtimes-croma", "stripe-siliconrepublic"],
+      "reviewerNote": "The 2005 prize, for a language called Croma, a version of Lisp. This was five years before Stripe."
+    },
+    {
+      "id": "volume",
+      "text": "In 2025, businesses using Stripe handled $1.9 trillion. That equals about 1.6% of the world's yearly output.",
+      "asOf": "2025",
+      "sources": ["stripe-letter-2025"],
+      "reviewerNote": "Stripe's own figure, from its 2025 annual letter. It is a comparison with world GDP, not a share of it. Stripe was still private in reports from November 2026; a new share sale to be completed in 2027 was reported."
+    },
+    {
+      "id": "books",
+      "text": "Stripe also publishes books. Its publishing arm, Stripe Press, prints works about science, technology and progress.",
+      "asOf": null,
+      "sources": ["stripe-press-blog", "stripe-axios-press"],
+      "reviewerNote": null
+    }
+  ],
+  "question": {
+    "factId": "croma",
+    "text": "What did a Stripe co-founder make to win a science prize at 16?",
+    "correct": "A programming language",
+    "wrong": ["A solar-powered car", "A weather balloon"]
+  },
+  "connections": [
+    {
+      "to": "nigeria",
+      "because": "Stripe agreed to buy Paystack, a Nigerian payments company, in 2020"
+    },
+    {
+      "to": "flutterwave",
+      "because": "Another company that helps businesses take payments"
+    }
+  ],
+  "image": {
+    "path": "/art/stripe.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

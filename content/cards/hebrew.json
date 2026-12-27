@@ -1,0 +1,60 @@
+{
+  "slug": "hebrew",
+  "name": "Hebrew",
+  "kind": "language",
+  "world": "languages",
+  "album": "languages-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "An ancient language that people began to speak every day again about 140 years ago.",
+  "facts": [
+    {
+      "id": "child",
+      "text": "Itamar Ben-Avi, born in 1882, is often called the first child in modern times to grow up speaking Hebrew.",
+      "asOf": null,
+      "sources": ["hebrew-jvl", "hebrew-currents"],
+      "reviewerNote": "A 'first' claim, so the card says 'often called'. One source says his mother did not always keep to Hebrew."
+    },
+    {
+      "id": "dictionary",
+      "text": "Ben-Avi's father, Eliezer Ben-Yehuda, made new Hebrew words for modern life. The first one meant 'dictionary'.",
+      "asOf": null,
+      "sources": ["hebrew-academy-by"],
+      "reviewerNote": "The word is 'millon'."
+    },
+    {
+      "id": "vowels",
+      "text": "Most Hebrew today is written without vowel marks. The alphabet has 22 letters, and all are consonants.",
+      "asOf": null,
+      "sources": ["hebrew-r12a", "hebrew-mjl"],
+      "reviewerNote": "Some letters, such as vav and yod, can also show a vowel. A Hebrew speaker should check the wording."
+    }
+  ],
+  "question": {
+    "factId": "dictionary",
+    "text": "What did the first new word made by Eliezer Ben-Yehuda mean?",
+    "correct": "Dictionary",
+    "wrong": ["Umbrella", "Bicycle"]
+  },
+  "connections": [
+    {
+      "to": "arabic",
+      "because": "A related language, also written from right to left"
+    },
+    {
+      "to": "amharic",
+      "because": "A more distant relative in the same language family"
+    },
+    {
+      "to": "ethiopia",
+      "because": "Amharic, a relative of Hebrew, is widely spoken there"
+    }
+  ],
+  "image": {
+    "path": "/art/hebrew.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

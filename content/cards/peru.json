@@ -1,0 +1,60 @@
+{
+  "slug": "peru",
+  "name": "Peru",
+  "kind": "country",
+  "world": "countries",
+  "album": "countries-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A South American country with a desert coast, high mountains and a large part of the Amazon rainforest.",
+  "facts": [
+    {
+      "id": "potatoes",
+      "text": "Farmers in Peru grow about 3,000 traditional kinds of potato.",
+      "asOf": null,
+      "sources": ["peru-cip-wild"],
+      "reviewerNote": "The International Potato Center, based in Lima, says approximately 3,000 cultivated landraces. Its other pages and other sources give 2,500 to more than 4,000."
+    },
+    {
+      "id": "bridge",
+      "text": "Every year, four communities in Peru rebuild a hanging bridge from grass rope, using Inca methods.",
+      "asOf": null,
+      "sources": ["peru-unesco-bridge", "peru-globalvoices-bridge", "peru-natgeo-bridge"],
+      "reviewerNote": "The Q'eswachaka bridge, listed by UNESCO in 2013. Check that all four communities still take part."
+    },
+    {
+      "id": "cat",
+      "text": "In 2020, workers in Peru found a giant drawing of a cat on a hillside. It is about 2,000 years old.",
+      "asOf": "2020-10",
+      "sources": ["peru-cbs-cat", "peru-livescience-cat", "peru-artnewspaper-cat"],
+      "reviewerNote": "Part of the Nazca Lines, 37 metres long. The ministry dates it to about 200 to 100 BC. One agency report says a drone found it, others say workers on a lookout point."
+    }
+  ],
+  "question": {
+    "factId": "bridge",
+    "text": "What is Peru's Q'eswachaka bridge, rebuilt every year, made from?",
+    "correct": "Grass",
+    "wrong": ["Bamboo", "Leather"]
+  },
+  "connections": [
+    {
+      "to": "machu-picchu",
+      "because": "An Inca site high in its mountains"
+    },
+    {
+      "to": "quechua",
+      "because": "One of its official languages"
+    },
+    {
+      "to": "rappi",
+      "because": "This Colombian app also delivers in Peru"
+    }
+  ],
+  "image": {
+    "path": "/art/peru.svg",
+    "credit": "Flag of Peru, redrawn from the official design",
+    "licence": "See credit"
+  }
+}

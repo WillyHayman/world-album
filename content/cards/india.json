@@ -1,0 +1,60 @@
+{
+  "slug": "india",
+  "name": "India",
+  "kind": "country",
+  "world": "countries",
+  "album": "countries-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A large South Asian country that stretches from the Himalayas to the Indian Ocean.",
+  "facts": [
+    {
+      "id": "root-bridges",
+      "text": "In north-east India, people grow bridges. They guide the living roots of trees across rivers for many years.",
+      "asOf": null,
+      "sources": ["india-unesco-roots", "india-smithsonian-roots", "india-natgeo-roots"],
+      "reviewerNote": "Khasi and Jaintia communities in Meghalaya. The bridges are on UNESCO's tentative list only, so they are not a World Heritage Site."
+    },
+    {
+      "id": "chess",
+      "text": "Chess probably began in India. An early form, chaturanga, was named after the four parts of an army.",
+      "asOf": null,
+      "sources": ["india-chessbase-chess", "india-worldhistory-chess"],
+      "reviewerNote": "Most historians support an Indian origin, but it is debated. Dates range from the 5th to the 7th century, so none is given."
+    },
+    {
+      "id": "tigers",
+      "text": "India has more wild tigers than any other country. A count in 2022 estimated about 3,700.",
+      "asOf": "2022",
+      "sources": ["india-bs-tigers", "india-npr-tigers", "india-theprint-tigers"],
+      "reviewerNote": "Superlative by number of wild tigers. The average estimate is 3,682. Sources give India's share of the world total as 70 to 75%. Check for a newer count."
+    }
+  ],
+  "question": {
+    "factId": "root-bridges",
+    "text": "In north-east India, what do people guide across rivers to make living bridges?",
+    "correct": "Tree roots",
+    "wrong": ["Bamboo stems", "Climbing roses"]
+  },
+  "connections": [
+    {
+      "to": "taj-mahal",
+      "because": "A white marble tomb in the city of Agra"
+    },
+    {
+      "to": "hindi",
+      "because": "One of its official languages"
+    },
+    {
+      "to": "infosys",
+      "because": "Based in the city of Bengaluru"
+    }
+  ],
+  "image": {
+    "path": "/art/india.svg",
+    "credit": "Flag of India, redrawn from the official design",
+    "licence": "See credit"
+  }
+}

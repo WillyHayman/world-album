@@ -1,0 +1,60 @@
+{
+  "slug": "switzerland",
+  "name": "Switzerland",
+  "kind": "country",
+  "world": "countries",
+  "album": "countries-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A country in the Alps with four national languages: German, French, Italian and Romansh.",
+  "facts": [
+    {
+      "id": "guinea-pigs",
+      "text": "In Switzerland, you may not keep a guinea pig alone. The law says these social animals need company.",
+      "asOf": null,
+      "sources": ["switzerland-blv-ordinance", "switzerland-swissinfo-pigs", "switzerland-pri-pigs"],
+      "reviewerNote": "The law is the Animal Protection Ordinance, in force since 2008. The English text is an unofficial translation; check the guinea pig row and its footnote."
+    },
+    {
+      "id": "flag",
+      "text": "Swiss law says the national flag is square. At the Olympics, Swiss athletes carry a longer version.",
+      "asOf": null,
+      "sources": ["switzerland-wipo-flag", "switzerland-swissinfo-flag"],
+      "reviewerNote": "Swissinfo describes the 2018 Games. The Olympic organisers have used one rectangular shape for all flags since 2004. Ships also fly a rectangular flag."
+    },
+    {
+      "id": "tunnel",
+      "text": "The Gotthard Base Tunnel runs 57 kilometres under the Alps. No other railway tunnel is longer.",
+      "asOf": "2016",
+      "sources": ["switzerland-uvek-tunnel", "switzerland-uic-tunnel"],
+      "reviewerNote": "Superlative by length, from sources written around the 2016 opening. Check that no longer rail tunnel has opened since."
+    }
+  ],
+  "question": {
+    "factId": "guinea-pigs",
+    "text": "Which pet does Swiss law say must not live alone?",
+    "correct": "The guinea pig",
+    "wrong": ["The hamster", "The goldfish"]
+  },
+  "connections": [
+    {
+      "to": "logitech",
+      "because": "Founded in the Swiss village of Apples"
+    },
+    {
+      "to": "france",
+      "because": "Its neighbour; French is spoken in both"
+    },
+    {
+      "to": "latin-alphabet",
+      "because": "All four of its national languages use it"
+    }
+  ],
+  "image": {
+    "path": "/art/switzerland.svg",
+    "credit": "Flag of Switzerland, redrawn from the official design",
+    "licence": "See credit"
+  }
+}

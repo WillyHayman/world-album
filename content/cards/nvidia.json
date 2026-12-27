@@ -1,0 +1,60 @@
+{
+  "slug": "nvidia",
+  "name": "NVIDIA",
+  "kind": "company",
+  "world": "companies",
+  "album": "technology-giants",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "An American chip company that began with video game graphics and now also powers AI.",
+  "facts": [
+    {
+      "id": "restaurant",
+      "text": "In 1993, its three founders met at a Denny's restaurant in San Jose, California, to plan their first chip.",
+      "asOf": null,
+      "sources": ["nvidia-dennys"],
+      "reviewerNote": null
+    },
+    {
+      "id": "name",
+      "text": "Its name comes from invidia, the Latin word for envy.",
+      "asOf": null,
+      "sources": ["nvidia-name-fortune", "nvidia-name-bgr"],
+      "reviewerNote": "The founders first named their files NV, for 'next version', then looked for words with those letters. Accounts differ on who chose the name."
+    },
+    {
+      "id": "gpu",
+      "text": "In 1999 it launched the GeForce 256 and called it the first GPU, a chip that draws 3D pictures quickly.",
+      "asOf": null,
+      "sources": ["nvidia-1999"],
+      "reviewerNote": "'First' is NVIDIA's own claim, based on its own definition. Others used similar terms earlier, so the card says 'called it'."
+    }
+  ],
+  "question": {
+    "factId": "name",
+    "text": "What does the Latin word behind the name NVIDIA mean?",
+    "correct": "Envy",
+    "wrong": ["Speed", "Victory"]
+  },
+  "connections": [
+    {
+      "to": "asml",
+      "because": "Its chips are made with ASML's machines"
+    },
+    {
+      "to": "nintendo",
+      "because": "Makes the main chip in the Nintendo Switch"
+    },
+    {
+      "to": "latin-alphabet",
+      "because": "Its name comes from a Latin word"
+    }
+  ],
+  "image": {
+    "path": "/art/nvidia.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

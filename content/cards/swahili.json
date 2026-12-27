@@ -1,0 +1,60 @@
+{
+  "slug": "swahili",
+  "name": "Swahili",
+  "kind": "language",
+  "world": "languages",
+  "album": "languages-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "An East African language that many people share as a second language. Its speakers call it Kiswahili.",
+  "facts": [
+    {
+      "id": "clock",
+      "text": "In Swahili, the hours are counted from sunrise. So 7 in the morning is called 'hour one'.",
+      "asOf": null,
+      "sources": ["swahili-ku", "swahili-baylor"],
+      "reviewerNote": "'Saa moja'. The count starts again in the evening, so 7 at night is also 'hour one'."
+    },
+    {
+      "id": "safari",
+      "text": "'Safari' is a Swahili word. It means 'journey'. English writers began to use it in the 1800s.",
+      "asOf": null,
+      "sources": ["swahili-mw-safari", "swahili-grammarphobia"],
+      "reviewerNote": "The Swahili word itself comes from Arabic. First recorded in English in 1859, by Richard Burton."
+    },
+    {
+      "id": "day",
+      "text": "In 2021, UNESCO gave Swahili its own world day, 7 July. It was the first African language to receive one.",
+      "asOf": null,
+      "sources": ["swahili-unesco", "swahili-un", "swahili-news24"],
+      "reviewerNote": "A 'first' claim. The day was proclaimed in November 2021 and first celebrated in 2022. Arabic, also spoken in Africa, already had a UN day; the sources mean languages that began in Africa."
+    }
+  ],
+  "question": {
+    "factId": "clock",
+    "text": "In Swahili, what time is 'hour one' of the day?",
+    "correct": "7 in the morning",
+    "wrong": ["1 in the morning", "5 in the morning"]
+  },
+  "connections": [
+    {
+      "to": "zipline",
+      "because": "Swahili is an official language of Rwanda, where Zipline began"
+    },
+    {
+      "to": "arabic",
+      "because": "The name Swahili comes from an Arabic word for coasts"
+    },
+    {
+      "to": "latin-alphabet",
+      "because": "Swahili uses it today, but was once written in Arabic script"
+    }
+  ],
+  "image": {
+    "path": "/art/swahili.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

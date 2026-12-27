@@ -1,0 +1,56 @@
+{
+  "slug": "hiragana",
+  "name": "Hiragana",
+  "kind": "writing system",
+  "world": "languages",
+  "album": "writing-systems",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A rounded Japanese script in which each sign stands for a sound, not an idea.",
+  "facts": [
+    {
+      "id": "womens-hand",
+      "text": "About 1,000 years ago, this kind of writing was called \"women's hand\". Men used it too.",
+      "asOf": null,
+      "sources": ["hiragana-met", "hiragana-columbia"],
+      "reviewerNote": "The Met uses the word kana, the wider group that hiragana belongs to. Check that the Columbia page is the one that says both sexes used it."
+    },
+    {
+      "id": "poem",
+      "text": "An old poem called the Iroha uses every hiragana sign of its time exactly once.",
+      "asOf": null,
+      "sources": ["hiragana-japan-nakama", "hiragana-matheson"],
+      "reviewerNote": "The sign for 'n' is not in the poem; it was added later. Two signs in the poem are no longer in normal use."
+    },
+    {
+      "id": "origin",
+      "text": "Hiragana grew from Chinese characters written quickly. The sign あ (a) comes from 安.",
+      "asOf": null,
+      "sources": ["hiragana-calligraphy", "hiragana-omniglot"],
+      "reviewerNote": null
+    }
+  ],
+  "question": {
+    "factId": "womens-hand",
+    "text": "What was hiragana called about 1,000 years ago?",
+    "correct": "Women's hand",
+    "wrong": ["Children's hand", "Monks' hand"]
+  },
+  "connections": [
+    {
+      "to": "japanese",
+      "because": "One of the scripts used to write Japanese"
+    },
+    {
+      "to": "japan",
+      "because": "Children in Japan learn it before kanji"
+    }
+  ],
+  "image": {
+    "path": "/art/hiragana.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

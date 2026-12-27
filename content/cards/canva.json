@@ -1,0 +1,56 @@
+{
+  "slug": "canva",
+  "name": "Canva",
+  "kind": "company",
+  "world": "companies",
+  "album": "startup-unicorns",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "An online design tool that began in Australia and helps people make posters, slides and more.",
+  "facts": [
+    {
+      "id": "yearbooks",
+      "text": "Before Canva, two of its founders made an online tool for designing school yearbooks. It launched in 2007.",
+      "asOf": null,
+      "sources": ["canva-vivatech"],
+      "reviewerNote": "The tool was Fusion Books, by Melanie Perkins and Cliff Obrecht. Fortune gives 2011 for its launch. Canva's own pages say 2007."
+    },
+    {
+      "id": "rejections",
+      "text": "More than 100 investors said no to co-founder Melanie Perkins. Getting the first yes took three years.",
+      "asOf": null,
+      "sources": ["canva-inc", "canva-fortune", "canva-smartcompany"],
+      "reviewerNote": "Over 100 is a round figure repeated by several outlets. Still a private company in late 2026: press reports expect a listing in 2027 or later. Recheck every three months."
+    },
+    {
+      "id": "languages",
+      "text": "The first language it added after English was Spanish, in 2016. It now works in more than 100 languages.",
+      "asOf": "2026-12",
+      "sources": ["canva-vivatech", "canva-about"],
+      "reviewerNote": "Canva's pages differ on when it reached 100 languages, so the card gives no year for that."
+    }
+  ],
+  "question": {
+    "factId": "yearbooks",
+    "text": "What did two of Canva's founders help schools design before Canva?",
+    "correct": "Yearbooks",
+    "wrong": ["Uniforms", "Playgrounds"]
+  },
+  "connections": [
+    {
+      "to": "sydney-opera-house",
+      "because": "Canva's founders moved to Sydney to build it"
+    },
+    {
+      "to": "france",
+      "because": "Its founders' yearbook business spread there too"
+    }
+  ],
+  "image": {
+    "path": "/art/canva.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

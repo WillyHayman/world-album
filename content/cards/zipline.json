@@ -1,0 +1,60 @@
+{
+  "slug": "zipline",
+  "name": "Zipline",
+  "kind": "company",
+  "world": "companies",
+  "album": "startup-unicorns",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "An American company that delivers medicine, food and other goods by drone.",
+  "facts": [
+    {
+      "id": "hook",
+      "text": "Zipline's long-range drones land with a small hook. The hook, on the tail, catches a wire and the drone stops.",
+      "asOf": null,
+      "sources": ["zipline-itu", "zipline-ieee"],
+      "reviewerNote": "This is the older aircraft, Platform 1. The newer home-delivery drone docks instead. Older versions came down on a soft mat."
+    },
+    {
+      "id": "blood",
+      "text": "In Rwanda, Zipline has flown blood to hospitals since 2016. The packages float down on parachutes.",
+      "asOf": null,
+      "sources": ["zipline-gavi", "zipline-mittr", "zipline-itu"],
+      "reviewerNote": null
+    },
+    {
+      "id": "toy",
+      "text": "Before Zipline, one of its founders made Romo, a toy robot controlled by a smartphone.",
+      "asOf": null,
+      "sources": ["zipline-sequoia", "zipline-ted"],
+      "reviewerNote": "Keller Rinaudo Cliffton and the company Romotive. Sources disagree on whether Romotive turned into Zipline or closed, so the card does not say. Zipline was still private in reports from November 2026."
+    }
+  ],
+  "question": {
+    "factId": "hook",
+    "text": "How do Zipline's long-range drones stop when they come home?",
+    "correct": "A hook catches a wire",
+    "wrong": ["A net closes around them", "A magnet pulls them down"]
+  },
+  "connections": [
+    {
+      "to": "swahili",
+      "because": "An official language of Rwanda, where Zipline began its deliveries"
+    },
+    {
+      "to": "nigeria",
+      "because": "Zipline's drones carry medical supplies there too"
+    },
+    {
+      "to": "rappi",
+      "because": "Another delivery company, but with couriers on the ground"
+    }
+  ],
+  "image": {
+    "path": "/art/zipline.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

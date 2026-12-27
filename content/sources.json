@@ -327,5 +327,1657 @@
     "kind": "secondary",
     "found": "2026-12-25",
     "openedBy": null
+  },
+  "finland-unesco-sauna": {
+    "url": "https://ich.unesco.org/en/RL/sauna-culture-in-finland-01596",
+    "publisher": "UNESCO",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "finland-gov-sauna": {
+    "url": "https://valtioneuvosto.fi/en/-/1410845/finland-s-sauna-culture-inscribed-on-unesco-intangible-cultural-heritage-list",
+    "publisher": "Finnish Government",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "finland-rcinet-sun": {
+    "url": "https://www.rcinet.ca/eye-on-the-arctic/2017/07/28/midnight-sun-sets-in-arctic-finland/",
+    "publisher": "Radio Canada International",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "finland-finnair-sun": {
+    "url": "https://www.finnair.com/fi-en/bluewings/destinations/our-top-tips-to-enjoy-the-midnight-sun-and-white-nights-in-finland-3919438",
+    "publisher": "Finnair",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "finland-posti-santa": {
+    "url": "https://www.posti.fi/en/latest-news-at-posti/santas-address",
+    "publisher": "Posti",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "finland-fmt-santa": {
+    "url": "https://www.freemalaysiatoday.com/category/leisure/2026/12/23/who-actually-answers-santas-mail",
+    "publisher": "Free Malaysia Today",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "switzerland-blv-ordinance": {
+    "url": "https://www.blv.admin.ch/dam/en/sd-web/6CAh6SpVteM7/tschv-en.pdf",
+    "publisher": "Federal Food Safety and Veterinary Office, Switzerland",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "switzerland-swissinfo-pigs": {
+    "url": "https://www.swissinfo.ch/eng/culture/loo-flushing--explosives---gold_fact-check--lonely-guinea-pigs-and-other-quirky-swiss-rumours/45067078",
+    "publisher": "Swissinfo",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "switzerland-pri-pigs": {
+    "url": "https://www.pri.org/stories/2011-09-21/rent-guinea-pig-switzerland",
+    "publisher": "PRI",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "switzerland-wipo-flag": {
+    "url": "https://www.wipo.int/wipolex/en/text/436070",
+    "publisher": "Swiss Confederation, via WIPO Lex",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "switzerland-swissinfo-flag": {
+    "url": "https://www.swissinfo.ch/eng/business/olympic-parade_the-swiss-flag-is-square-except-when-it-isn-t/43873350",
+    "publisher": "Swissinfo",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "switzerland-uvek-tunnel": {
+    "url": "https://www.newsd.admin.ch/newsd/message/attachments/39644.pdf",
+    "publisher": "Swiss Federal Administration",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "switzerland-uic-tunnel": {
+    "url": "https://uic.org/com/enews/nr/502/article/the-world-s-longest-and-deepest-railway-tunnel-officially-inaugurated-in",
+    "publisher": "International Union of Railways",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "vietnam-gwr-cave": {
+    "url": "https://www.guinnessworldrecords.com/world-records/66739-largest-cave",
+    "publisher": "Guinness World Records",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "vietnam-livescience-cave": {
+    "url": "https://www.livescience.com/planet-earth/geology/hang-son-doong-the-worlds-biggest-cave-so-outrageous-in-size-it-fits-2-jungles-and-the-great-wall-of-vietnam",
+    "publisher": "Live Science",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "vietnam-tourism-puppets": {
+    "url": "https://vietnam.travel/index.php/things-to-do/vietnam-water-puppets",
+    "publisher": "Vietnam National Authority of Tourism",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "vietnam-indiana-puppets": {
+    "url": "https://w2w.indiana.edu/explore-collections/water-puppets.html",
+    "publisher": "Indiana University",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "vietnam-vov-puppets": {
+    "url": "https://english.vov.vn/en/culture/vietnams-water-puppetry-a-living-heritage-on-its-journey-to-the-world-post1267904.vov",
+    "publisher": "Voice of Vietnam",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "vietnam-atlas-coffee": {
+    "url": "https://assets.atlasobscura.com/foods/vietnamese-egg-coffee",
+    "publisher": "Atlas Obscura",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "vietnam-mentalfloss-coffee": {
+    "url": "https://www.mentalfloss.com/food/coffee/vietnamese-egg-coffee-origin",
+    "publisher": "Mental Floss",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "indonesia-natgeo-stencil": {
+    "url": "https://www.nationalgeographic.com/history/article/worlds-oldest-rock-art-indonesia-hand-stencil",
+    "publisher": "National Geographic",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "indonesia-aljazeera-stencil": {
+    "url": "https://www.aljazeera.com/news/2026/1/22/worlds-oldest-cave-art-discovered-in-indonesias-muna-island",
+    "publisher": "Al Jazeera",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "indonesia-archaeology-stencil": {
+    "url": "https://archaeology.org/news/2026/01/22/hand-stencil-in-indonesia-named-oldest-rock-art/",
+    "publisher": "Archaeology Magazine",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "indonesia-unesco-komodo": {
+    "url": "https://en.unesco.org/silkroad/silk-road-themes/biosphere-reserve/komodo",
+    "publisher": "UNESCO",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "indonesia-iucn-komodo": {
+    "url": "https://worldheritageoutlook.iucn.org/node/1051",
+    "publisher": "IUCN World Heritage Outlook",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "indonesia-cambridge-komodo": {
+    "url": "https://www.museum.zoo.cam.ac.uk/highlights/items/komodo-dragon",
+    "publisher": "University Museum of Zoology, Cambridge",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "indonesia-discoverwildlife-flower": {
+    "url": "https://www.discoverwildlife.com/flowers/largest-flower-world",
+    "publisher": "BBC Wildlife",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "indonesia-gwr-flower": {
+    "url": "https://www.guinnessworldrecords.com/world-records/66511-largest-single-flower",
+    "publisher": "Guinness World Records",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "indonesia-inquirer-flower": {
+    "url": "https://newsinfo.inquirer.net/1208987/biggest-bloom-worlds-largest-flower-spotted-in-indonesia",
+    "publisher": "Inquirer",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "netherlands-gov-bikes": {
+    "url": "https://government.nl/topics/bicycles",
+    "publisher": "Government of the Netherlands",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "netherlands-dutchnews-bikes": {
+    "url": "https://www.dutchnews.nl/news/2018/05/dutch-bike-total-tops-22-7-million-or-1-3-bikes-per-person/",
+    "publisher": "DutchNews.nl",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "netherlands-schiphol-facts": {
+    "url": "https://schiphol.nl/en/you-and-schiphol/facts-about-airport",
+    "publisher": "Royal Schiphol Group",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "netherlands-flevoland-lake": {
+    "url": "https://www.flevolandsgeheugen.nl/page/12278/draining-the-haarlemmermeer",
+    "publisher": "Flevolands Geheugen",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "netherlands-dutchnews-skating": {
+    "url": "https://www.dutchnews.nl/2026/01/bad-news-for-the-elfstedentocht-snow-is-the-enemy-of-ice",
+    "publisher": "DutchNews.nl",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "netherlands-springer-skating": {
+    "url": "https://link.springer.com/article/10.1007/s10584-025-03920-9",
+    "publisher": "Climatic Change (Springer)",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "netherlands-nltimes-skating": {
+    "url": "https://nltimes.nl/2025/02/22/record-heat-netherlands-marks-28-years-without-elfstedentocht",
+    "publisher": "NL Times",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "peru-cip-wild": {
+    "url": "https://cipotato.org/outcomes/wild-potatoes/",
+    "publisher": "International Potato Center",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "peru-unesco-bridge": {
+    "url": "https://ich.unesco.org/en/RL/knowledge-skills-and-rituals-related-to-the-annual-renewal-of-the-qeswachaka-bridge-00594",
+    "publisher": "UNESCO",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "peru-globalvoices-bridge": {
+    "url": "https://globalvoices.org/2018/06/29/qeswachaka-the-last-inca-bridge-that-keeps-communities-together/",
+    "publisher": "Global Voices",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "peru-natgeo-bridge": {
+    "url": "https://www.nationalgeographic.com/travel/article/inca-grass-rope-bridge-qeswachaka-unesco",
+    "publisher": "National Geographic",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "peru-cbs-cat": {
+    "url": "https://www.cbsnews.com/news/cat-2000-years-oldperu-nazca-lines-geoglyph",
+    "publisher": "CBS News",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "peru-livescience-cat": {
+    "url": "https://www.livescience.com/nazca-line-cat-in-peru.html",
+    "publisher": "Live Science",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "peru-artnewspaper-cat": {
+    "url": "https://www.theartnewspaper.com/2020/10/19/massive-ancient-cat-image-discovered-among-perus-nazca-lines",
+    "publisher": "The Art Newspaper",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "india-unesco-roots": {
+    "url": "https://whc.unesco.org/en/tentativelists/6606/",
+    "publisher": "UNESCO, from the Indian submission",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "india-smithsonian-roots": {
+    "url": "https://www.smithsonianmag.com/travel/in-one-of-the-wettest-places-on-the-planet-indigenous-people-build-bridges-and-ladders-out-of-living-tree-roots-180988405/",
+    "publisher": "Smithsonian Magazine",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "india-natgeo-roots": {
+    "url": "https://outofedenwalk.nationalgeographic.org/articles/2019-11-bridges-memory",
+    "publisher": "National Geographic",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "india-chessbase-chess": {
+    "url": "https://en.chessbase.com/post/on-the-origins-of-chess-part-2-india",
+    "publisher": "ChessBase",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "india-worldhistory-chess": {
+    "url": "https://www.worldhistory.org/article/2793/the-history-of-chess/",
+    "publisher": "World History Encyclopedia",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "india-bs-tigers": {
+    "url": "https://www.business-standard.com/india-news/india-has-3682-tigers-home-to-75-of-global-numbers-tiger-census-data-123072900501_1.html",
+    "publisher": "Business Standard",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "india-npr-tigers": {
+    "url": "https://www.npr.org/2025/01/31/nx-s1-5281938/india-tiger-population-conservation",
+    "publisher": "NPR",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "india-theprint-tigers": {
+    "url": "https://theprint.in/india/indias-tiger-conservation-a-global-model-for-wildlife-recovery-environment-ministry/2999271/",
+    "publisher": "ThePrint",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "ethiopia-embassy-calendar": {
+    "url": "https://ethiopianembassy.org/?p=3812",
+    "publisher": "Embassy of Ethiopia, Washington",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "ethiopia-timeanddate-calendar": {
+    "url": "https://www.timeanddate.com/calendar/ethiopia-calendar.html",
+    "publisher": "timeanddate.com",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "ethiopia-howstuffworks-calendar": {
+    "url": "https://people.howstuffworks.com/culture-traditions/cultural-traditions/ethiopian-calendar.htm",
+    "publisher": "HowStuffWorks",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "ethiopia-wa-bikila": {
+    "url": "https://worldathletics.org/heritage/news/abebe-bikila-1960-olympic-marathon-victory",
+    "publisher": "World Athletics",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "ethiopia-ioc-bikila": {
+    "url": "https://olympics.com/en/news/barefooted-bikila-steps-in-for-heroic-marathon-triumph",
+    "publisher": "International Olympic Committee",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "ethiopia-natgeo-lucy": {
+    "url": "https://www.nationalgeographic.com/science/article/lucy-human-evolution-discovery",
+    "publisher": "National Geographic",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "ethiopia-history-lucy": {
+    "url": "https://www.history.com/this-day-in-history/november-24/lucy-fossil-discovered",
+    "publisher": "History",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "ethiopia-asu-lucy": {
+    "url": "https://news.asu.edu/20240823-science-and-technology-lucy-and-origins-humans",
+    "publisher": "Arizona State University",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "france-guinness-zones": {
+    "url": "https://www.guinnessworldrecords.com/world-records/584626-country-with-the-most-time-zones",
+    "publisher": "Guinness World Records",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "france-timeanddate": {
+    "url": "https://www.timeanddate.com/time/country-with-the-most-time-zones.html",
+    "publisher": "timeanddate.com",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "france-nist-metre": {
+    "url": "https://www.nist.gov/si-redefinition/meter",
+    "publisher": "US National Institute of Standards and Technology",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "france-npl-metre": {
+    "url": "https://www.npl.co.uk/resources/the-si-units/metre",
+    "publisher": "UK National Physical Laboratory",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "france-lascaux-discoverers": {
+    "url": "https://archeologie.culture.gouv.fr/lascaux/en/four-discoverers",
+    "publisher": "French Ministry of Culture",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "france-lascaux-visit": {
+    "url": "https://lascaux.fr/en/questions/",
+    "publisher": "Lascaux IV (official site)",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "machu-picchu-unesco": {
+    "url": "https://whc.unesco.org/en/list/274/",
+    "publisher": "UNESCO World Heritage Centre",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "machu-picchu-uic": {
+    "url": "https://today.uic.edu/study-reconsiders-name-of-perus-machu-picchu/",
+    "publisher": "University of Illinois Chicago",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "machu-picchu-npr": {
+    "url": "https://www.npr.org/2022/03/27/1089088061/machu-picchu-huayna-wrong-name",
+    "publisher": "NPR",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "machu-picchu-nova": {
+    "url": "https://www.pbs.org/wgbh/nova/article/wright-inca-engineering/",
+    "publisher": "PBS NOVA",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "machu-picchu-discover": {
+    "url": "https://www.discovermagazine.com/how-the-inca-built-machu-picchu-42327",
+    "publisher": "Discover Magazine",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "taj-mahal-unesco": {
+    "url": "https://whc.unesco.org/en/list/252/",
+    "publisher": "UNESCO World Heritage Centre",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "taj-mahal-calligraphy": {
+    "url": "https://tajmahal.gov.in/calligraphy.aspx",
+    "publisher": "Official Taj Mahal website",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "taj-mahal-parliament": {
+    "url": "https://eparlib.nic.in/bitstream/123456789/560198/1/59639.pdf",
+    "publisher": "Parliament of India, digital library",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "taj-mahal-cbs": {
+    "url": "https://www.cbsnews.com/news/indias-cleaning-quandary-how-to-scale-the-taj-mahal-dome/",
+    "publisher": "CBS News",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "borobudur-unesco": {
+    "url": "https://whc.unesco.org/en/list/592/",
+    "publisher": "UNESCO World Heritage Centre",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "borobudur-ship-museum": {
+    "url": "https://borobudurpark.com/activity/museum-kapal-samudra-raksa/",
+    "publisher": "Borobudur temple park (official site)",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "borobudur-ship-ministry": {
+    "url": "https://kebudayaan.kemdikbud.go.id/bkborobudur/penjaga-lautan-dari-borobudur/",
+    "publisher": "Indonesian Ministry of Education and Culture, Borobudur Conservation Office (in Indonesian)",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "borobudur-mow": {
+    "url": "https://media.unesco.org/sites/default/files/webform/mow001/indonesia_borobudur_eng.pdf",
+    "publisher": "UNESCO Memory of the World, nomination form",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "lalibela-unesco": {
+    "url": "https://whc.unesco.org/en/list/18/",
+    "publisher": "UNESCO World Heritage Centre",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "lalibela-met": {
+    "url": "https://www.metmuseum.org/essays/the-rock-hewn-churches-of-lalibela",
+    "publisher": "The Metropolitan Museum of Art",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "lalibela-cnewa": {
+    "url": "https://cnewa.org/magazine/churches-carved-from-ethiopian-hills-the-mystery-of-lalibela-30387/",
+    "publisher": "CNEWA",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "lalibela-bas": {
+    "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-near-eastern-world/rock-hewn-churches-of-lalibela/",
+    "publisher": "Biblical Archaeology Society",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "lalibela-smithsonian": {
+    "url": "https://www.smithsonianmag.com/travel/christmas-in-lalibela-180576904/",
+    "publisher": "Smithsonian Magazine",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "lalibela-voa": {
+    "url": "https://www.voanews.com/a/6908589.html",
+    "publisher": "Voice of America",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "petra-visit-treasury": {
+    "url": "https://www.visitpetra.jo/en/Location/2",
+    "publisher": "Visit Petra (official site)",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "petra-pdtra-treasury": {
+    "url": "https://pdtra.gov.jo/Pages/viewpage?pageID=108",
+    "publisher": "Petra Development and Tourism Region Authority",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "petra-psu-pool": {
+    "url": "https://pure.psu.edu/en/projects/petra-garden-and-pool-complex-excavations/",
+    "publisher": "Penn State University, excavation project",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "petra-penn-pool": {
+    "url": "https://www.penn.museum/sites/expedition/paradise-found/",
+    "publisher": "Penn Museum, Expedition Magazine",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "petra-natgeo-platform": {
+    "url": "https://www.nationalgeographic.com/history/article/space-archaeology-satellite-petra-ancient-city-discovery-jordan-monument",
+    "publisher": "National Geographic",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "petra-npr-platform": {
+    "url": "https://www.npr.org/sections/thetwo-way/2016/06/10/481532275/massive-structure-found-hiding-in-plain-sight-at-ancient-site-of-petra",
+    "publisher": "NPR",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "sydney-opera-house-tiles": {
+    "url": "https://www.sydneyoperahouse.com/our-story/the-spherical-solution",
+    "publisher": "Sydney Opera House",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "sydney-opera-house-facts": {
+    "url": "https://www.sydneyoperahouse.com/building/interesting-facts-about-sydney-opera-house",
+    "publisher": "Sydney Opera House",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "sydney-opera-house-myths": {
+    "url": "https://www.sydneyoperahouse.com/5-myths-about-sydney-opera-house",
+    "publisher": "Sydney Opera House",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "eiffel-tower-radio": {
+    "url": "https://www.toureiffel.paris/en/news/130-years/why-was-eiffel-tower-kept",
+    "publisher": "Eiffel Tower (official site)",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "eiffel-tower-colours": {
+    "url": "https://www.toureiffel.paris/en/news/130-years/what-colors-has-tower-sported-over-years",
+    "publisher": "Eiffel Tower (official site)",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "eiffel-tower-women": {
+    "url": "https://www.toureiffel.paris/en/news/works/72-names-women-science-proposals-revealed",
+    "publisher": "Eiffel Tower (official site)",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "eiffel-tower-physics-today": {
+    "url": "https://physicstoday.aip.org/news/eiffel-tower-to-gain-symmetry-with-addition-of-womens-names",
+    "publisher": "Physics Today",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "nokia-thisisfinland": {
+    "url": "https://finland.fi/business-innovation/nokias-tradition-of-adaptability/",
+    "publisher": "thisisFINLAND",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "nokia-sciencemuseum": {
+    "url": "https://collection.sciencemuseumgroup.org.uk/people/cp37675/nokia-ab",
+    "publisher": "Science Museum Group",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "nokia-classicfm": {
+    "url": "https://www.classicfm.com/composers/tarrega/nokia-theme-tune-origins/",
+    "publisher": "Classic FM",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "nokia-quartz": {
+    "url": "https://qz.com/quartzy/1214753/the-epic-story-behind-nokias-iconic-ringtone",
+    "publisher": "Quartz",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "nokia-moon": {
+    "url": "https://www.nokia.com/newsroom/nokia-and-intuitive-machines-deliver-first-cellular-network-to-the-moon-achieve-some-key-mission-objectives/",
+    "publisher": "Nokia",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "nokia-moon-fierce": {
+    "url": "https://www.fierce-network.com/wireless/nokias-moon-network-work",
+    "publisher": "Fierce Network",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "nokia-moon-converge": {
+    "url": "https://convergedigest.com/despite-tipped-lander-nokia-validates-cellular-tech-on-moon/",
+    "publisher": "Converge Digest",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "asml-founding": {
+    "url": "https://www.asml.com/en/company/stories/2024/asml-founding-story",
+    "publisher": "ASML",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "asml-light": {
+    "url": "https://www.asml.com/en/technology/lithography-principles/light-and-lasers",
+    "publisher": "ASML",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "asml-mirrors": {
+    "url": "https://www.asml.com/en/technology/lithography-principles/lenses-and-mirrors",
+    "publisher": "ASML",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "asml-zeiss": {
+    "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/inspiring-technology/euv-lithography.html",
+    "publisher": "ZEISS",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "nvidia-dennys": {
+    "url": "https://blogs.nvidia.com/blog/nvidia-dennys-trillion/",
+    "publisher": "NVIDIA",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "nvidia-name-fortune": {
+    "url": "https://fortune.com/2026/11/15/how-to-say-nvidias-name-and-what-does-it-mean-anyhow/",
+    "publisher": "Fortune",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "nvidia-name-bgr": {
+    "url": "https://www.bgr.com/2016402/what-nvidia-means-explained/",
+    "publisher": "BGR",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "nvidia-1999": {
+    "url": "https://www.nvidia.com/content/timeline/time_99.html",
+    "publisher": "NVIDIA",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "spotify-design": {
+    "url": "https://newsroom.spotify.com/2026-04-23/spotify-design-history/",
+    "publisher": "Spotify",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "spotify-thelocal": {
+    "url": "https://www.thelocal.se/20150508/interview-with-spotify-founder-martin-lortentzon/",
+    "publisher": "The Local Sweden",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "spotify-howtogeek": {
+    "url": "https://www.howtogeek.com/821019/why-is-it-called-spotify/",
+    "publisher": "How-To Geek",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "spotify-billions": {
+    "url": "https://newsroom.spotify.com/2026-12-16/billions-club-10-years/",
+    "publisher": "Spotify",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "spotify-guinness": {
+    "url": "https://www.guinnessworldrecords.com/world-records/548354-first-track-to-reach-one-billion-streams-on-spotify",
+    "publisher": "Guinness World Records",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "spotify-q3": {
+    "url": "https://newsroom.spotify.com/2026-10-22/spotify-q3-2026-earnings/",
+    "publisher": "Spotify",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "logitech-45": {
+    "url": "https://www.logitech.com/blog/2026/10/02/45-years-of-iconic/",
+    "publisher": "Logitech",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "logitech-history": {
+    "url": "https://logitech.com/images/pdf/logitech_history_200703.pdf",
+    "publisher": "Logitech",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "logitech-billion": {
+    "url": "https://news.logitech.com/press-releases/news-details/2008/Logitech-Ships-Billionth-Mouse/default.aspx",
+    "publisher": "Logitech",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "sony-chapter1": {
+    "url": "https://www.sony.com/en/SonyInfo/CorporateInfo/History/SonyHistory/1-01.html",
+    "publisher": "Sony",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "sony-name": {
+    "url": "https://www.sony.com.hk/aboutsony/html/en/history.jsp",
+    "publisher": "Sony Hong Kong",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "sony-vam": {
+    "url": "https://collections.vam.ac.uk/item/O1328406/stowaway-tps-l2-audiocassette-player-sony-corporation/",
+    "publisher": "Victoria and Albert Museum",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "sony-spectrum": {
+    "url": "https://spectrum.ieee.org/the-consumer-electronics-hall-of-fame-sony-walkman",
+    "publisher": "IEEE Spectrum",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "infosys-history": {
+    "url": "https://www.infosys.com/about/history.html",
+    "publisher": "Infosys",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "infosys-chm": {
+    "url": "https://archive.computerhistory.org/resources/access/text/2020/09/102791998-05-01-acc.pdf",
+    "publisher": "Computer History Museum (oral history of N. R. Narayana Murthy)",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "infosys-bs": {
+    "url": "https://www.business-standard.com/article/technology/history-revisited-the-initial-years-at-infosys-111051900086_1.html",
+    "publisher": "Business Standard",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "infosys-ar26": {
+    "url": "https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/2025-26/managements-discussion-and-analysis.pdf",
+    "publisher": "Infosys",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "canva-vivatech": {
+    "url": "https://www.canva.com/newsroom/news/vivatech-takeaways/",
+    "publisher": "Canva",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "canva-inc": {
+    "url": "https://www.inc.com/carmine-gallo/how-canvas-melanie-perkins-learned-to-pitch-persuasively-after-more-than-100-rejections.html",
+    "publisher": "Inc.",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "canva-fortune": {
+    "url": "https://fortune.com/longform/melanie-perkins-canva-founder-ceo-interview/",
+    "publisher": "Fortune",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "canva-smartcompany": {
+    "url": "https://www.smartcompany.com.au/startupsmart/how-canva-founder-melanie-perkins-overcame-rejection-to-build-a-truly-stunning-startup-2/",
+    "publisher": "SmartCompany",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "canva-about": {
+    "url": "https://www.canva.com/about/",
+    "publisher": "Canva",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "stripe-irishtimes-croma": {
+    "url": "https://www.irishtimes.com/news/new-language-for-the-web-scoops-1.406437",
+    "publisher": "The Irish Times",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "stripe-siliconrepublic": {
+    "url": "https://siliconrepublic.com/?p=388187",
+    "publisher": "Silicon Republic",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "stripe-letter-2025": {
+    "url": "https://stripe.com/en-us/newsroom/news/stripe-2025-update",
+    "publisher": "Stripe",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "stripe-press-blog": {
+    "url": "https://stripe.com/blog/stripe-press",
+    "publisher": "Stripe",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "stripe-axios-press": {
+    "url": "https://www.axios.com/2018/07/17/payments-company-stripe-is-getting-into-book-publishing",
+    "publisher": "Axios",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "rappi-careers": {
+    "url": "https://careers.rappi.com/en",
+    "publisher": "Rappi",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "rappi-lavca": {
+    "url": "https://www.lavca.org/feature/entrepreneur-profile-simon-borrero-co-founder-ceo-rappi/",
+    "publisher": "LAVCA",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "rappi-appstore": {
+    "url": "https://apps.apple.com/app/984044296",
+    "publisher": "Rappi, on the App Store",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "rappi-fortune": {
+    "url": "https://fortune.com/2016/11/08/rappi-delivery-latin-american/",
+    "publisher": "Fortune",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "rappi-about": {
+    "url": "https://about.rappi.com/about-us",
+    "publisher": "Rappi",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "rappi-valora": {
+    "url": "https://www.valoraanalitik.com/nuevo-chief-operating-rappi-expansion-ia/",
+    "publisher": "Valora Analitik (in Spanish)",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "rappi-forbes-co": {
+    "url": "https://forbes.co/2024/11/25/ia/rappi-turbo-inteligencia-artificial/",
+    "publisher": "Forbes Colombia (in Spanish)",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "zipline-itu": {
+    "url": "https://www.itu.int/hub/2020/04/how-medical-delivery-drones-are-improving-lives-in-rwanda/",
+    "publisher": "ITU",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "zipline-ieee": {
+    "url": "https://spectrum.ieee.org/in-the-air-with-ziplines-medical-delivery-drones/particle-1",
+    "publisher": "IEEE Spectrum",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "zipline-gavi": {
+    "url": "https://www.gavi.org/news/media-room/rwanda-launches-worlds-first-national-drone-delivery-service-powered-zipline",
+    "publisher": "Gavi",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "zipline-mittr": {
+    "url": "https://www.technologyreview.com/2017/06/08/151339/blood-from-the-sky-ziplines-ambitious-medical-drone-delivery-in-africa/",
+    "publisher": "MIT Technology Review",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "zipline-sequoia": {
+    "url": "https://sequoiacap.com/article/keller-rinaudo-zipline-spotlight",
+    "publisher": "Sequoia Capital",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "zipline-ted": {
+    "url": "https://www.ted.com/blog/make-your-smartphone-a-personal-robot-keller-rinaudo-at-ted2013/amp/",
+    "publisher": "TED",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "bolt-cnbc": {
+    "url": "https://www.cnbc.com/2019/10/21/how-bolt-ceo-markus-villig-became-europes-youngest-unicorn-founder.html",
+    "publisher": "CNBC",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "bolt-irishtimes": {
+    "url": "https://www.irishtimes.com/business/innovation/this-estonian-start-up-has-become-a-thorn-in-uber-s-side-1.3870208",
+    "publisher": "The Irish Times",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "bolt-e15": {
+    "url": "https://www.e15.cz/tema/miliardari/vizionari/z-peti-tisic-eur-vybudoval-jednorozce-k-zalozeni-boltu-me-inspiroval-skype-rika-podnikatel-1363606",
+    "publisher": "e15 (in Czech)",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "bolt-techcrunch": {
+    "url": "https://techcrunch.com/2019/03/06/taxify-rebrands-as-bolt-as-it-expands-transport-options-beyond-private-cars",
+    "publisher": "TechCrunch",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "bolt-quartz": {
+    "url": "https://qz.com/1380986/ride-hailing-app-taxify-is-joining-the-e-scooter-fray-in-paris",
+    "publisher": "Quartz",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "bolt-err": {
+    "url": "https://news.err.ee/917419/taxify-announces-rebrand-as-bolt",
+    "publisher": "ERR News",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "bolt-company": {
+    "url": "https://bolt.eu/en/company/",
+    "publisher": "Bolt",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "bolt-careers": {
+    "url": "https://bolt.eu/en/careers/",
+    "publisher": "Bolt",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "arabic-ibm": {
+    "url": "https://ibm.com/docs/en/ssw_aix_latest/globalization/char_shaping.html",
+    "publisher": "IBM",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "arabic-r12a": {
+    "url": "https://r12a.github.io/scripts/arab/arb.html",
+    "publisher": "Richard Ishida, script notes",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "arabic-msu": {
+    "url": "https://openbooks.lib.msu.edu/arb101/chapter/chapter-1/",
+    "publisher": "Michigan State University Libraries",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "arabic-dual-transparent": {
+    "url": "https://blogs.transparent.com/arabic/?p=15939",
+    "publisher": "Transparent Language",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "arabic-dual-pmc": {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3831951",
+    "publisher": "PubMed Central (research paper)",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "arabic-etym-sugar": {
+    "url": "https://www.etymonline.com/word/sugar",
+    "publisher": "Online Etymology Dictionary",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "arabic-etym-cotton": {
+    "url": "https://www.etymonline.com/word/cotton",
+    "publisher": "Online Etymology Dictionary",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "arabic-theweek": {
+    "url": "https://theweek.com/articles/683354/15-english-words-stole-from-arabic",
+    "publisher": "The Week",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "hebrew-jvl": {
+    "url": "https://www.jewishvirtuallibrary.org/eliezer-ben-yehuda-and-the-revival-of-hebrew",
+    "publisher": "Jewish Virtual Library",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "hebrew-currents": {
+    "url": "https://jewishcurrents.org/july-31-hebrew-speaking-child",
+    "publisher": "Jewish Currents",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "hebrew-academy-by": {
+    "url": "https://eng.hebrew-academy.org.il/overview-of-hebrew/eliezer-ben-yehuda/",
+    "publisher": "Academy of the Hebrew Language",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "hebrew-r12a": {
+    "url": "https://r12a.github.io/scripts/hebr/he",
+    "publisher": "Richard Ishida, script notes",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "hebrew-mjl": {
+    "url": "https://www.myjewishlearning.com/article/how-to-read-the-hebrew-alphabet/",
+    "publisher": "My Jewish Learning",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "swahili-ku": {
+    "url": "https://kiswahili.ku.edu/sites/kiswahili/files/documents/lessons/lesson_17.pdf",
+    "publisher": "University of Kansas",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "swahili-baylor": {
+    "url": "https://openbooks.library.baylor.edu/elementaryswahili1/?p=376",
+    "publisher": "Baylor University",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "swahili-mw-safari": {
+    "url": "https://www.merriam-webster.com/dictionary/safari",
+    "publisher": "Merriam-Webster",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "swahili-grammarphobia": {
+    "url": "https://grammarphobia.com/blog/2013/01/safari.html",
+    "publisher": "Grammarphobia",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "swahili-unesco": {
+    "url": "https://articles.unesco.org/sites/default/files/medias/fichiers/2023/06/Concept%20Note%202023%20Kiswahili%20Languge%20Day%20NYO.pdf",
+    "publisher": "UNESCO",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "swahili-un": {
+    "url": "https://africarenewal.un.org/en/magazine/swahili-gaining-popularity-globally",
+    "publisher": "UN Africa Renewal",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "swahili-news24": {
+    "url": "https://www.news24.com/swahili-becomes-the-first-african-language-to-be-honoured-by-unesco-20211126",
+    "publisher": "News24",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "quechua-heggarty": {
+    "url": "https://lingweb.eva.mpg.de/quechua/Eng/Sounds/Quechua/QuechuaOriginsAndDiversity.htm",
+    "publisher": "Paul Heggarty, Max Planck Institute for Evolutionary Anthropology",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "quechua-utexas": {
+    "url": "https://repositories.lib.utexas.edu/server/api/core/bitstreams/e4c6fb03-0e43-4884-aeaf-713cd2732aa9/content",
+    "publisher": "University of Texas at Austin (dissertation)",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "quechua-mw-jerky": {
+    "url": "https://merriam-webster.com/dictionary/jerky",
+    "publisher": "Merriam-Webster",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "quechua-wordorigins": {
+    "url": "https://www.wordorigins.org/big-list-entries/jerky",
+    "publisher": "Wordorigins.org",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "quechua-etymonline": {
+    "url": "https://www.etymonline.com/de/word/jerky",
+    "publisher": "Online Etymology Dictionary",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "quechua-faller": {
+    "url": "https://personalpages.manchester.ac.uk/staff/martina.t.faller/documents/Thesis.pdf",
+    "publisher": "Martina Faller, University of Manchester (thesis)",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "quechua-grzech": {
+    "url": "https://www.york.ac.uk/language/ypl/parlay/03/YPL-PARLAY2015-06-Grzech.pdf",
+    "publisher": "York Papers in Linguistics",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "hindi-merriam-webster": {
+    "url": "https://www.merriam-webster.com/wordplay/10-english-words-from-hindi-and-urdu",
+    "publisher": "Merriam-Webster",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "hindi-dictionary-com": {
+    "url": "https://www.dictionary.com/browse/shampoo",
+    "publisher": "Dictionary.com",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "hindi-colorado-gender": {
+    "url": "https://www.colorado.edu/faculty/hall-kira/sites/default/files/attached-files/hall-2002-unnatural_gender_in_hindi.pdf",
+    "publisher": "University of Colorado Boulder",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "hindi-unc-grammar": {
+    "url": "https://taj.oasis.unc.edu/Hindi.Less.02/grammar04.html",
+    "publisher": "University of North Carolina",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "hindi-constitution": {
+    "url": "https://www.mea.gov.in/Images/pdf1/Part17.pdf",
+    "publisher": "Government of India, Constitution Part XVII",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "hindi-vikaspedia": {
+    "url": "https://en.vikaspedia.in/viewcontent/education/childrens-corner/important-days/national-hindi-diwas",
+    "publisher": "Vikaspedia, Government of India",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "hindi-quint": {
+    "url": "https://www.thequint.com/lifestyle/hindi-diwas-2021-date-and-significance",
+    "publisher": "The Quint",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "vietnamese-msu-tones": {
+    "url": "https://openbooks.lib.msu.edu/vietnamese/chapter/section-2-tone-and-tone-marks/",
+    "publisher": "Michigan State University",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "vietnamese-omniglot": {
+    "url": "https://www.omniglot.com/writing/vietnamese.htm",
+    "publisher": "Omniglot",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "vietnamese-niu": {
+    "url": "https://seasite.niu.edu/vietnamese/Lesson1/L1_grammar.htm",
+    "publisher": "Northern Illinois University",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "vietnamese-tourism": {
+    "url": "https://vietnam.travel/things-to-do/vietnamese-etiquette-travellers/",
+    "publisher": "Vietnam National Authority of Tourism",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "vietnamese-rhodes-paper": {
+    "url": "https://www.tandfonline.com/doi/abs/10.1080/08351818609389247",
+    "publisher": "Paper in Linguistics, Taylor & Francis",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "vietnamese-vns": {
+    "url": "https://vietnamnews.vn/sunday/features/570692/roots-of-modern-writing-system-emerge.html",
+    "publisher": "Viet Nam News",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "amharic-wisconsin": {
+    "url": "https://wisc.pb.unizin.org/lctlresources/chapter/lesson-plan-learning-basic-amharic-greetings-pronunciation/",
+    "publisher": "University of Wisconsin",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "amharic-remitly": {
+    "url": "https://www.remitly.com/blog/lifestyle-culture/how-to-greet-people-in-ethiopia/",
+    "publisher": "Remitly",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "amharic-cambridge": {
+    "url": "https://www.langcen.cam.ac.uk/resources/langa/amharic.html",
+    "publisher": "University of Cambridge Language Centre",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "amharic-springer": {
+    "url": "https://link.springer.com/article/10.1007/s10791-008-9080-x",
+    "publisher": "Springer, Information Retrieval journal",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "amharic-aethiopica": {
+    "url": "https://journals.sub.uni-hamburg.de/aethiopica/article/download/1279/1287/3733",
+    "publisher": "Aethiopica, University of Hamburg",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "amharic-kiraz": {
+    "url": "https://bethmardutho.org/wp-content/uploads/2020/07/Kiraz_Fabri_-Habash_2014_Linguistic-IntroductionThe-Ortho.pdf",
+    "publisher": "Beth Mardutho",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "latin-alphabet-dictionary-j": {
+    "url": "https://www.dictionary.com/e/j/",
+    "publisher": "Dictionary.com",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "latin-alphabet-wordsmarts": {
+    "url": "https://wordsmarts.com/final-letter",
+    "publisher": "Word Smarts",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "latin-alphabet-mental-floss": {
+    "url": "https://www.mentalfloss.com/language/words/why-letters-are-called-uppercase-and-lowercase",
+    "publisher": "Mental Floss",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "latin-alphabet-myfonts": {
+    "url": "https://www.myfonts.com/a/font/content/the-font-manual/lowercase-letters",
+    "publisher": "MyFonts",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "latin-alphabet-britannica": {
+    "url": "https://eb.com/list/the-worlds-5-most-commonly-used-writing-systems",
+    "publisher": "Encyclopaedia Britannica",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "latin-alphabet-geographical": {
+    "url": "https://geographical.co.uk/news/what-are-the-writing-systems-of-the-world",
+    "publisher": "Geographical",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "latin-alphabet-worldstandards": {
+    "url": "https://www.worldstandards.eu/alphabets/",
+    "publisher": "WorldStandards",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "hiragana-met": {
+    "url": "https://www.metmuseum.org/exhibitions/listings/2019/tale-of-genji/exhibition-galleries",
+    "publisher": "The Metropolitan Museum of Art",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "hiragana-columbia": {
+    "url": "https://www.columbia.edu/~hds2/genji/09.htm",
+    "publisher": "Columbia University",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "hiragana-japan-nakama": {
+    "url": "https://www.japannakama.co.uk/language/iroha-poem/",
+    "publisher": "Japan Nakama",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "hiragana-matheson": {
+    "url": "https://themathesontrust.org/library/iroha-song",
+    "publisher": "The Matheson Trust",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "hiragana-calligraphy": {
+    "url": "https://beyond-calligraphy.com/2011/07/12/hiragana-a/",
+    "publisher": "Beyond Calligraphy",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "hiragana-omniglot": {
+    "url": "https://www.omniglot.com/writing/japanese_hiragana.htm",
+    "publisher": "Omniglot",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "devanagari-w3c": {
+    "url": "https://www.w3.org/TR/deva-lreq/",
+    "publisher": "World Wide Web Consortium",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "devanagari-ishida": {
+    "url": "https://r12a.github.io/scripts/deva/hi",
+    "publisher": "Richard Ishida, script notes",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "devanagari-unicode-chart": {
+    "url": "https://www.unicode.org/charts/PDF/U0900.pdf",
+    "publisher": "The Unicode Consortium",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "devanagari-indiana": {
+    "url": "https://iu.pressbooks.pub/hindiscript/?p=227",
+    "publisher": "Indiana University",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "devanagari-unicode-standard": {
+    "url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-12",
+    "publisher": "The Unicode Consortium",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "ethiopic-unicode-standard": {
+    "url": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-19",
+    "publisher": "The Unicode Consortium",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "ethiopic-penn": {
+    "url": "https://ling.upenn.edu/courses/ling202/WritingSystem.html",
+    "publisher": "University of Pennsylvania",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "ethiopic-w3c": {
+    "url": "https://www.w3.org/TR/elreq/",
+    "publisher": "World Wide Web Consortium",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "ethiopic-ishida": {
+    "url": "https://r12a.github.io/scripts/ethi/am",
+    "publisher": "Richard Ishida, script notes",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "ethiopic-heritage-fund": {
+    "url": "https://www.ethiopianheritagefund.org/completed-project-1-the-garima-gospels-in-context",
+    "publisher": "Ethiopian Heritage Fund",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "ethiopic-ucl": {
+    "url": "https://www.ucl.ac.uk/art-history/research/demarginalizing-medieval-africa/navigating-global-middle-ages/image-tempietto-ethiopian",
+    "publisher": "University College London",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "ethiopic-history-information": {
+    "url": "https://www.historyofinformation.com/detail.php?id=2614",
+    "publisher": "History of Information",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "georgian-scripts-unesco": {
+    "url": "https://ich.unesco.org/en/RL/01205",
+    "publisher": "UNESCO Intangible Cultural Heritage",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "georgian-scripts-unicode-chart": {
+    "url": "https://www.unicode.org/charts/PDF/U10A0.pdf",
+    "publisher": "The Unicode Consortium",
+    "kind": "primary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "georgian-scripts-unicode-proposal": {
+    "url": "https://unicode.org/L2/L2016/16034-n4707-georgian.pdf",
+    "publisher": "Unicode document register, 2016 proposal",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "georgian-scripts-exeter": {
+    "url": "https://architectureandasceticism.exeter.ac.uk/items/show/98",
+    "publisher": "University of Exeter",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
+  },
+  "georgian-scripts-encyclopedia": {
+    "url": "https://georgianencyclopedia.ge/en/form_eng/268",
+    "publisher": "Georgian Encyclopedia",
+    "kind": "secondary",
+    "found": "2026-12-27",
+    "openedBy": null
   }
 }

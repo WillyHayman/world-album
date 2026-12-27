@@ -1,0 +1,60 @@
+{
+  "slug": "machu-picchu",
+  "name": "Machu Picchu",
+  "kind": "landmark",
+  "world": "countries",
+  "album": "landmarks",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "An Inca town on a steep ridge in the Andes, with stone terraces and about 200 structures.",
+  "facts": [
+    {
+      "id": "left",
+      "text": "The Inca built it in the 1400s. It was abandoned in the 1500s, when Spain conquered their empire.",
+      "asOf": null,
+      "sources": ["machu-picchu-unesco"],
+      "reviewerNote": null
+    },
+    {
+      "id": "name",
+      "text": "The Inca probably called it Huayna Picchu, a study says. The name Machu Picchu spread after 1911.",
+      "asOf": null,
+      "sources": ["machu-picchu-uic", "machu-picchu-npr"],
+      "reviewerNote": "One study, by Brian Bauer and Donato Amado Gonzales. The paper is dated 2021 or 2022 in different sources. It also allows for just 'Picchu'."
+    },
+    {
+      "id": "underground",
+      "text": "One engineer thinks at least half of the building work is hidden underground, in foundations and drains.",
+      "asOf": null,
+      "sources": ["machu-picchu-nova", "machu-picchu-discover"],
+      "reviewerNote": "An estimate by Kenneth Wright. NOVA quotes 'roughly 50 percent, maybe 60 percent' of the effort; Discover says 60 percent. Both rest on his work, so they are not fully independent."
+    }
+  ],
+  "question": {
+    "factId": "underground",
+    "text": "Where did the builders do at least half of their work, according to one engineer?",
+    "correct": "Under the ground",
+    "wrong": ["On the temple walls", "On the stone stairs"]
+  },
+  "connections": [
+    {
+      "to": "peru",
+      "because": "High in the Andes of Peru"
+    },
+    {
+      "to": "quechua",
+      "because": "Its name comes from Quechua"
+    },
+    {
+      "to": "petra",
+      "because": "Its builders also guided water with great skill"
+    }
+  ],
+  "image": {
+    "path": "/art/machu-picchu.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

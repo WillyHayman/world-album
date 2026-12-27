@@ -1,0 +1,60 @@
+{
+  "slug": "lalibela",
+  "name": "Rock-Hewn Churches of Lalibela",
+  "kind": "landmark",
+  "world": "countries",
+  "album": "landmarks",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "Eleven churches in the highlands of Ethiopia, linked by tunnels and passages. One is shaped like a cross.",
+  "facts": [
+    {
+      "id": "carved",
+      "text": "The churches were not built from blocks. People carved them out of solid rock, from the top down.",
+      "asOf": null,
+      "sources": ["lalibela-unesco", "lalibela-met"],
+      "reviewerNote": "UNESCO supports carving from solid rock. The top-down detail is from the Met."
+    },
+    {
+      "id": "angels",
+      "text": "A legend says that people carved the churches by day, and angels continued the work at night.",
+      "asOf": null,
+      "sources": ["lalibela-cnewa", "lalibela-bas"],
+      "reviewerNote": "Told as a legend. Tradition credits King Lalibela, about 1181 to 1221, but many scholars think the work took centuries."
+    },
+    {
+      "id": "christmas",
+      "text": "At Ethiopian Christmas, on 7 January, tens of thousands of pilgrims come here, many dressed in white.",
+      "asOf": "2023-01",
+      "sources": ["lalibela-smithsonian", "lalibela-voa"],
+      "reviewerNote": "Crowds change with safety and travel conditions. The holiday can fall on 8 January in some years; check with an Ethiopian reader."
+    }
+  ],
+  "question": {
+    "factId": "angels",
+    "text": "Who worked on the churches at night, according to legend?",
+    "correct": "Angels",
+    "wrong": ["Giants", "Lions"]
+  },
+  "connections": [
+    {
+      "to": "ethiopia",
+      "because": "In the highlands of Ethiopia"
+    },
+    {
+      "to": "amharic",
+      "because": "Widely spoken in the region around the churches"
+    },
+    {
+      "to": "petra",
+      "because": "Also carved into rock from the top down"
+    }
+  ],
+  "image": {
+    "path": "/art/lalibela.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

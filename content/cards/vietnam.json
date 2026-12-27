@@ -1,0 +1,60 @@
+{
+  "slug": "vietnam",
+  "name": "Vietnam",
+  "kind": "country",
+  "world": "countries",
+  "album": "countries-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A long, narrow country in Southeast Asia, with mountains, river deltas and a coast on the sea.",
+  "facts": [
+    {
+      "id": "cave",
+      "text": "Son Doong in Vietnam is the world's largest cave passage by size. It even has jungle growing inside.",
+      "asOf": null,
+      "sources": ["vietnam-gwr-cave", "vietnam-livescience-cave"],
+      "reviewerNote": "Superlative. Guinness measures length, width and height added together; other sources use volume. A chamber in Borneo is the largest single enclosed space."
+    },
+    {
+      "id": "puppets",
+      "text": "Vietnam has a puppet theatre where the stage is water. It began in villages of the Red River Delta.",
+      "asOf": null,
+      "sources": ["vietnam-tourism-puppets", "vietnam-indiana-puppets", "vietnam-vov-puppets"],
+      "reviewerNote": "The date is left out: most sources say 11th century, others 10th or 12th."
+    },
+    {
+      "id": "egg-coffee",
+      "text": "Hanoi is known for egg coffee. A barman is said to have invented it in 1946, when milk was hard to find.",
+      "asOf": null,
+      "sources": ["vietnam-atlas-coffee", "vietnam-mentalfloss-coffee"],
+      "reviewerNote": "The story comes mostly from the family of the inventor, Nguyen Van Giang, so the card says 'is said to'."
+    }
+  ],
+  "question": {
+    "factId": "egg-coffee",
+    "text": "In 1946, what is a Hanoi barman said to have used in coffee in place of milk?",
+    "correct": "Egg",
+    "wrong": ["Coconut", "Rice"]
+  },
+  "connections": [
+    {
+      "to": "vietnamese",
+      "because": "Its official language"
+    },
+    {
+      "to": "latin-alphabet",
+      "because": "Vietnamese is written with it, plus many accents"
+    },
+    {
+      "to": "indonesia",
+      "because": "Both are members of ASEAN, a group of Asian countries"
+    }
+  ],
+  "image": {
+    "path": "/art/vietnam.svg",
+    "credit": "Flag of Vietnam, redrawn from the official design",
+    "licence": "See credit"
+  }
+}

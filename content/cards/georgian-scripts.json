@@ -1,0 +1,60 @@
+{
+  "slug": "georgian-scripts",
+  "name": "Georgian scripts",
+  "kind": "writing system",
+  "world": "languages",
+  "album": "writing-systems",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "Georgian has three scripts of its own. One is used every day, and two live on mainly in the church.",
+  "facts": [
+    {
+      "id": "three",
+      "text": "Georgian has three alphabets, and all are still in use. UNESCO listed this living tradition in 2016.",
+      "asOf": null,
+      "sources": ["georgian-scripts-unesco"],
+      "reviewerNote": "Called Mrgvlovani, Nuskhuri and Mkhedruli. The list is the Representative List of the Intangible Cultural Heritage of Humanity."
+    },
+    {
+      "id": "capitals",
+      "text": "In everyday Georgian, sentences and names do not start with a capital letter.",
+      "asOf": null,
+      "sources": ["georgian-scripts-unicode-chart", "georgian-scripts-unicode-proposal"],
+      "reviewerNote": "Capital-style letters called Mtavruli exist, but are used for whole words, for example in headlines."
+    },
+    {
+      "id": "bolnisi",
+      "text": "Writing on Bolnisi church in Georgia is about 1,500 years old. It uses the oldest of the three scripts.",
+      "asOf": null,
+      "sources": ["georgian-scripts-exeter", "georgian-scripts-encyclopedia"],
+      "reviewerNote": "Usually dated 493 or 494; some scholars say the early 500s. The script is called Asomtavruli or Mrgvlovani. Do not call it the oldest Georgian writing: texts found near Bethlehem may be older."
+    }
+  ],
+  "question": {
+    "factId": "capitals",
+    "text": "What do everyday Georgian sentences do without?",
+    "correct": "Capital letters",
+    "wrong": ["Spaces", "Full stops"]
+  },
+  "connections": [
+    {
+      "to": "lalibela",
+      "because": "Church heritage in Ethiopia that UNESCO also lists"
+    },
+    {
+      "to": "hangul",
+      "because": "Another script with a place on a UNESCO list"
+    },
+    {
+      "to": "latin-alphabet",
+      "because": "Unlike Georgian, it starts sentences with capitals"
+    }
+  ],
+  "image": {
+    "path": "/art/georgian-scripts.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

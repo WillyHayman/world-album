@@ -1,0 +1,60 @@
+{
+  "slug": "spotify",
+  "name": "Spotify",
+  "kind": "company",
+  "world": "companies",
+  "album": "technology-giants",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A music and podcast service that began in Stockholm, Sweden, in 2006.",
+  "facts": [
+    {
+      "id": "name",
+      "text": "The name was an accident. One founder called out an idea, and the other heard it wrongly as Spotify.",
+      "asOf": null,
+      "sources": ["spotify-design", "spotify-thelocal", "spotify-howtogeek"],
+      "reviewerNote": "The two founders disagree on who misheard whom, so the card does not say. Spotify's own page confirms only that it was an accident."
+    },
+    {
+      "id": "billion",
+      "text": "In December 2016, One Dance by Drake became the first song to reach one billion plays on Spotify.",
+      "asOf": null,
+      "sources": ["spotify-guinness", "spotify-billions"],
+      "reviewerNote": "WizKid and Kyla also perform on the song."
+    },
+    {
+      "id": "listeners",
+      "text": "By September 2026, about 788 million people were using Spotify each month.",
+      "asOf": "2026-09",
+      "sources": ["spotify-q3"],
+      "reviewerNote": "Monthly active users for the third quarter of 2026. Reported every three months, so it dates quickly."
+    }
+  ],
+  "question": {
+    "factId": "name",
+    "text": "How did Spotify get its name?",
+    "correct": "A founder misheard an idea",
+    "wrong": ["A fan won a contest", "A computer picked the letters"]
+  },
+  "connections": [
+    {
+      "to": "nokia",
+      "because": "Another technology company from the Nordic countries"
+    },
+    {
+      "to": "india",
+      "because": "One of its largest groups of listeners"
+    },
+    {
+      "to": "nigeria",
+      "because": "Home of WizKid, a singer on One Dance"
+    }
+  ],
+  "image": {
+    "path": "/art/spotify.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

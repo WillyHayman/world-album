@@ -1,0 +1,56 @@
+{
+  "slug": "quechua",
+  "name": "Quechua",
+  "kind": "language",
+  "world": "languages",
+  "album": "languages-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A family of related languages spoken in the Andes mountains of South America.",
+  "facts": [
+    {
+      "id": "family",
+      "text": "Quechua is a family of languages. They grew from one older language, as Spanish and French grew from Latin.",
+      "asOf": null,
+      "sources": ["quechua-heggarty", "quechua-utexas"],
+      "reviewerNote": "Many speakers and governments use the one name 'Quechua'. The card describes the view of linguists and should stay neutral."
+    },
+    {
+      "id": "source",
+      "text": "In many Quechua languages, word endings show how you know something: you saw it, or someone told you.",
+      "asOf": null,
+      "sources": ["quechua-faller", "quechua-grzech"],
+      "reviewerNote": "Best described for Cuzco Quechua (-mi and -si). Linguists debate the exact meaning of -mi. A Quechua speaker should check this."
+    },
+    {
+      "id": "jerky",
+      "text": "The English word 'jerky', for dried meat, comes from the Quechua word 'ch'arki'.",
+      "asOf": null,
+      "sources": ["quechua-mw-jerky", "quechua-wordorigins", "quechua-etymonline"],
+      "reviewerNote": "It reached English through Spanish 'charqui'. The adjective 'jerky' (moving suddenly) is a different word."
+    }
+  ],
+  "question": {
+    "factId": "jerky",
+    "text": "Which snack has an English name that comes from Quechua?",
+    "correct": "Jerky",
+    "wrong": ["Popcorn", "Pretzel"]
+  },
+  "connections": [
+    {
+      "to": "peru",
+      "because": "Quechua is one of its official languages"
+    },
+    {
+      "to": "machu-picchu",
+      "because": "Its name is Quechua, often translated as 'old mountain'"
+    }
+  ],
+  "image": {
+    "path": "/art/quechua.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

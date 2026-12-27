@@ -1,0 +1,60 @@
+{
+  "slug": "sony",
+  "name": "Sony",
+  "kind": "company",
+  "world": "companies",
+  "album": "technology-giants",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A Japanese company known for music players, televisions, films and PlayStation games.",
+  "facts": [
+    {
+      "id": "rice",
+      "text": "Before Sony, co-founder Masaru Ibuka built an electric rice cooker. It failed because the rice cooked unevenly.",
+      "asOf": null,
+      "sources": ["sony-chapter1"],
+      "reviewerNote": "Sony's history calls it a failed prototype and dates it 1945, before the company was formed in 1946. Reports that some were sold conflict."
+    },
+    {
+      "id": "name",
+      "text": "The name joins sonus, Latin for sound, and sonny, an English word for a young boy.",
+      "asOf": null,
+      "sources": ["sony-name"],
+      "reviewerNote": "The company was called Tokyo Tsushin Kogyo until January 1958."
+    },
+    {
+      "id": "walkman",
+      "text": "The first Walkman, from 1979, had two headphone sockets, so two people could listen together.",
+      "asOf": null,
+      "sources": ["sony-vam", "sony-spectrum"],
+      "reviewerNote": "The model is the TPS-L2. The museum's example was sold abroad under the name Stowaway."
+    }
+  ],
+  "question": {
+    "factId": "rice",
+    "text": "Which failed machine did Sony's co-founder build before the company began?",
+    "correct": "A rice cooker",
+    "wrong": ["A sewing machine", "A coffee grinder"]
+  },
+  "connections": [
+    {
+      "to": "japan",
+      "because": "Its home country"
+    },
+    {
+      "to": "nintendo",
+      "because": "Another Japanese maker of game consoles"
+    },
+    {
+      "to": "latin-alphabet",
+      "because": "Its name comes partly from a Latin word"
+    }
+  ],
+  "image": {
+    "path": "/art/sony.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

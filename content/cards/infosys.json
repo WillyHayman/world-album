@@ -1,0 +1,56 @@
+{
+  "slug": "infosys",
+  "name": "Infosys",
+  "kind": "company",
+  "world": "companies",
+  "album": "technology-giants",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "An Indian company that builds and runs software for businesses around the world.",
+  "facts": [
+    {
+      "id": "start",
+      "text": "Infosys started in the Indian city of Pune in 1981 with only 250 US dollars.",
+      "asOf": null,
+      "sources": ["infosys-history"],
+      "reviewerNote": "Some older articles say about 1,000 dollars. The company's own history says 250."
+    },
+    {
+      "id": "computer",
+      "text": "In its early years, getting permission to import a computer took about three years and dozens of trips to Delhi.",
+      "asOf": null,
+      "sources": ["infosys-chm", "infosys-bs"],
+      "reviewerNote": "Founder N. R. Narayana Murthy's memory. His accounts range from 20 to 50 trips and from two to four years, so the card stays general."
+    },
+    {
+      "id": "campus",
+      "text": "In one year, 10,766 new graduates finished their training at its campus in the city of Mysuru.",
+      "asOf": "2026-03",
+      "sources": ["infosys-ar26"],
+      "reviewerNote": "From the 2025-26 annual report. Confirm that the financial year ends in March 2026. The number changes every year."
+    }
+  ],
+  "question": {
+    "factId": "computer",
+    "text": "What took the young Infosys about three years to get permission to import?",
+    "correct": "A computer",
+    "wrong": ["A printing press", "A delivery van"]
+  },
+  "connections": [
+    {
+      "to": "india",
+      "because": "Its home country"
+    },
+    {
+      "to": "logitech",
+      "because": "Founded in the same year, 1981"
+    }
+  ],
+  "image": {
+    "path": "/art/infosys.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

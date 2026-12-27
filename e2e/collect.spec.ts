@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import { randomUUID } from "node:crypto";
 import { createClient } from "@supabase/supabase-js";
 import { expect, test } from "@playwright/test";
@@ -64,8 +65,9 @@ test("a visitor collects, signs up, and finds the same cards on another device",
   await test.step("the album shows what is there and what is missing", async () => {
     await page.goto("/albums/countries-of-the-world");
     const owned = before.cards.length;
+    const size = JSON.parse(readFileSync("content/albums.json", "utf8"))["countries-of-the-world"].length;
     await expect(page.getByRole("progressbar")).toHaveAttribute("aria-valuenow", String(owned));
-    await expect(page.getByRole("img", { name: /not collected yet/ })).toHaveCount(3 - owned);
+    await expect(page.getByRole("img", { name: /not collected yet/ })).toHaveCount(size - owned);
     await looksRight(page);
   });
 

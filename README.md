@@ -32,7 +32,7 @@ The app opens at `localhost:3000`, with the building blocks at `/styleguide`. It
 | `pnpm check` | Formatting, lint, types and unit tests |
 | `pnpm test:e2e` | Browser tests, needing local Supabase: accessibility, screen fit, right-to-left |
 | `pnpm db:start`, `pnpm db:test` | Local database and its security tests |
-| `pnpm supabase:start`, then `pnpm supabase:env` | Local Supabase with the ten cards, and the app pointed at it |
+| `pnpm supabase:start`, then `pnpm supabase:env` | Local Supabase with the first fifty cards, and the app pointed at it |
 | `pnpm staff:local` | Test accounts for `/admin`, in the local database only |
 | `pnpm import:build` | Turn `content/cards` into a file the editors' tool can import |
 | `pnpm seed:build`, then `pnpm db:reset` | Load changed cards from `content/` |
@@ -67,6 +67,10 @@ If someone loses their phone, delete their factor in Supabase. They set up a new
 The site runs on Vercel, connected to this repository. Every push to the production branch builds and publishes it. It needs two environment variables, set in Vercel before the build: `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` (the `sb_publishable_` key, never a secret one). After changing them, deploy again: they are built into the pages.
 
 `/api/health` says whether the app is up and can reach its database. Then set the site's address as the Site URL in Supabase, under Authentication, URL Configuration.
+
+The app runs in Frankfurt (`vercel.json`), next to its database.
+
+**Unchecked cards on the test site.** `pnpm --silent seed:add japan nigeria > new-cards.sql` writes a script that adds just those cards. Publish the app first, so their pictures exist, then run the script once in the Supabase SQL editor. It adds everything or nothing, and refuses to run twice. Remove unchecked cards before a public launch.
 
 ## Other material
 
