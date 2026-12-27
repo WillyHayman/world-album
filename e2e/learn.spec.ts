@@ -40,7 +40,7 @@ test("three right answers earn a pack", async ({ page }) => {
   await page.goto("/");
   // Midnight in UTC, told in the player's own time: two or three hours later in Jerusalem.
   await expect(page.getByText(/daily pack arrives \w+ [23]:00\sAM/)).toBeVisible();
-  await expect(page.getByText("Learning pack: 0 of 3 right answers today")).toBeVisible();
+  await expect(page.getByText("Learning pack: 0 of 3 right answers")).toBeVisible();
   await page.getByRole("link", { name: /Answer a question about/ }).click();
 
   const seen: string[] = [];
@@ -60,7 +60,7 @@ test("three right answers earn a pack", async ({ page }) => {
       await question.getByRole("button", { name: wrong[0] }).press("Enter");
       await expect(question.getByText("Not quite.")).toBeVisible();
       await expect(question.getByRole("button", { name: wrong[0] })).toBeDisabled();
-      expect((await stateOf(page)).rightToday).toBe(0);
+      expect((await stateOf(page)).learningAnswers).toBe(0);
       await looksRight(page);
     }
     await question.getByRole("button", { name: correct }).click();

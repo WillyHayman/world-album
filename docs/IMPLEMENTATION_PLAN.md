@@ -55,6 +55,8 @@ Analytics, error tracking, export and deletion, rate limits, performance, access
 
 **Exit:** the [security checklist](SECURITY.md) is complete, the performance budget is met, and five new people reach their first card within a minute.
 
+**Status:** built and tested locally. The performance budget is checked by a browser test. Still open, and none of it is code: the five-person test, a Cloudflare account for the captcha, a name and contact address for the legal pages, a lawyer's check of them, a rehearsed backup, and an independent review of the pack, swap and answer functions.
+
 ## Slice 6: invited beta
 Invitations, 300 published cards, support and correction routine.
 
@@ -72,4 +74,4 @@ Works end to end, checks permissions in the database, handles empty, slow and fa
 | A dedicated cloud environment for this repository: `world-album`. Created | Willy approves, Claude proposes |
 | Keys saved in each service's settings, never in chat or GitHub | Willy |
 
-PostHog, Sentry, email and Google sign-in accounts can wait until Slices 3 to 5.
+Email and Google sign-in accounts can wait. PostHog and Sentry are not used: see [ANALYTICS.md](ANALYTICS.md).

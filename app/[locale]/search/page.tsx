@@ -6,6 +6,7 @@ import { searchCatalogue } from "@/features/catalogue/queries";
 import { Link } from "@/i18n/navigation";
 import { tintFor } from "@/lib/accents";
 import { pageLocale } from "@/lib/page-locale";
+import { PRIVATE_PAGE } from "@/lib/page-metadata";
 
 // Every search is different, so this page is never stored.
 export const dynamic = "force-dynamic";
@@ -14,7 +15,7 @@ type Props = PageProps<"/[locale]/search">;
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const t = await getTranslations({ locale: pageLocale((await params).locale), namespace: "Search" });
-  return { title: t("title") };
+  return { title: t("title"), ...PRIVATE_PAGE };
 }
 
 export default async function SearchPage({ params, searchParams }: Props) {

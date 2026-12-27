@@ -34,7 +34,7 @@ Browser ── reads ──> Next.js (server-rendered public pages, /admin)
 | Translation | `next-intl`, English messages only at launch | Address decides the language: `/` is English, `/he` would be Hebrew |
 | Tests | Vitest, pgTAP, Playwright | |
 | Held back on purpose | TypeScript 6.0, ESLint 9 | Next's lint rules do not support TypeScript 7 or ESLint 10 yet |
-| Errors, analytics | Sentry, PostHog in the EU region | |
+| Errors, analytics | Vercel's logs, and counts in our own database | No outside company sees what players do |
 | Email | Brevo or equivalent | Its own account, sign-in messages only |
 
 ## Hosting

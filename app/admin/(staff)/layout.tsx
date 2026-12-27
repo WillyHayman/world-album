@@ -27,6 +27,12 @@ export default async function StaffLayout({ children }: { children: React.ReactN
             <Link href="/admin/import" className={link}>
               Import
             </Link>
+            <Link href="/admin/reports" className={link}>
+              Reports
+            </Link>
+            <Link href="/admin/numbers" className={link}>
+              Numbers
+            </Link>
             <Link href="/admin/history" className={link}>
               History
             </Link>

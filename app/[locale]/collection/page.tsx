@@ -2,12 +2,13 @@ import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { CollectionView } from "@/features/player/collection-view";
 import { pageLocale } from "@/lib/page-locale";
+import { PRIVATE_PAGE } from "@/lib/page-metadata";
 
 type Props = PageProps<"/[locale]/collection">;
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const t = await getTranslations({ locale: pageLocale((await params).locale), namespace: "Collection" });
-  return { title: t("title") };
+  return { title: t("title"), ...PRIVATE_PAGE };
 }
 
 export default async function CollectionPage({ params }: Props) {

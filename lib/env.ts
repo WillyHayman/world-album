@@ -15,6 +15,14 @@ const schema = z
         )
         .optional(),
     ),
+    // Turns the captcha on. Its secret half goes into Supabase, never here.
+    NEXT_PUBLIC_TURNSTILE_SITE_KEY: z.preprocess(
+      blankIsUnset,
+      z
+        .string()
+        .regex(/^[0-3]x/, "Use the site key. The secret key belongs in Supabase.")
+        .optional(),
+    ),
   })
   .refine((env) => !env.NEXT_PUBLIC_SUPABASE_URL === !env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY, {
     message: "Set both the Supabase URL and the publishable key, or neither.",

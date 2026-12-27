@@ -7,6 +7,7 @@ import { Button } from "@/components/button";
 import { CardSlot, CollectibleCard } from "@/components/collectible-card";
 import { routing } from "@/i18n/routing";
 import { tintOf } from "@/lib/accents";
+import { PRIVATE_PAGE } from "@/lib/page-metadata";
 import { RARITIES } from "@/lib/rarity";
 
 const SWATCHES = {
@@ -30,6 +31,8 @@ function Section({ title, children }: { title: string; children: ReactNode }) {
     </section>
   );
 }
+
+export const metadata = PRIVATE_PAGE;
 
 export default async function StyleguidePage({ params }: PageProps<"/[locale]/styleguide">) {
   const { locale } = await params;

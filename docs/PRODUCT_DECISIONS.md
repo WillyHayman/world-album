@@ -31,7 +31,7 @@ The original rules make albums unfinishable. `models/pack_economy.py` simulates 
 
 - **Swap price** in duplicates: common 2, uncommon 3, rare 4, epic 6, legendary 8.
 - **Cards per 50-card album:** 22 common, 14 uncommon, 8 rare, 4 epic, 2 legendary.
-- **Learning pack:** answer three card questions correctly in a day to earn one. Learning halves the time to finish, which makes "knowledge is the reward" true in the rules, not only in the copy.
+- **Learning pack:** answer three card questions correctly to earn one, at most one a day. Up to two extra right answers carry over, so a missed day costs nothing. Learning halves the time to finish, which makes "knowledge is the reward" true in the rules, not only in the copy.
 - These are starting values. They live in the database, not in code.
 
 The model assumes perfect attendance. Someone who plays every other day takes about twice as long.

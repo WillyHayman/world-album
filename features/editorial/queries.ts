@@ -2,6 +2,7 @@ import "server-only";
 import type { Enums, Json } from "@/lib/database.types";
 import { cardDocSchema } from "./card-doc";
 import { requireStaff } from "./staff";
+import type { Day } from "./week-numbers";
 
 export type Status = Enums<"content_status">;
 export const STATUS_NAMES: Record<Status, string> = {
@@ -97,4 +98,40 @@ export async function listStaff() {
     .order("name")
     .throwOnError();
   return data.map((person) => ({ ...person, isMe: person.user_id === id }));
+}
+
+export async function listReports() {
+  const { db } = await requireStaff();
+  const { data } = await db
+    .from("card_reports")
+    .select("id, message, status, created_at, entities(slug, entity_translations(locale, name)), staff(name)")
+    .order("created_at", { ascending: false })
+    .limit(200)
+    .throwOnError();
+  return data.map(({ entities, staff, ...report }) => ({
+    ...report,
+    // An archived card is closed to this query, but its report still counts.
+    slug: entities?.slug,
+    card: entities?.entity_translations[0]?.name ?? "A card that is off the site",
+    handledBy: staff?.name,
+  }));
+}
+
+export async function countOpenReports() {
+  const { db } = await requireStaff();
+  const { count } = await db
+    .from("card_reports")
+    .select("*", { count: "exact", head: true })
+    .eq("status", "open")
+    .throwOnError();
+  return count ?? 0;
+}
+
+export async function getNumbers() {
+  const { db } = await requireStaff();
+  const [{ data: days }, { data: cards }] = await Promise.all([
+    db.rpc("numbers", { days: 60 }).throwOnError(),
+    db.rpc("card_numbers").throwOnError(),
+  ]);
+  return { days: days as Day[], cards };
 }

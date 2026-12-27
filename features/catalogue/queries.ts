@@ -162,3 +162,17 @@ export async function searchCatalogue(term: string, locale: string) {
     .throwOnError();
   return data;
 }
+
+/** The pages search engines may list: every album, and every card whose facts were checked. */
+export async function listAddresses() {
+  const db = publicDatabase();
+  if (!db) return [];
+  const [{ data: albums }, { data: cards }] = await Promise.all([
+    db.from("albums").select("slug").order("position").throwOnError(),
+    db.from("cards").select("entities(slug)").eq("is_preview", false).order("created_at").throwOnError(),
+  ]);
+  return [
+    ...albums.map((album) => `/albums/${album.slug}`),
+    ...new Set(cards.map((card) => `/cards/${card.entities.slug}`)),
+  ];
+}

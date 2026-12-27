@@ -6,7 +6,11 @@
     "search": "Search",
     "collection": "Collection",
     "account": "Account",
-    "home": "Home"
+    "home": "Home",
+    "more": "About this site",
+    "about": "About",
+    "privacy": "Privacy",
+    "terms": "Terms"
   },
   "Home": {
     "title": "Collect the world",
@@ -186,7 +190,10 @@
     "otp_disabled": "We could not find an account with that email.",
     "otp_expired": "That code is not right, or it is too old.",
     "card_not_owned": "You can answer once this card is in your collection.",
-    "question_changed": "This question has just been changed. Reload the page to see the new one."
+    "question_changed": "This question has just been changed. Reload the page to see the new one.",
+    "report_length": "Please write between 5 and 500 characters.",
+    "staff_account": "This account belongs to an editor. Ask an admin to remove it.",
+    "captcha_failed": "We could not check that you are a person. Please try again."
   },
   "Learn": {
     "title": "One question",
@@ -195,12 +202,14 @@
     "right": "Right!",
     "mastered": "You mastered this card.",
     "next": "Next question: {name}",
-    "goal": "Learning pack: {count} of {goal} right answers today",
-    "goalHint": "{goal} right answers in a day earn a free pack. The facts on each card help.",
+    "goal": "Learning pack: {count} of {goal} right answers",
+    "goalHint": "{goal} right answers earn a free pack, and they are saved until you get there. The facts on each card help.",
     "earned": "You earned today's learning pack.",
     "openPack": "Open your packs",
     "answered": "You have answered the questions on all your cards. New cards bring new questions.",
-    "start": "Answer a question about {name}"
+    "start": "Answer a question about {name}",
+    "saved": "Saved toward the next one: {count} of {goal}.",
+    "keepGoing": "You can earn the next one tomorrow. Right answers from now on already count."
   },
   "Stage": {
     "label": "Your progress with this card",
@@ -284,5 +293,24 @@
       "name": "The whole shelf",
       "how": "Finish an album in three different worlds."
     }
+  },
+  "Report": {
+    "open": "Report a mistake",
+    "label": "What is wrong?",
+    "hint": "Tell us what should change and, if you can, where you read it. Please leave out names and contact details.",
+    "send": "Send",
+    "sent": "Thank you. An editor will look at it.",
+    "cancel": "Cancel"
+  },
+  "YourData": {
+    "title": "Your data",
+    "intro": "You can take everything we hold about you with you, or have it deleted.",
+    "download": "Download my data",
+    "delete": "Delete everything",
+    "guestDelete": "Delete my collection",
+    "warning": "This deletes your cards, packs, progress and account at once. It cannot be undone.",
+    "confirm": "Yes, delete it all",
+    "keep": "Keep it",
+    "gone": "Everything has been deleted."
   }
 }

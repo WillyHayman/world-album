@@ -1,6 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { listAlbums, listCards, type Status, STATUS_NAMES } from "@/features/editorial/queries";
+import {
+  countOpenReports,
+  listAlbums,
+  listCards,
+  type Status,
+  STATUS_NAMES,
+} from "@/features/editorial/queries";
 import { isAtLeast, requireStaff } from "@/features/editorial/staff";
 
 export const metadata: Metadata = { title: "Cards" };
@@ -10,7 +16,12 @@ const PLACES = 50;
 
 export default async function CardsPage({ searchParams }: PageProps<"/admin">) {
   const params = await searchParams;
-  const [{ role }, cards, albums] = await Promise.all([requireStaff(), listCards(), listAlbums()]);
+  const [{ role }, cards, albums, reports] = await Promise.all([
+    requireStaff(),
+    listCards(),
+    listAlbums(),
+    countOpenReports(),
+  ]);
   const status = STATUSES.find((s) => s === params.status);
   const album = albums.find((a) => a.slug === params.album);
   const shown = cards.filter((c) => (!status || c.status === status) && (!album || c.album === album.slug));
@@ -47,6 +58,14 @@ export default async function CardsPage({ searchParams }: PageProps<"/admin">) {
               </Link>
             </span>
           ))}
+        </p>
+      )}
+
+      {reports > 0 && (
+        <p className="mb-6">
+          <Link href="/admin/reports" className="text-link font-semibold underline">
+            Reported mistakes to look at: {reports}
+          </Link>
         </p>
       )}
 

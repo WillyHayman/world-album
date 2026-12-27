@@ -1,5 +1,7 @@
 "use client";
 
+import { captchaToken } from "./captcha";
+
 /**
  * Sign-in requests go straight from the browser to Supabase, so its limits per visitor see the visitor and not
  * our server. The session that comes back is handed to storeSession and kept out of reach of page scripts.
@@ -26,10 +28,21 @@ async function call<T>(path: string, body: object): Promise<Answer<T>> {
   }
 }
 
-export const createGuest = () => call<Tokens>("signup", { data: {} });
+/** For the requests that bots like. Supabase refuses them without a token once its captcha setting is on. */
+async function guardedCall<T>(path: string, body: object): Promise<Answer<T>> {
+  let captcha_token: string | undefined;
+  try {
+    captcha_token = await captchaToken();
+  } catch {
+    return { code: "captcha_failed" };
+  }
+  return call<T>(path, captcha_token ? { ...body, gotrue_meta_security: { captcha_token } } : body);
+}
+
+export const createGuest = () => guardedCall<Tokens>("signup", { data: {} });
 export const passwordSignIn = (email: string, password: string) =>
-  call<Tokens>("token?grant_type=password", { email, password });
+  guardedCall<Tokens>("token?grant_type=password", { email, password });
 /** Emails a code to an existing account. Fails with otp_disabled if there is none. */
-export const sendSignInCode = (email: string) => call<object>("otp", { email, create_user: false });
+export const sendSignInCode = (email: string) => guardedCall<object>("otp", { email, create_user: false });
 export const verifyCode = (type: "email" | "email_change", email: string, token: string) =>
   call<Tokens>("verify", { type, email, token });

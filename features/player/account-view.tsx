@@ -9,6 +9,7 @@ import { sendSignInCode, verifyCode } from "@/lib/auth-client";
 import { inTime } from "@/lib/in-time";
 import { endSession, storeSession } from "@/lib/session-actions";
 import { confirmAge, keepCollection } from "./actions";
+import { YourData } from "./your-data";
 import { usePlayer } from "./player-provider";
 import { asTrouble, type Trouble } from "./types";
 
@@ -186,6 +187,7 @@ export function AccountView() {
         >
           {t("signOut")}
         </Button>
+        <YourData />
       </div>
     );
 
@@ -215,6 +217,7 @@ export function AccountView() {
         <p className="mt-2 mb-5">{state?.cards.length ? t("guestWarning") : t("signInIntro")}</p>
         <EmailCodeForm purpose="sign-in" />
       </section>
+      <YourData />
     </div>
   );
 }

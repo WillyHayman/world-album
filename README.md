@@ -2,7 +2,7 @@
 
 Collect the world. A collectible knowledge platform: open packs, fill albums, learn as you go.
 
-**Status:** visitors can browse, search, open packs, fill albums, swap duplicates, answer questions to earn more packs, and keep their collection with an email address (Slices 1, 3 and 4). Editors can write, review and publish cards at `/admin` (Slice 2). Nothing is live. Slice 5 makes it ready for people: analytics, export and deletion, rate limits and legal pages.
+**Status:** visitors can browse, search, open packs, fill albums, swap duplicates, answer questions to earn more packs, and keep their collection with an email address (Slices 1, 3 and 4). Editors can write, review and publish cards at `/admin` (Slice 2). Everyone can report mistakes, download their data and delete their account, and editors see the numbers (Slice 5). The site is up for testing with unchecked cards, and hidden from search engines.
 
 | Start here | What it holds |
 |---|---|
@@ -49,7 +49,6 @@ To preview the mirrored test language at `/ar-XB`, set `ENABLE_PSEUDO_LOCALE=tru
 2. Under Authentication:
    - Turn on sign-ups and anonymous sign-ins, and authenticator apps (TOTP). Set the minimum password length to 12.
    - **Add the "Before User Created" hook** and choose `private.before_user_created`. Without it, anyone can register an address that is not theirs.
-   - Turn on captcha before inviting anyone. The app does not send captcha answers yet, so this needs a change in `lib/auth-client.ts` first.
    - Connect an email provider, then copy the two email templates from `supabase/templates` (Magic Link and Change Email Address). Without both, guests can play but cannot save their collection to an email address.
 3. Create your own account there, then run this once in the SQL editor, with your name and email:
 
@@ -69,6 +68,16 @@ The site runs on Vercel, connected to this repository. Every push to the product
 `/api/health` says whether the app is up and can reach its database. Then set the site's address as the Site URL in Supabase, under Authentication, URL Configuration.
 
 The app runs in Frankfurt (`vercel.json`), next to its database.
+
+**Turn on the captcha,** in this order, so that nobody is locked out in between:
+
+1. In a free Cloudflare account, under Turnstile, add a widget in "Managed" mode for the site's address. It gives a site key and a secret key.
+2. In Vercel, set `NEXT_PUBLIC_TURNSTILE_SITE_KEY` to the site key, and deploy again.
+3. In Supabase, under Authentication, Attack Protection, turn on captcha protection, choose Turnstile and paste the secret key.
+
+Then open a first pack in a private window. To turn it off, go back in the opposite order.
+
+**Before a public launch:** fill in `OPERATOR` in `lib/site.ts`, have the texts in `content/pages` checked and remove their draft notice, then set `SITE_INDEXED=true` in Vercel to let search engines in. `SITE_URL` is needed only if the site has its own domain and Vercel does not know it as the main one.
 
 **Unchecked cards on the test site.** `pnpm --silent seed:add japan nigeria > new-cards.sql` writes a script that adds just those cards. Publish the app first, so their pictures exist, then run the script once in the Supabase SQL editor. It adds everything or nothing, and refuses to run twice. Remove unchecked cards before a public launch.
 

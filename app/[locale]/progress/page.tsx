@@ -3,6 +3,7 @@ import { getTranslations } from "next-intl/server";
 import { listWorlds } from "@/features/catalogue/queries";
 import { ProgressView } from "@/features/player/progress-view";
 import { pageLocale } from "@/lib/page-locale";
+import { PRIVATE_PAGE } from "@/lib/page-metadata";
 
 export const revalidate = 300;
 
@@ -10,7 +11,7 @@ type Props = PageProps<"/[locale]/progress">;
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const t = await getTranslations({ locale: pageLocale((await params).locale), namespace: "ProgressPage" });
-  return { title: t("title") };
+  return { title: t("title"), ...PRIVATE_PAGE };
 }
 
 export default async function ProgressPage({ params }: Props) {

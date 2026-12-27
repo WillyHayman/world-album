@@ -10,13 +10,19 @@ import { PlayerProvider } from "@/features/player/player-provider";
 import { Link } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 import { BRAND } from "@/lib/brand";
+import en from "@/messages/en.json";
+import { IS_INDEXED, SITE_URL } from "@/lib/site";
+import { CountView } from "@/features/stats/count-view";
 
 export const generateStaticParams = () => routing.locales.map((locale) => ({ locale }));
 
 export const metadata: Metadata = {
   title: { default: BRAND.name, template: `%s | ${BRAND.name}` },
-  // Hidden from search engines until launch: content is not checked yet. See Slice 5.
-  robots: { index: false },
+  metadataBase: SITE_URL,
+  robots: { index: IS_INDEXED },
+  description: en.Home.intro,
+  openGraph: { siteName: BRAND.name, type: "website", images: "/share.png" },
+  twitter: { card: "summary_large_image" },
 };
 
 export default async function LocaleLayout({ children, params }: LayoutProps<"/[locale]">) {
@@ -36,6 +42,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
     <html lang={locale} dir={directionOf(locale)}>
       <body className="flex min-h-dvh flex-col">
         <NextIntlClientProvider>
+          <CountView />
           <PlayerProvider>
             <a href="#main" className="sr-only focus:not-sr-only focus:p-3">
               {t("skip")}
@@ -60,6 +67,18 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
             <main id="main" className="flex flex-1 flex-col">
               {children}
             </main>
+            <footer className="border-line text-soft border-t">
+              <nav
+                aria-label={t("more")}
+                className="mx-auto -my-px flex max-w-[1160px] flex-wrap gap-x-5 px-4 py-2 text-sm"
+              >
+                {(["about", "privacy", "terms"] as const).map((name) => (
+                  <Link key={name} href={`/${name}`} className="flex min-h-11 items-center underline">
+                    {t(name)}
+                  </Link>
+                ))}
+              </nav>
+            </footer>
             {/* On phones the menu sits within reach of a thumb. */}
             <nav
               aria-label={t("menu")}

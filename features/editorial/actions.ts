@@ -244,3 +244,11 @@ export async function changeStaff(_: unknown, form: FormData): Promise<Result<{ 
   refresh();
   return explain(error) ?? { done: true };
 }
+
+export async function handleReport(form: FormData) {
+  const { db } = await requireStaff();
+  await db
+    .rpc("handle_report", { report_id: String(form.get("id")), new_status: String(form.get("status")) })
+    .throwOnError();
+  refresh();
+}

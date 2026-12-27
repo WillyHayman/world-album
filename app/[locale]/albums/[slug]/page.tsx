@@ -7,6 +7,7 @@ import { PackDesk } from "@/features/player/pack-desk";
 import { Link } from "@/i18n/navigation";
 import { ACCENTS, tintOf } from "@/lib/accents";
 import { pageLocale } from "@/lib/page-locale";
+import { publicPage } from "@/lib/page-metadata";
 
 export const revalidate = 300;
 // Pages are made on first visit and then kept, so new albums need no rebuild.
@@ -17,7 +18,12 @@ type Props = PageProps<"/[locale]/albums/[slug]">;
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug } = await params;
   const album = await getAlbum(slug, pageLocale(locale));
-  return album ? { title: album.title, description: album.description } : {};
+  if (!album) return {};
+  return {
+    title: album.title,
+    description: album.description,
+    ...publicPage(`/albums/${slug}`, pageLocale(locale)),
+  };
 }
 
 export default async function AlbumPage({ params }: Props) {

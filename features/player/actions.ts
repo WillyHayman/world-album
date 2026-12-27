@@ -1,6 +1,7 @@
 "use server";
 
 import { contentLocale } from "@/features/catalogue/text";
+import { endSession } from "@/lib/session-actions";
 import { sessionDatabase } from "@/lib/supabase-session";
 import { asTrouble, type Answer, type Opening, type Rewards, type Trouble } from "./types";
 
@@ -62,6 +63,21 @@ export async function answerQuestion(
 export async function confirmAge(): Promise<Result<true>> {
   const { error } = await (await sessionDatabase()).rpc("confirm_age");
   return error ? { trouble: troubleOf(error) } : { data: true };
+}
+
+/** Works for visitors too. reportId is picked once per report, so a retry does not send it twice. */
+export async function reportCard(reportId: string, slug: string, message: string): Promise<Result<true>> {
+  const db = await sessionDatabase();
+  const { error } = await db.rpc("report_card", { report_id: reportId, card_slug: slug, message });
+  return error ? { trouble: troubleOf(error) } : { data: true };
+}
+
+/** Deletes the player and everything that is theirs, then forgets the session. */
+export async function deleteEverything(): Promise<Result<true>> {
+  const { error } = await (await sessionDatabase()).rpc("delete_me");
+  if (error) return { trouble: troubleOf(error) };
+  await endSession();
+  return { data: true };
 }
 
 /** Turns a guest into an account, keeping every card. Supabase emails a code to finish it. */

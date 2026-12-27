@@ -24,10 +24,19 @@ export function LearnNext({ except }: { except?: string }) {
   return (
     <div className="mt-4 grid justify-items-start gap-3">
       {state.learningPackToday ? (
-        <p>{t("earned")}</p>
+        <p>
+          {t("earned")}{" "}
+          {next &&
+            t(state.learningAnswers ? "saved" : "keepGoing", {
+              count: state.learningAnswers,
+              goal: LEARNING_GOAL,
+            })}
+        </p>
       ) : (
         <p>
-          <span className="font-semibold">{t("goal", { count: state.rightToday, goal: LEARNING_GOAL })}</span>
+          <span className="font-semibold">
+            {t("goal", { count: state.learningAnswers, goal: LEARNING_GOAL })}
+          </span>
           <br />
           {next ? t("goalHint", { goal: LEARNING_GOAL }) : t("answered")}
         </p>

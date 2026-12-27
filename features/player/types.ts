@@ -25,14 +25,15 @@ export type PlayerState = {
   /** The furthest stage of every card the player has seen, by address. Owning a card is separate. */
   stages: Record<string, "discovered" | "explored" | "mastered">;
   xp: number;
-  rightToday: number;
+  /** Right answers saved toward the next learning pack. */
+  learningAnswers: number;
   learningPackToday: boolean;
   achievements: { code: Achievement; goal: number; value: number; unlocked: boolean }[];
 };
 export type Achievement = keyof typeof messages.Achievement;
 export type Rewards = { xp: number; achievements: Achievement[] };
 export type Answer = { correct: false } | { correct: true; fact: string | null; rewards: Rewards };
-/** Right answers in a day that earn a learning pack. The rule itself is in answer_question. */
+/** Right answers that earn a learning pack. The rule itself is in count_right_answer. */
 export const LEARNING_GOAL = 3;
 export type DrawnCard = Omit<OwnedCard, "quantity" | "archived" | "albums"> & { isNew: boolean };
 export type Finished = { slug: string; title: string }[];
@@ -54,6 +55,9 @@ export const TROUBLES = [
   "already_owned",
   "not_a_duplicate",
   "wrong_price",
+  "report_length",
+  "staff_account",
+  "captcha_failed",
   "email_exists",
   "email_address_invalid",
   "otp_disabled",

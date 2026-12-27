@@ -2,7 +2,7 @@
 
 Postgres on Supabase. The migrations are the exact truth; this explains the design.
 
-**Built so far (Slices 1 to 4):** the content tables, connections, search, the editors' side, packs, collections, swaps, album completion, questions, stages, XP and achievements. Not yet built: card reports, `entity_categories`, `link_kinds`, and the columns `difficulty` and `attributes`. For now each connection carries its own short note in `entity_link_translations`, because written notes read better than generated ones.
+**Built so far (Slices 1 to 5):** the content tables, connections, search, the editors' side, packs, collections, swaps, album completion, questions, stages, XP and achievements. Not yet built: `entity_categories`, `link_kinds`, and the columns `difficulty` and `attributes`. For now each connection carries its own short note in `entity_link_translations`, because written notes read better than generated ones.
 
 **How editing works.** Staff work on a copy of the whole card, `card_drafts.doc`. `publish_card` copies it into the content tables in one transaction and keeps it as `live_doc`. So a live card stays unchanged while someone edits it, and unpublished text never enters the tables visitors can read. Whenever `live_doc` changes, a trigger writes the card's question and its answer.
 
@@ -58,7 +58,9 @@ This is the plan for all tables. All tables have `created_at`; content tables al
 | `question_attempts` | `user_id`, `question_id`, `day`, `wrong`, `operation_id` | One row a day for each question. `operation_id` marks the first right answer |
 | `album_completions` | `user_id`, `album_id`, `completed_at` | Primary key on both: rewarded once |
 | `achievements`, `user_achievements` | `code`, `metric`, `goal` | 13 of them. Each is a number from `private.metrics` reaching its goal. They give no XP. Their wording is in `messages/` |
-| `card_reports` | `card_id`, `user_id`, `message`, `status` | |
+| `learning_progress` | `user_id`, `answers` | Right answers toward the next learning pack, 0 to 2 |
+| `card_reports` | `entity_id`, `user_id`, `message`, `status`, `handled_by` | Visitors can report too, then `user_id` is empty. Ten a day for each player, a hundred for all visitors together |
+| `page_views`, `daily_numbers` | `day`, a page or a metric, a count | About nobody in particular. See [ANALYTICS.md](ANALYTICS.md) |
 | `audit_log` | `actor_id`, `action`, `target`, `before`, `after` | Admin changes |
 
 Album progress is counted from `album_cards` and `user_cards`. No percentage is stored. `profiles` holds only the age confirmation so far.
@@ -76,7 +78,7 @@ Album progress is counted from `album_cards` and `user_cards`. No percentage is 
 
 `grant_key` examples: `starter`, `daily:2027-01-15`, `learning:2027-01-15`. The unique constraint is what makes one pack a day true. A daily pack opens only on its own UTC day, so they do not pile up. A learning pack was earned, so it waits.
 
-Every function below first locks the player for the length of the transaction. One player's requests therefore run one at a time, and different players never wait for each other.
+Every function below first locks the player for the length of the transaction. One player's requests therefore run one at a time, and different players never wait for each other. The same step refuses more than 240 calls a minute.
 
 ### `my_state()`
 
@@ -104,7 +106,7 @@ Called when the end of the facts comes into view. A card the player owns becomes
 
 ### `answer_question(question_id, answer)`
 
-The player must own the card. A wrong answer costs nothing and the reply says only that it was wrong. The first right answer marks the card mastered, and explored if it was not. The third in one day creates that day's learning pack. Later right answers to the same question return the same reply and earn nothing, so questions cannot be farmed and a lost reply can be asked for again.
+The player must own the card. A wrong answer costs nothing and the reply says only that it was wrong. The first right answer marks the card mastered, and explored if it was not. Every third one creates a learning pack, on whatever day it comes, but at most one a day. Up to two extra answers wait for the next pack. Later right answers to the same question return the same reply and earn nothing, so questions cannot be farmed and a lost reply can be asked for again.
 
 `answer` is the text of the option, not its place, so a page that is slightly out of date cannot turn a right answer into a wrong one.
 
@@ -131,7 +133,8 @@ Functions run as `security definer` with an empty `search_path`, take the player
 - Content is archived, never deleted, once anyone owns the card. Foreign keys use `restrict`.
 - An archived card stays in collections and leaves packs. Albums it belongs to mark it as not required.
 - Guests who have not opened a pack for 30 days are deleted every night by `pg_cron`.
-- Deleting an account removes the profile, collection, ledgers and attempts.
+- `delete_me()` removes the account, and the foreign keys remove everything that is theirs. Reports stay, without a name. Staff cannot delete themselves, because published cards must keep saying who approved them.
+- `my_data()` returns everything we hold about the player. A new table about players belongs in it, and on the privacy page.
 
 ## Indexes
 

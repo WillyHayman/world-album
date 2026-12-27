@@ -325,6 +325,55 @@ export type Database = {
           },
         ];
       };
+      card_reports: {
+        Row: {
+          created_at: string;
+          entity_id: string;
+          handled_at: string | null;
+          handled_by: string | null;
+          id: string;
+          message: string;
+          status: string;
+          user_id: string | null;
+        };
+        ComputedFields: never;
+        Insert: {
+          created_at?: string;
+          entity_id: string;
+          handled_at?: string | null;
+          handled_by?: string | null;
+          id: string;
+          message: string;
+          status?: string;
+          user_id?: string | null;
+        };
+        Update: {
+          created_at?: string;
+          entity_id?: string;
+          handled_at?: string | null;
+          handled_by?: string | null;
+          id?: string;
+          message?: string;
+          status?: string;
+          user_id?: string | null;
+        };
+        Relationships: [
+          {
+            foreignKeyName: "card_reports_entity_id_fkey";
+            columns: ["entity_id"];
+            isOneToOne: false;
+            referencedRelation: "entities";
+            referencedColumns: ["id"];
+          },
+          {
+            foreignKeyName: "card_reports_handled_by_fkey";
+            columns: ["handled_by"];
+            isOneToOne: false;
+            referencedRelation: "staff";
+            referencedColumns: ["user_id"];
+          },
+        ];
+      };
       cards: {
         Row: {
           created_at: string;
@@ -442,6 +491,25 @@ export type Database = {
             referencedColumns: ["id"];
           },
         ];
+      };
+      daily_numbers: {
+        Row: {
+          day: string;
+          metric: string;
+          value: number;
+        };
+        ComputedFields: never;
+        Insert: {
+          day: string;
+          metric: string;
+          value: number;
+        };
+        Update: {
+          day?: string;
+          metric?: string;
+          value?: number;
+        };
+        Relationships: [];
       };
       entities: {
         Row: {
@@ -690,6 +758,22 @@ export type Database = {
         };
         Relationships: [];
       };
+      learning_progress: {
+        Row: {
+          answers: number;
+          user_id: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          answers?: number;
+          user_id: string;
+        };
+        Update: {
+          answers?: number;
+          user_id?: string;
+        };
+        Relationships: [];
+      };
       pack_grants: {
         Row: {
           created_at: string;
@@ -825,6 +909,31 @@ export type Database = {
           active?: boolean;
           code?: string;
           size?: number;
+        };
+        Relationships: [];
+      };
+      page_views: {
+        Row: {
+          day: string;
+          page: string;
+          slug: string;
+          views: number;
+          visits: number;
+        };
+        ComputedFields: never;
+        Insert: {
+          day: string;
+          page: string;
+          slug?: string;
+          views?: number;
+          visits?: number;
+        };
+        Update: {
+          day?: string;
+          page?: string;
+          slug?: string;
+          views?: number;
+          visits?: number;
         };
         Relationships: [];
       };
@@ -1207,6 +1316,18 @@ export type Database = {
     Functions: {
       answer_question: { Args: { answer: string; in_locale?: string; question_id: string }; Returns: Json };
       archive_card: { Args: { card_slug: string; reason: string; seen_version: number }; Returns: undefined };
+      card_numbers: {
+        Args: Record<PropertyKey, never>;
+        Returns: {
+          explored: number;
+          mastered: number;
+          name: string;
+          open_reports: number;
+          slug: string;
+          views: number;
+          wrong: number;
+        }[];
+      };
       card_problems: {
         Args: { card_slug: string };
         Returns: {
@@ -1230,6 +1351,9 @@ export type Database = {
         Returns: undefined;
       };
       confirm_age: { Args: Record<PropertyKey, never>; Returns: undefined };
+      count_view: { Args: { page: string; slug?: string; starts_visit?: boolean }; Returns: undefined };
+      delete_me: { Args: Record<PropertyKey, never>; Returns: undefined };
+      handle_report: { Args: { new_status: string; report_id: string }; Returns: undefined };
       import_cards: {
         Args: { cards: Json };
         Returns: {
@@ -1237,8 +1361,16 @@ export type Database = {
           slug: string;
         }[];
       };
+      my_data: { Args: Record<PropertyKey, never>; Returns: Json };
       my_staff_role: { Args: Record<PropertyKey, never>; Returns: Database["public"]["Enums"]["staff_role"] };
       my_state: { Args: { in_locale?: string }; Returns: Json };
+      numbers: {
+        Args: { days?: number };
+        Returns: {
+          counts: Json;
+          day: string;
+        }[];
+      };
       open_pack: { Args: { album_slug: string; grant_id: string; in_locale?: string }; Returns: Json };
       pack_odds: {
         Args: Record<PropertyKey, never>;
@@ -1249,6 +1381,7 @@ export type Database = {
         }[];
       };
       publish_card: { Args: { card_slug: string; seen_version: number }; Returns: undefined };
+      report_card: { Args: { card_slug: string; message: string; report_id: string }; Returns: undefined };
       review_card: {
         Args: { approve: boolean; card_slug: string; note?: string; seen_version: number };
         Returns: undefined;

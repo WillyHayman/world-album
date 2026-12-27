@@ -44,7 +44,7 @@ Open the daily pack → reveal cards → read → answer questions → earn a le
 - Completing an album gives XP and a badge, once.
 
 ### Learn
-- Each card has at least one reviewed question. Three correct answers in a day earn a learning pack of three cards, once a day.
+- Each card has at least one reviewed question. Three correct answers earn a learning pack of three cards, once a day. Answers carry over to the next day.
 - Stages: discovered, collected, explored, mastered.
 - A wrong answer costs nothing and can be retried.
 

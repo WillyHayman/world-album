@@ -6,10 +6,12 @@ import { CollectibleCard } from "@/components/collectible-card";
 import { getCard, getSwapPrices } from "@/features/catalogue/queries";
 import { formatPartialDate } from "@/features/catalogue/text";
 import { CardStatus } from "@/features/player/card-status";
+import { ReportMistake } from "@/features/player/report-mistake";
 import { Learn } from "@/features/player/learn";
 import { Link } from "@/i18n/navigation";
 import { tintOf } from "@/lib/accents";
 import { pageLocale } from "@/lib/page-locale";
+import { publicPage } from "@/lib/page-metadata";
 
 export const revalidate = 300;
 export const generateStaticParams = () => [];
@@ -19,7 +21,12 @@ type Props = PageProps<"/[locale]/cards/[slug]">;
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug } = await params;
   const card = await getCard(slug, pageLocale(locale));
-  return card ? { title: card.name, description: card.intro } : {};
+  if (!card) return {};
+  return {
+    title: card.name,
+    description: card.intro,
+    ...publicPage(`/cards/${slug}`, pageLocale(locale), !card.isPreview),
+  };
 }
 
 export default async function CardPage({ params }: Props) {
@@ -98,6 +105,7 @@ export default async function CardPage({ params }: Props) {
               {t("checked", { date: formatPartialDate(card.checkedAt, locale) })}
             </p>
           )}
+          <ReportMistake key={slug} slug={slug} />
         </div>
       </article>
 

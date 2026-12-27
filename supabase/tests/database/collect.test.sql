@@ -108,6 +108,8 @@ select is(my_state() -> 'completed', '["t-full"]', 'it is recorded once, and an 
 -- Balances after two hundred more packs
 reset role;
 insert into pack_grants (user_id, pack_type, grant_key) select '00000000-0000-0000-0000-000000000102', 'daily', 'extra:' || n from generate_series(1, 200) n;
+-- Far more than a person could open in a minute.
+update private.player_pace set calls = -1000 where user_id = '00000000-0000-0000-0000-000000000102';
 select set_config('t.ids', (select string_agg(id::text, ',') from pack_grants where grant_key like 'extra:%'), true);
 select pg_temp.act_as('2');
 do $$ declare g text; begin foreach g in array string_to_array(current_setting('t.ids'), ',') loop perform open_pack(g::uuid, case when random() < 0.5 then 't-full' else 't-small' end); end loop; end $$;

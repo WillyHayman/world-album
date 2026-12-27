@@ -8,7 +8,7 @@ export type State = {
   cards: { id: string; slug: string; rarity: string; quantity: number }[];
   guest: boolean;
   xp: number;
-  rightToday: number;
+  learningAnswers: number;
   stages: Record<string, string>;
 };
 export const stateOf = async (page: Page) =>
