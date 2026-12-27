@@ -67,9 +67,9 @@ Works end to end, checks permissions in the database, handles empty, slow and fa
 
 | Needed | Who |
 |---|---|
-| Two Supabase projects, `worldful-dev` and `worldful-prod`, in an organisation separate from any other product. An EU region suits EU and Israeli testers | Willy |
+| One Supabase project, `worldful-prod`, on the free plan. Created. Development uses local Supabase | Willy |
 | A Vercel account for the project | Willy |
-| A dedicated cloud environment for this repository. The current one is shared with another product and blocks the hosted Supabase service. The local database does run in it | Willy approves, Claude proposes |
+| A dedicated cloud environment for this repository: `world-album`. Created | Willy approves, Claude proposes |
 | Keys saved in each service's settings, never in chat or GitHub | Willy |
 
 PostHog, Sentry, email and Google sign-in accounts can wait until Slices 3 to 5.

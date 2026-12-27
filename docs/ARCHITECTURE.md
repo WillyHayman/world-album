@@ -69,8 +69,10 @@ Rule: a feature may import from `components` and `lib`, never from another featu
 | | App | Database |
 |---|---|---|
 | Local | `next dev` | Supabase CLI |
-| Development | Preview per branch | `worldful-dev` |
+| Development | Your own computer, and CI | Local Supabase, a full copy of the real thing |
 | Production | Main branch, manual promotion | `worldful-prod` |
+
+**One hosted project, on the free plan** (decided 27 December 2026, for budget). Every database change is tested locally and in CI before it reaches it. Until real players arrive it also serves as the test site. Before inviting anyone: deploy only from a `main` branch, clear the test data, and move to a paid plan or arrange backups, because free projects have no automatic backups and pause after a week without use.
 
 Migrations move forward only and are applied by CI. Database types are generated and never edited by hand.
 
