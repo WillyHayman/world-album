@@ -1,0 +1,60 @@
+{
+  "slug": "nko-script",
+  "name": "N'Ko script",
+  "kind": "writing system",
+  "world": "languages",
+  "album": "writing-systems",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "An alphabet made in the 20th century for the Manding languages of West Africa.",
+  "facts": [
+    {
+      "id": "kante",
+      "text": "Solomana Kanté, a writer from Guinea, finished the alphabet in 1949. Its birthday is celebrated on 14 April.",
+      "asOf": null,
+      "sources": ["nko-script-rtd", "nko-script-qeqg", "nko-script-endangered"],
+      "reviewerNote": "Check which of these pages gives 14 April. One writer claims an older origin in the 1700s, but 1949 is the usual account."
+    },
+    {
+      "id": "numbers",
+      "text": "Everything runs from right to left, even the numbers. In Arabic and Hebrew, numbers run from left to right.",
+      "asOf": null,
+      "sources": ["nko-script-unicode", "nko-script-w3c"],
+      "reviewerNote": "N'Ko has its own number signs. In 144, the 1 is on the right."
+    },
+    {
+      "id": "google",
+      "text": "In 2024, N'Ko joined Google Translate, together with 109 other languages.",
+      "asOf": null,
+      "sources": ["nko-script-google"],
+      "reviewerNote": "Here N'Ko is the shared written form of the Manding languages, which uses this script. Google writes 'NKo'."
+    }
+  ],
+  "question": {
+    "factId": "numbers",
+    "text": "In the N'Ko script, which way do numbers run?",
+    "correct": "From right to left",
+    "wrong": ["From left to right", "From top to bottom"]
+  },
+  "connections": [
+    {
+      "to": "google",
+      "because": "Google Translate added N'Ko in 2024"
+    },
+    {
+      "to": "djenne-mosque",
+      "because": "Stands in Mali, where Manding languages are widely spoken"
+    },
+    {
+      "to": "arabic-script",
+      "because": "Also joins its letters and runs from right to left"
+    }
+  ],
+  "image": {
+    "path": "/art/nko-script.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

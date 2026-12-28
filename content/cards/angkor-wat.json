@@ -1,0 +1,60 @@
+{
+  "slug": "angkor-wat",
+  "name": "Angkor Wat",
+  "kind": "landmark",
+  "world": "countries",
+  "album": "landmarks",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A huge stone temple in Cambodia, built by a Khmer king about 900 years ago.",
+  "facts": [
+    {
+      "id": "size",
+      "text": "It is the largest religious structure in the world. Its grounds cover an area of more than 160 hectares.",
+      "asOf": null,
+      "sources": ["angkor-wat-gwr", "angkor-wat-natgeo"],
+      "reviewerNote": "By area: Guinness gives 162.6 hectares. This is the temple site, not the much larger Angkor park."
+    },
+    {
+      "id": "paintings",
+      "text": "In 2014, scientists showed about 200 paintings on its walls that visitors had walked past without seeing.",
+      "asOf": null,
+      "sources": ["angkor-wat-antiquity", "angkor-wat-archaeology"],
+      "reviewerNote": "The faint paint was made clear by changing the colours in digital photos. They show boats, animals and buildings. Some may be later graffiti."
+    },
+    {
+      "id": "faiths",
+      "text": "It was built as a Hindu temple for the god Vishnu. Later, it became a place for Buddhists.",
+      "asOf": null,
+      "sources": ["angkor-wat-natgeo", "angkor-wat-history"],
+      "reviewerNote": "Sources date the change anywhere from the late 1100s to the 1300s, so the card gives no date."
+    }
+  ],
+  "question": {
+    "factId": "paintings",
+    "text": "What did scientists find on the temple walls with the help of digital photos?",
+    "correct": "Faint old paintings",
+    "wrong": ["Tiny gold coins", "Hidden stone doors"]
+  },
+  "connections": [
+    {
+      "to": "cambodia",
+      "because": "The temple is shown on the country's flag"
+    },
+    {
+      "to": "khmer-script",
+      "because": "The script used in Cambodia"
+    },
+    {
+      "to": "borobudur",
+      "because": "Another great temple in Southeast Asia"
+    }
+  ],
+  "image": {
+    "path": "/art/angkor-wat.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "australia",
+  "name": "Australia",
+  "kind": "country",
+  "world": "countries",
+  "album": "countries-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A country that is also a continent, with animals and landscapes found nowhere else.",
+  "facts": [
+    {
+      "id": "wombats",
+      "text": "Wombats, furry animals from Australia, make droppings shaped like cubes.",
+      "asOf": null,
+      "sources": ["australia-utas", "australia-nova-wombat"],
+      "reviewerNote": null
+    },
+    {
+      "id": "fence",
+      "text": "Australia has the world's longest fence. It is over 5,500 km long and keeps wild dogs called dingoes away from sheep.",
+      "asOf": null,
+      "sources": ["australia-guinness-fence", "australia-nhm-fence"],
+      "reviewerNote": "Lengths differ: Guinness gives 5,531 km, many others 5,614 km, and parts are being extended. 'Over 5,500' covers both. Check that a source here states the purpose."
+    },
+    {
+      "id": "stromatolites",
+      "text": "At Shark Bay, tiny living things build rocky mounds called stromatolites. They are among the oldest forms of life on Earth.",
+      "asOf": null,
+      "sources": ["australia-unesco-shark-bay"],
+      "reviewerNote": "UNESCO calls stromatolites the oldest form of life on Earth. The card says 'among the oldest'. The kind of life is ancient, not these particular mounds."
+    }
+  ],
+  "question": {
+    "factId": "wombats",
+    "text": "What shape are wombat droppings?",
+    "correct": "Cubes",
+    "wrong": ["Rings", "Stars"]
+  },
+  "connections": [
+    {
+      "to": "sydney-opera-house",
+      "because": "A famous building in Sydney, Australia"
+    },
+    {
+      "to": "canva",
+      "because": "A design company that started in Australia"
+    },
+    {
+      "to": "english",
+      "because": "The language most people speak at home"
+    }
+  ],
+  "image": {
+    "path": "/art/australia.svg",
+    "credit": "Flag of Australia, from flag-icons by Panayiotis Lipiridis",
+    "licence": "MIT"
+  }
+}

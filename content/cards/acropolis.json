@@ -1,0 +1,60 @@
+{
+  "slug": "acropolis",
+  "name": "Acropolis of Athens",
+  "kind": "landmark",
+  "world": "countries",
+  "album": "landmarks",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A rocky hill above Athens, Greece, with ancient temples on top. The largest is the Parthenon.",
+  "facts": [
+    {
+      "id": "uses",
+      "text": "The Parthenon was built as a temple to the goddess Athena. Later it was a church, and then a mosque.",
+      "asOf": null,
+      "sources": ["acropolis-nova-uses", "acropolis-google-uses", "acropolis-historytoday"],
+      "reviewerNote": "Dates of the changes are debated, so none are given: a church from about the sixth century, a mosque from about 1460 to 1470."
+    },
+    {
+      "id": "paint",
+      "text": "The Parthenon's sculptures look white today, but they were once painted. Scientists found traces of blue and other colours.",
+      "asOf": null,
+      "sources": ["acropolis-kcl-paint", "acropolis-smithsonian-paint"],
+      "reviewerNote": "King's College London took part in the 2023 study, which looked at the sculptures now in the British Museum."
+    },
+    {
+      "id": "curves",
+      "text": "The Parthenon looks straight, but its platform curves gently upwards. The building has almost no straight lines.",
+      "asOf": null,
+      "sources": ["acropolis-smithsonian-curves", "acropolis-sciam-curves", "acropolis-irishtimes-curves"],
+      "reviewerNote": "The curves are agreed. The reason is not: a 2026 study disputes the old idea that they correct how the eye sees. The card gives no reason."
+    }
+  ],
+  "question": {
+    "factId": "paint",
+    "text": "How did the Parthenon's sculptures look when they were new?",
+    "correct": "Painted in colours",
+    "wrong": ["Left plain white", "Covered in black tar"]
+  },
+  "connections": [
+    {
+      "to": "greece",
+      "because": "Above the capital, Athens"
+    },
+    {
+      "to": "hagia-sophia",
+      "because": "Has also been both a church and a mosque"
+    },
+    {
+      "to": "greek",
+      "because": "The language of Athens, then and now"
+    }
+  ],
+  "image": {
+    "path": "/art/acropolis.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

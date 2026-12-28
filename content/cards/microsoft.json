@@ -1,0 +1,60 @@
+{
+  "slug": "microsoft",
+  "name": "Microsoft",
+  "kind": "company",
+  "world": "companies",
+  "album": "technology-giants",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "The American company behind Windows, Word and the Xbox games console.",
+  "facts": [
+    {
+      "id": "start",
+      "text": "Microsoft began in Albuquerque, New Mexico, in 1975. It wrote software for an early home computer called the Altair 8800.",
+      "asOf": null,
+      "sources": ["microsoft-1975", "microsoft-historylink"],
+      "reviewerNote": null
+    },
+    {
+      "id": "hill",
+      "text": "The green hill and blue sky on the Windows XP screen are a real place in California. A photographer took the picture in 1996.",
+      "asOf": null,
+      "sources": ["microsoft-bliss-pcworld", "microsoft-bliss-abc7"],
+      "reviewerNote": "The photographer was Charles O'Rear; the hill is in Sonoma County. Most sources say January 1996, one says June."
+    },
+    {
+      "id": "quiet",
+      "text": "Microsoft built a room so quiet that it held the world record for the quietest place from 2015 to 2021.",
+      "asOf": null,
+      "sources": ["microsoft-quiet-2015", "microsoft-quiet-2024"],
+      "reviewerNote": "Many articles still call it the quietest place. Guinness says Orfield Laboratories took the record back in 2021."
+    }
+  ],
+  "question": {
+    "factId": "hill",
+    "text": "What is the green hill in the famous Windows XP picture?",
+    "correct": "A real place in California",
+    "wrong": ["A painting from the 1990s", "A scene drawn by computer"]
+  },
+  "connections": [
+    {
+      "to": "united-states",
+      "because": "Its home country"
+    },
+    {
+      "to": "intel",
+      "because": "Many Windows computers run on Intel chips"
+    },
+    {
+      "to": "nokia",
+      "because": "Microsoft bought its phone business in 2014"
+    }
+  ],
+  "image": {
+    "path": "/art/microsoft.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

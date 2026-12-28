@@ -1,0 +1,60 @@
+{
+  "slug": "armenian-alphabet",
+  "name": "Armenian alphabet",
+  "kind": "writing system",
+  "world": "languages",
+  "album": "writing-systems",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "Letters made especially for the Armenian language, and still used after more than 1,600 years.",
+  "facts": [
+    {
+      "id": "mashtots",
+      "text": "A scholar called Mesrop Mashtots created the alphabet in the year 405, with one letter for each sound.",
+      "asOf": null,
+      "sources": ["armenian-alphabet-unesco", "armenian-alphabet-panorama"],
+      "reviewerNote": "UNESCO gives 405. Some letters were added later, in the Middle Ages."
+    },
+    {
+      "id": "numbers",
+      "text": "Armenian letters could also be numbers. People added the values of the letters to write a number or a year.",
+      "asOf": null,
+      "sources": ["armenian-alphabet-unesco", "armenian-alphabet-princeton"],
+      "reviewerNote": "The UNESCO page says letters were used as numbers. The Princeton-hosted library guide shows how years were written. Today Armenians use the usual digits."
+    },
+    {
+      "id": "monument",
+      "text": "In 2005 the alphabet turned 1,600. Armenia marked it with a park of 39 large letters carved from stone.",
+      "asOf": null,
+      "sources": ["armenian-alphabet-atlas", "armenian-alphabet-amusingplanet"],
+      "reviewerNote": "Near the village of Artashavan, by Mount Aragats. One source gives 2007. Some people count 38 letters, not 39."
+    }
+  ],
+  "question": {
+    "factId": "monument",
+    "text": "What do 39 large carved stones near a village in Armenia show?",
+    "correct": "Letters",
+    "wrong": ["Kings", "Animals"]
+  },
+  "connections": [
+    {
+      "to": "georgian-scripts",
+      "because": "The script of Armenia's northern neighbour"
+    },
+    {
+      "to": "georgia",
+      "because": "Armenia and Georgia share a border"
+    },
+    {
+      "to": "hangul",
+      "because": "Another alphabet made for one language"
+    }
+  ],
+  "image": {
+    "path": "/art/armenian-alphabet.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

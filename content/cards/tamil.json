@@ -1,0 +1,60 @@
+{
+  "slug": "tamil",
+  "name": "Tamil",
+  "kind": "language",
+  "world": "languages",
+  "album": "languages-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "An old South Asian language with a very long written history.",
+  "facts": [
+    {
+      "id": "tombs",
+      "text": "Nearly 2,000 years ago, a visitor called Cikai Korran wrote his name in Tamil on the walls of Egyptian royal tombs.",
+      "asOf": null,
+      "sources": ["tamil-livescience", "tamil-archaeology"],
+      "reviewerNote": "Old Tamil, in the Tamil-Brahmi script, dated to the first to third centuries. Presented at a conference in February 2026. Check that 'nearly 2,000 years' fits his own inscriptions."
+    },
+    {
+      "id": "classical",
+      "text": "In 2004, Tamil became the first language to be named a \"classical language\" by India's government.",
+      "asOf": null,
+      "sources": ["tamil-pib", "tamil-lgpolicy"],
+      "reviewerNote": "Official date 12 October 2004. Other languages, including Sanskrit, received the status later."
+    },
+    {
+      "id": "catamaran",
+      "text": "The English word \"catamaran\" comes from Tamil. The Tamil words mean \"tie\" and \"wood\".",
+      "asOf": null,
+      "sources": ["tamil-mw", "tamil-proofreading", "tamil-dictionary"],
+      "reviewerNote": "The first boats with this name were rafts of logs tied together, not the two-hulled boats of today."
+    }
+  ],
+  "question": {
+    "factId": "tombs",
+    "text": "Where did a visitor write his name in Tamil nearly 2,000 years ago?",
+    "correct": "In Egyptian tombs",
+    "wrong": ["In Greek temples", "In Chinese caves"]
+  },
+  "connections": [
+    {
+      "to": "tamil-script",
+      "because": "The script used to write it"
+    },
+    {
+      "to": "india",
+      "because": "One of the languages listed in India's constitution"
+    },
+    {
+      "to": "mandarin-chinese",
+      "because": "Both are official languages of Singapore"
+    }
+  ],
+  "image": {
+    "path": "/art/tamil.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

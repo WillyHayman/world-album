@@ -1,0 +1,60 @@
+{
+  "slug": "new-zealand",
+  "name": "New Zealand",
+  "kind": "country",
+  "world": "countries",
+  "album": "countries-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "An island country in the South Pacific, known in Māori as Aotearoa.",
+  "facts": [
+    {
+      "id": "vote",
+      "text": "In 1893, New Zealand became the first self-governing country to let all adult women vote for parliament.",
+      "asOf": null,
+      "sources": ["new-zealand-nzhistory", "new-zealand-auckland"],
+      "reviewerNote": "'Self-governing' matters: New Zealand was still a British colony, and some smaller places gave women the vote earlier. Women could not stand for parliament until 1919."
+    },
+    {
+      "id": "bats",
+      "text": "Bats are the only land mammals native to New Zealand. Two kinds live there today.",
+      "asOf": null,
+      "sources": ["new-zealand-doc-bats"],
+      "reviewerNote": "'Land' matters, because native seals also live on the coast. A third kind of bat has probably died out."
+    },
+    {
+      "id": "long-name",
+      "text": "A hill in New Zealand has a Māori name with 85 letters. People call it Taumata for short.",
+      "asOf": null,
+      "sources": ["new-zealand-guinness-name", "new-zealand-tourism-name", "new-zealand-atlas-name"],
+      "reviewerNote": "Often called the world's longest place name, but Guinness now gives that record to Bangkok's official name (168 letters), so the card claims no record. Longer and shorter versions exist."
+    }
+  ],
+  "question": {
+    "factId": "bats",
+    "text": "What are the only land mammals native to New Zealand?",
+    "correct": "Bats",
+    "wrong": ["Rabbits", "Hedgehogs"]
+  },
+  "connections": [
+    {
+      "to": "maori",
+      "because": "An official language of New Zealand"
+    },
+    {
+      "to": "english",
+      "because": "The language most people speak every day"
+    },
+    {
+      "to": "iceland",
+      "because": "Another island country with volcanoes and hot springs"
+    }
+  ],
+  "image": {
+    "path": "/art/new-zealand.svg",
+    "credit": "Flag of New Zealand, from flag-icons by Panayiotis Lipiridis",
+    "licence": "MIT"
+  }
+}

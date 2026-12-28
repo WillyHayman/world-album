@@ -1,0 +1,60 @@
+{
+  "slug": "vinted",
+  "name": "Vinted",
+  "kind": "company",
+  "world": "companies",
+  "album": "startup-unicorns",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "An app from Lithuania where people buy and sell second-hand clothes and other things.",
+  "facts": [
+    {
+      "id": "move",
+      "text": "In 2008 Milda Mitkutė was moving home and had too many clothes. A friend built a website so she could give them away.",
+      "asOf": null,
+      "sources": ["vinted-about", "vinted-yahoo"],
+      "reviewerNote": "The friend, Justas Janauskas, became her co-founder. Accounts differ on whether they talked at a party or in a bar."
+    },
+    {
+      "id": "france",
+      "text": "In early 2025, people in France got more clothes from Vinted than from any shop or other website, by number of items sold.",
+      "asOf": "2025-03",
+      "sources": ["vinted-ecommerce", "vinted-fashionunited"],
+      "reviewerNote": "Both report a study by the Institut Français de la Mode for January to March 2025, ranking sellers by volume. The study itself was not found. Some outlets wrongly say by value."
+    },
+    {
+      "id": "billion",
+      "text": "In 2019 it became the first new technology company from Lithuania to be valued at 1 billion euros.",
+      "asOf": "2019-11",
+      "sources": ["vinted-lrt", "vinted-star"],
+      "reviewerNote": "Still private: some of its shares were sold to investors in April 2026, and talks about more were reported later in the year."
+    }
+  ],
+  "question": {
+    "factId": "move",
+    "text": "Why did a Vinted founder have clothes to give away in 2008?",
+    "correct": "She was moving home",
+    "wrong": ["She was closing a shop", "She was leaving school"]
+  },
+  "connections": [
+    {
+      "to": "france",
+      "because": "It sold more clothes there than anyone else in early 2025"
+    },
+    {
+      "to": "bolt",
+      "because": "From Estonia, another Baltic country"
+    },
+    {
+      "to": "revolut",
+      "because": "It got a banking licence in Lithuania, Vinted's home, in 2018"
+    }
+  ],
+  "image": {
+    "path": "/art/vinted.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

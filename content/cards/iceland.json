@@ -1,0 +1,60 @@
+{
+  "slug": "iceland",
+  "name": "Iceland",
+  "kind": "country",
+  "world": "countries",
+  "album": "countries-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "An island country in the North Atlantic, with volcanoes, glaciers and hot springs.",
+  "facts": [
+    {
+      "id": "heating",
+      "text": "About 85 percent of houses in Iceland are heated with natural heat from under the ground.",
+      "asOf": "2026-12",
+      "sources": ["iceland-gov-energy"],
+      "reviewerNote": "The government page gives about 85 percent. Other sources say about 90 percent. Check the date of the figure on the page."
+    },
+    {
+      "id": "mosquitoes",
+      "text": "The first mosquitoes in Iceland's nature were found in October 2025. A man caught three with ropes soaked in sweet wine.",
+      "asOf": null,
+      "sources": ["iceland-cbs-mosquito", "iceland-smithsonian-mosquito", "iceland-npr-mosquito"],
+      "reviewerNote": "One mosquito was found on an aircraft at Keflavík airport many years earlier, so the card says 'in nature'. The ropes were meant for moths. Check that two sources mention them."
+    },
+    {
+      "id": "althing",
+      "text": "From the year 930, people from all over Iceland met outdoors at Thingvellir to make laws.",
+      "asOf": null,
+      "sources": ["iceland-unesco-thingvellir"],
+      "reviewerNote": "The year 930 is the traditional date. Often called the oldest parliament in the world, which is debated and not claimed here."
+    }
+  ],
+  "question": {
+    "factId": "heating",
+    "text": "How are most homes in Iceland heated?",
+    "correct": "With underground heat",
+    "wrong": ["With wood fires", "With coal fires"]
+  },
+  "connections": [
+    {
+      "to": "latin-alphabet",
+      "because": "Icelandic uses it, with extra letters such as þ and ð"
+    },
+    {
+      "to": "finland",
+      "because": "Another of the Nordic countries"
+    },
+    {
+      "to": "new-zealand",
+      "because": "Another island country with volcanoes and hot springs"
+    }
+  ],
+  "image": {
+    "path": "/art/iceland.svg",
+    "credit": "Flag of Iceland, redrawn from the official design",
+    "licence": "See credit"
+  }
+}

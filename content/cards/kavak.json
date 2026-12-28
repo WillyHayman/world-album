@@ -1,0 +1,60 @@
+{
+  "slug": "kavak",
+  "name": "Kavak",
+  "kind": "company",
+  "world": "companies",
+  "album": "startup-unicorns",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A company from Mexico that buys, repairs and sells used cars.",
+  "facts": [
+    {
+      "id": "first-car",
+      "text": "Founder Carlos García Ottati bought a used car in Mexico. It had legal and mechanical problems, so he started Kavak.",
+      "asOf": null,
+      "sources": ["kavak-anniversary", "kavak-oxford", "kavak-mbn"],
+      "reviewerNote": "The company's own pages say he tried to buy a used car and had a painful experience. Check which source gives the legal and mechanical problems."
+    },
+    {
+      "id": "tree",
+      "text": "Kavak says it is named after a tree. In Turkish, the word kavak means poplar, a tall tree.",
+      "asOf": null,
+      "sources": ["kavak-name", "kavak-tureng"],
+      "reviewerNote": "The company blog says the name stands for a kind of tree found in many parts of the world, but does not mention Turkish. A second company blog explains the name as trust, safety and simplicity. That one is kavak.com/mx/blog/que-significa-kavak-kavak. If the cited page does not mention the tree, look there."
+    },
+    {
+      "id": "check",
+      "text": "The company says it checks 240 points on each car, from the brakes to the engine.",
+      "asOf": "2024-02",
+      "sources": ["kavak-emol", "kavak-sensor", "kavak-mx-about"],
+      "reviewerNote": "The company's own claim. Kavak was still private in 2026 and raised 300 million US dollars in February. Reported value: 2.2 billion US dollars in March 2025. Unicorn cards are rechecked every three months."
+    }
+  ],
+  "question": {
+    "factId": "tree",
+    "text": "What does the word kavak mean in Turkish?",
+    "correct": "A tree",
+    "wrong": ["A road", "A wheel"]
+  },
+  "connections": [
+    {
+      "to": "mexico",
+      "because": "The country where Kavak began"
+    },
+    {
+      "to": "turkish",
+      "because": "The language where kavak means poplar"
+    },
+    {
+      "to": "brazil",
+      "because": "Kavak opened there in 2021"
+    }
+  ],
+  "image": {
+    "path": "/art/kavak.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

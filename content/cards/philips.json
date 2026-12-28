@@ -1,0 +1,60 @@
+{
+  "slug": "philips",
+  "name": "Philips",
+  "kind": "company",
+  "world": "companies",
+  "album": "technology-giants",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A Dutch company that started with light bulbs and now makes equipment for hospitals and homes.",
+  "facts": [
+    {
+      "id": "cassette",
+      "text": "The Philips engineer behind the cassette tape first planned its size with a block of wood that fitted in his jacket pocket.",
+      "asOf": null,
+      "sources": ["philips-cassette", "philips-museum-sound"],
+      "reviewerNote": "The engineer was Lou Ottens; the cassette was shown in Berlin in 1963. Check whether the block set the size of the cassette or of its pocket recorder."
+    },
+    {
+      "id": "football",
+      "text": "The Dutch football club PSV began in 1913 as a sports club for Philips workers. Outsiders could not join until 1928.",
+      "asOf": null,
+      "sources": ["philips-psv", "philips-museum-psv"],
+      "reviewerNote": "PSV stands for Philips Sport Vereniging, Philips Sports Association."
+    },
+    {
+      "id": "xray",
+      "text": "In the First World War, Dutch doctors asked Philips to repair their X-ray tubes. It then started making its own.",
+      "asOf": null,
+      "sources": ["philips-xray"],
+      "reviewerNote": "Philips pages give 1918 or 1919 for its first own tubes, so the card gives no year."
+    }
+  ],
+  "question": {
+    "factId": "cassette",
+    "text": "What did a Philips engineer use to plan the size of the cassette tape?",
+    "correct": "A block of wood",
+    "wrong": ["A bar of soap", "A box of matches"]
+  },
+  "connections": [
+    {
+      "to": "netherlands",
+      "because": "Its home country"
+    },
+    {
+      "to": "sony",
+      "because": "The two companies developed the compact disc together"
+    },
+    {
+      "to": "tsmc",
+      "because": "Philips was an early investor in it"
+    }
+  ],
+  "image": {
+    "path": "/art/philips.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

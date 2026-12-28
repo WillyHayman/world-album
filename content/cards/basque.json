@@ -1,0 +1,60 @@
+{
+  "slug": "basque",
+  "name": "Basque",
+  "kind": "language",
+  "world": "languages",
+  "album": "languages-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A language spoken around the western Pyrenees, in parts of Spain and France. Its speakers call it Euskara.",
+  "facts": [
+    {
+      "id": "isolate",
+      "text": "Basque is not related to any other living language that we know of. Experts call it a language isolate.",
+      "asOf": null,
+      "sources": ["basque-etxepare"],
+      "reviewerNote": "Aquitanian, a language of about 2,000 years ago, may be its ancestor. That is why the text says 'living'."
+    },
+    {
+      "id": "iceland",
+      "text": "In the 1600s, Basque whale hunters worked near Iceland. Icelanders made lists of Basque words to talk with them.",
+      "asOf": null,
+      "sources": ["basque-jona", "basque-sss"],
+      "reviewerNote": "The surviving lists are copies from about 1700 and later. Sources disagree on how many lists there are."
+    },
+    {
+      "id": "korrika",
+      "text": "Every two years, runners cross the Basque Country day and night for 11 days to support the language.",
+      "asOf": null,
+      "sources": ["basque-korrika", "basque-etxepare-korrika"],
+      "reviewerNote": "The run is called Korrika and raises money for Basque lessons for adults. The 2026 run was about 2,175 km. The first was in 1980."
+    }
+  ],
+  "question": {
+    "factId": "iceland",
+    "text": "Which visitors to Iceland spoke Basque in the 1600s?",
+    "correct": "Whale hunters",
+    "wrong": ["Gold miners", "Castle builders"]
+  },
+  "connections": [
+    {
+      "to": "iceland",
+      "because": "Icelanders once wrote lists of Basque words"
+    },
+    {
+      "to": "france",
+      "because": "Basque is spoken in the south-west of France"
+    },
+    {
+      "to": "spanish",
+      "because": "Many Basque speakers also speak Spanish"
+    }
+  ],
+  "image": {
+    "path": "/art/basque.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

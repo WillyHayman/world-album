@@ -1,0 +1,60 @@
+{
+  "slug": "wave",
+  "name": "Wave",
+  "kind": "company",
+  "world": "companies",
+  "album": "startup-unicorns",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A company that lets people in several African countries keep and send money by phone. Its service began in Senegal.",
+  "facts": [
+    {
+      "id": "penguin",
+      "text": "Wave's mascot is a penguin. It is a familiar sight in Senegal.",
+      "asOf": null,
+      "sources": ["wave-row", "wave-lpj"],
+      "reviewerNote": "A black penguin on blue. No source explains why a penguin was chosen."
+    },
+    {
+      "id": "card",
+      "text": "People without a smartphone can use Wave too. They get a card with a square code that a Wave agent scans.",
+      "asOf": null,
+      "sources": ["wave-qz", "wave-lpj"],
+      "reviewerNote": "The square code is a QR code. Check that the card is still offered in 2026."
+    },
+    {
+      "id": "fee",
+      "text": "It costs nothing to put money into Wave or take it out. Sending money to another person costs 1%.",
+      "asOf": "2026-12",
+      "sources": ["wave-home", "wave-techcabal"],
+      "reviewerNote": "Check the current fee, which may differ by country. Wave was last valued in public at 1.7 billion US dollars in September 2021. No listing or sale was found as of December 2026. Do not confuse it with Wave Money in Myanmar. Unicorn cards are rechecked every three months."
+    }
+  ],
+  "question": {
+    "factId": "penguin",
+    "text": "Which animal is the mascot of Wave?",
+    "correct": "A penguin",
+    "wrong": ["A dolphin", "A pelican"]
+  },
+  "connections": [
+    {
+      "to": "stripe",
+      "because": "Stripe was one of the investors in Wave in 2021"
+    },
+    {
+      "to": "french",
+      "because": "An official language in Ivory Coast, where Wave also works"
+    },
+    {
+      "to": "flutterwave",
+      "because": "Another company that works with payments in Africa"
+    }
+  ],
+  "image": {
+    "path": "/art/wave.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

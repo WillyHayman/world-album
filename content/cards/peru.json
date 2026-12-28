@@ -50,6 +50,10 @@
     {
       "to": "rappi",
       "because": "This Colombian app also delivers in Peru"
+    },
+    {
+      "to": "spanish",
+      "because": "An official language of Peru"
     }
   ],
   "image": {

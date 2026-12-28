@@ -1,0 +1,60 @@
+{
+  "slug": "georgian",
+  "name": "Georgian",
+  "kind": "language",
+  "world": "languages",
+  "album": "languages-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "The language of Georgia, a country between the Black Sea and the Caucasus Mountains.",
+  "facts": [
+    {
+      "id": "mama",
+      "text": "In Georgian, \"mama\" means father. The word for mother is \"deda\".",
+      "asOf": null,
+      "sources": ["georgian-filkult", "georgian-madloba", "georgian-ling"],
+      "reviewerNote": "The first source is a 2021 research article about the word 'mama'."
+    },
+    {
+      "id": "twenties",
+      "text": "Georgian counts in twenties. Forty is \"two twenties\", and sixty is \"three twenties\".",
+      "asOf": null,
+      "sources": ["georgian-mpi", "georgian-wals", "georgian-numbers"],
+      "reviewerNote": "True for numbers up to 99. Larger numbers use hundreds, so linguists call the system mixed. Forty is ormotsi and sixty is samotsi. Confirm these with a Georgian speaker."
+    },
+    {
+      "id": "consonants",
+      "text": "A Georgian word can begin with up to seven consonants in a row, with no vowel between them.",
+      "asOf": null,
+      "sources": ["georgian-cambridge"],
+      "reviewerNote": "Some popular pages say eight, using the word gvprtskvni. The study says up to seven."
+    }
+  ],
+  "question": {
+    "factId": "mama",
+    "text": "What does the word \"mama\" mean in Georgian?",
+    "correct": "Father",
+    "wrong": ["Mother", "Grandmother"]
+  },
+  "connections": [
+    {
+      "to": "georgia",
+      "because": "Georgian is the official language"
+    },
+    {
+      "to": "georgian-scripts",
+      "because": "The letters used to write Georgian"
+    },
+    {
+      "to": "french",
+      "because": "French also builds some numbers from twenties"
+    }
+  ],
+  "image": {
+    "path": "/art/georgian.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

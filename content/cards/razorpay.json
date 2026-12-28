@@ -1,0 +1,56 @@
+{
+  "slug": "razorpay",
+  "name": "Razorpay",
+  "kind": "company",
+  "world": "companies",
+  "album": "startup-unicorns",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A company from India that helps businesses take payments online.",
+  "facts": [
+    {
+      "id": "crowdfunding",
+      "text": "Its founders first wanted to build a website to raise money for good causes. Taking payments online was too hard.",
+      "asOf": null,
+      "sources": ["razorpay-inc42", "razorpay-yc", "razorpay-entrepreneur"],
+      "reviewerNote": "Sources give 2013 or 2014 for this first project. That difficulty led them to build Razorpay."
+    },
+    {
+      "id": "banks",
+      "text": "Co-founder Harshil Mathur says that nearly 100 banks turned Razorpay down at the start.",
+      "asOf": null,
+      "sources": ["razorpay-bt", "razorpay-ys"],
+      "reviewerNote": null
+    },
+    {
+      "id": "malaysia",
+      "text": "In 2022, it made its first move outside India: it bought most of Curlec, a payments company in Malaysia.",
+      "asOf": null,
+      "sources": ["razorpay-curlec", "razorpay-bt-curlec"],
+      "reviewerNote": "STATUS: still private on 28 December 2026, but it filed updated papers for a stock market listing in early December 2026, and reports expect the listing between January and March 2027. Check before publishing."
+    }
+  ],
+  "question": {
+    "factId": "banks",
+    "text": "About how many banks said no to Razorpay at the start?",
+    "correct": "Nearly 100",
+    "wrong": ["Nearly 10", "Nearly 1,000"]
+  },
+  "connections": [
+    {
+      "to": "india",
+      "because": "Its home country"
+    },
+    {
+      "to": "stripe",
+      "because": "Another company that helps businesses take payments online"
+    }
+  ],
+  "image": {
+    "path": "/art/razorpay.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

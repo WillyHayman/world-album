@@ -1,0 +1,60 @@
+{
+  "slug": "tamil-script",
+  "name": "Tamil script",
+  "kind": "writing system",
+  "world": "languages",
+  "album": "writing-systems",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A rounded script used to write Tamil in India, Sri Lanka and beyond.",
+  "facts": [
+    {
+      "id": "leaves",
+      "text": "Tamil letters may be rounded because people once wrote on palm leaves. Straight lines could tear the leaves.",
+      "asOf": null,
+      "sources": ["tamil-script-openlearn", "tamil-script-rishikesh"],
+      "reviewerNote": "A common explanation, not proven, so 'may' is deliberate. The second source is a personal site; a museum or library page would be stronger."
+    },
+    {
+      "id": "numbers",
+      "text": "It has a special sign for the number 10, another for 100 and another for 1,000. Each is a single character.",
+      "asOf": null,
+      "sources": ["tamil-script-unicode", "tamil-script-numbers"],
+      "reviewerNote": "Traditional signs: ௰, ௱ and ௲. An encyclopedia says they are now rare in daily use; a Tamil speaker could confirm."
+    },
+    {
+      "id": "count",
+      "text": "The full Tamil letter chart has 247 letters. Most join one of 18 consonants with one of 12 vowels.",
+      "asOf": null,
+      "sources": ["tamil-script-learntamil", "tamil-script-academy", "tamil-script-openlearn"],
+      "reviewerNote": "12 vowels, 18 consonants, 216 combinations and one special sign. Six extra letters for borrowed sounds are not counted. The Open University page supports 12, 18 and one; only learning sites were found for 247."
+    }
+  ],
+  "question": {
+    "factId": "leaves",
+    "text": "What did people once write Tamil on?",
+    "correct": "Palm leaves",
+    "wrong": ["Silk cloth", "Sheep skin"]
+  },
+  "connections": [
+    {
+      "to": "tamil",
+      "because": "Used to write the Tamil language"
+    },
+    {
+      "to": "khmer-script",
+      "because": "Both were once written on palm leaves"
+    },
+    {
+      "to": "india",
+      "because": "Seen on signs in the state of Tamil Nadu"
+    }
+  ],
+  "image": {
+    "path": "/art/tamil-script.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "celonis",
+  "name": "Celonis",
+  "kind": "company",
+  "world": "companies",
+  "album": "startup-unicorns",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A German company whose software shows how work really moves through an organisation, step by step.",
+  "facts": [
+    {
+      "id": "name",
+      "text": "The name comes from Zelos, a figure in Greek myths who stands for eager effort. The founders changed the Z to a C.",
+      "asOf": null,
+      "sources": ["celonis-blog", "celonis-munich"],
+      "reviewerNote": "Celonis writes the god's name as Celos. Munich Startup writes Zelos and says the C was chosen just before the company was registered. Check which Celonis page tells this."
+    },
+    {
+      "id": "broadcaster",
+      "text": "Three students in Munich found the idea in 2011, while helping a German broadcaster improve its customer service.",
+      "asOf": null,
+      "sources": ["celonis-tum", "celonis-contrary"],
+      "reviewerNote": "The broadcaster is Bayerischer Rundfunk. The search summary did not say which page names it."
+    },
+    {
+      "id": "traces",
+      "text": "Each step of work on a computer leaves a digital trace. Celonis joins these traces into a map of what really happened.",
+      "asOf": null,
+      "sources": ["celonis-how"],
+      "reviewerNote": "The method is called process mining. Celonis did not invent it. Celonis was still private on 21 December 2026, but a listing was being discussed. Recheck before publishing."
+    }
+  ],
+  "question": {
+    "factId": "name",
+    "text": "Which old stories gave Celonis its name?",
+    "correct": "Greek myths",
+    "wrong": ["Norse myths", "Egyptian myths"]
+  },
+  "connections": [
+    {
+      "to": "greece",
+      "because": "Its name comes from a figure in Greek myths"
+    },
+    {
+      "to": "sap",
+      "because": "Another German company that makes software for business"
+    },
+    {
+      "to": "deepl",
+      "because": "Another software company from Germany"
+    }
+  ],
+  "image": {
+    "path": "/art/celonis.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

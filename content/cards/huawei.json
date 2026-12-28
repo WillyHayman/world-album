@@ -1,0 +1,60 @@
+{
+  "slug": "huawei",
+  "name": "Huawei",
+  "kind": "company",
+  "world": "companies",
+  "album": "technology-giants",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A Chinese company that makes phones and the equipment behind phone networks.",
+  "facts": [
+    {
+      "id": "agent",
+      "text": "Huawei began in Shenzhen in 1987. It first sold office phone switches made by a Hong Kong company.",
+      "asOf": null,
+      "sources": ["huawei-milestones"],
+      "reviewerNote": "The product was the private branch exchange (PBX), which connects phone calls inside a building."
+    },
+    {
+      "id": "campus",
+      "text": "One Huawei campus has 12 areas, each designed to look like a different European town. A tram links them.",
+      "asOf": null,
+      "sources": ["huawei-ox-horn", "huawei-rappler"],
+      "reviewerNote": "The Ox Horn campus in Dongguan. Lists of the 12 places differ between sources."
+    },
+    {
+      "id": "everest",
+      "text": "In 2020, Huawei and China Mobile set up a 5G station on Mount Everest, 6,500 metres above sea level.",
+      "asOf": null,
+      "sources": ["huawei-telecoms", "huawei-rcr", "huawei-comsoc"],
+      "reviewerNote": "At the forward camp, not the summit. Some reports call it the highest 5G station. The card does not repeat that claim."
+    }
+  ],
+  "question": {
+    "factId": "campus",
+    "text": "What do the 12 areas of one Huawei campus look like?",
+    "correct": "European towns",
+    "wrong": ["Space stations", "Desert villages"]
+  },
+  "connections": [
+    {
+      "to": "ericsson",
+      "because": "Both build equipment for mobile networks"
+    },
+    {
+      "to": "chinese-characters",
+      "because": "Its name is written 华为"
+    },
+    {
+      "to": "alhambra",
+      "because": "One area of its campus is modelled on Granada, the Alhambra's city"
+    }
+  ],
+  "image": {
+    "path": "/art/huawei.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

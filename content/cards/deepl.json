@@ -1,0 +1,60 @@
+{
+  "slug": "deepl",
+  "name": "DeepL",
+  "kind": "company",
+  "world": "companies",
+  "album": "startup-unicorns",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A German company that makes a tool for translating text, documents and speech.",
+  "facts": [
+    {
+      "id": "iceland",
+      "text": "In 2017, DeepL trained its translator on a supercomputer in Iceland. Its power came from water and from heat under the ground.",
+      "asOf": null,
+      "sources": ["deepl-dcd", "deepl-insidehpc", "deepl-top500"],
+      "reviewerNote": "The computer stood in the Verne Global data centre. DeepL later added one in Sweden. Not known if it still uses Iceland."
+    },
+    {
+      "id": "founder",
+      "text": "Its founder, Jarek Kutylowski, was born in Poland. At about 12 he moved to Germany and started school without knowing German.",
+      "asOf": null,
+      "sources": ["deepl-tnw", "deepl-pulse"],
+      "reviewerNote": "His first name is also written Jaroslaw. Other people founded Linguee, the dictionary company DeepL grew out of."
+    },
+    {
+      "id": "languages",
+      "text": "In November 2025 DeepL announced about 70 more languages at once. That brought its total to over 100.",
+      "asOf": "2025-11",
+      "sources": ["deepl-languages", "deepl-seventy"],
+      "reviewerNote": "At first the new languages were a test version for business customers. DeepL's chief executive played down talk of a stock market listing in 2026. One eToro page says it had listed; nothing else supports that."
+    }
+  ],
+  "question": {
+    "factId": "iceland",
+    "text": "In 2017, which country was home to the supercomputer that trained DeepL?",
+    "correct": "Iceland",
+    "wrong": ["Norway", "Canada"]
+  },
+  "connections": [
+    {
+      "to": "iceland",
+      "because": "It trained its translator on a supercomputer there"
+    },
+    {
+      "to": "japanese",
+      "because": "DeepL added this language in 2020"
+    },
+    {
+      "to": "nvidia",
+      "because": "Its later supercomputer in Sweden uses Nvidia technology"
+    }
+  ],
+  "image": {
+    "path": "/art/deepl.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "sagrada-familia",
+  "name": "Sagrada Família",
+  "kind": "landmark",
+  "world": "countries",
+  "album": "landmarks",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A church in Barcelona designed by Antoni Gaudí. Work began in 1882 and was still going on in 2026.",
+  "facts": [
+    {
+      "id": "tallest",
+      "text": "In February 2026, its central tower reached 172.5 metres. That made it the tallest church in the world.",
+      "asOf": "2026-02",
+      "sources": ["sagrada-familia-natgeo", "sagrada-familia-domus", "sagrada-familia-catalannews"],
+      "reviewerNote": "Superlative, by height. The tower was blessed on 10 June 2026. Work goes on, including the Glory façade, so do not call the church finished."
+    },
+    {
+      "id": "hill",
+      "text": "Gaudí wanted the church to be a little lower than Montjuïc, a hill in the city.",
+      "asOf": null,
+      "sources": ["sagrada-familia-idealista", "sagrada-familia-mymodernmet", "sagrada-familia-natgeo"],
+      "reviewerNote": "The reported reason is that human work should not be higher than God's. One source calls this an oral tradition. The hill is about 177 metres."
+    },
+    {
+      "id": "forest",
+      "text": "Gaudí wanted the inside to feel like a forest. Its columns divide into branches near the top, like trees.",
+      "asOf": null,
+      "sources": ["sagrada-familia-booklet", "sagrada-familia-blog"],
+      "reviewerNote": null
+    }
+  ],
+  "question": {
+    "factId": "forest",
+    "text": "What did Gaudí want the inside of the church to feel like?",
+    "correct": "A forest",
+    "wrong": ["A cave", "A ship"]
+  },
+  "connections": [
+    {
+      "to": "spanish",
+      "because": "One of the official languages of Barcelona"
+    },
+    {
+      "to": "alhambra",
+      "because": "Another famous landmark in Spain"
+    },
+    {
+      "to": "burj-khalifa",
+      "because": "The tallest building in the world; this is the tallest church"
+    }
+  ],
+  "image": {
+    "path": "/art/sagrada-familia.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

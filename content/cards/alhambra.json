@@ -1,0 +1,60 @@
+{
+  "slug": "alhambra",
+  "name": "Alhambra",
+  "kind": "landmark",
+  "world": "countries",
+  "album": "landmarks",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A palace city on a hill in Granada, Spain, built by Muslim rulers in the Middle Ages.",
+  "facts": [
+    {
+      "id": "name",
+      "text": "Its name comes from Arabic and means \"the red one\". It probably refers to the reddish colour of its walls.",
+      "asOf": null,
+      "sources": ["alhambra-history", "alhambra-merriam"],
+      "reviewerNote": "Merriam-Webster gives 'the red house'. Other explanations exist, such as a link to the family name of the rulers."
+    },
+    {
+      "id": "poem",
+      "text": "Twelve stone lions hold up a famous fountain in the palace. A poem is carved around the edge of its basin.",
+      "asOf": null,
+      "sources": ["alhambra-lions"],
+      "reviewerNote": "The verses are by the 14th-century poet Ibn Zamrak."
+    },
+    {
+      "id": "irving",
+      "text": "In 1829, the American writer Washington Irving lived in the palace. His book helped make it famous abroad.",
+      "asOf": null,
+      "sources": ["alhambra-irving", "alhambra-writer"],
+      "reviewerNote": "The book, The Alhambra, came out in 1832. The Patronato says no writer did more to spread the palace's fame abroad since the 19th century. He stayed from May to July 1829."
+    }
+  ],
+  "question": {
+    "factId": "poem",
+    "text": "What is carved around the edge of the Alhambra's lion fountain?",
+    "correct": "A poem",
+    "wrong": ["A map", "A calendar"]
+  },
+  "connections": [
+    {
+      "to": "arabic",
+      "because": "The language of the poems on its walls"
+    },
+    {
+      "to": "sagrada-familia",
+      "because": "Another famous landmark in Spain"
+    },
+    {
+      "to": "taj-mahal",
+      "because": "Another famous building made for Muslim rulers"
+    }
+  ],
+  "image": {
+    "path": "/art/alhambra.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

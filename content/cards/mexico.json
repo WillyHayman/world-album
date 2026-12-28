@@ -1,0 +1,60 @@
+{
+  "slug": "mexico",
+  "name": "Mexico",
+  "kind": "country",
+  "world": "countries",
+  "album": "countries-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A country between two oceans, with deserts, volcanoes, forests and one of the world's biggest cities.",
+  "facts": [
+    {
+      "id": "maize",
+      "text": "People in Mexico began to turn a wild grass into maize, also called corn, about 9,000 years ago.",
+      "asOf": null,
+      "sources": ["mexico-si", "mexico-pnas"],
+      "reviewerNote": "The wild grass is teosinte. Later research suggests the last steps happened in more than one place, so the card says 'began'."
+    },
+    {
+      "id": "sinking",
+      "text": "Mexico City stands on an old lake bed and is slowly sinking. Some parts go down more than 2 cm a month.",
+      "asOf": "2026-01",
+      "sources": ["mexico-jpl", "mexico-opb"],
+      "reviewerNote": "NISAR satellite data from October 2025 to January 2026, called preliminary by NASA. It is not a rate for the whole city."
+    },
+    {
+      "id": "monarchs",
+      "text": "Each autumn, monarch butterflies fly from as far away as Canada to spend winter in forests in central Mexico.",
+      "asOf": null,
+      "sources": ["mexico-monarch", "mexico-iucn"],
+      "reviewerNote": "UNESCO says up to a billion, but numbers have fallen a lot, so the card gives none."
+    }
+  ],
+  "question": {
+    "factId": "maize",
+    "text": "Which food plant did people in Mexico first grow about 9,000 years ago?",
+    "correct": "Maize",
+    "wrong": ["Wheat", "Rice"]
+  },
+  "connections": [
+    {
+      "to": "spanish",
+      "because": "The most spoken language in the country"
+    },
+    {
+      "to": "chichen-itza",
+      "because": "A Maya city in the south-east of the country"
+    },
+    {
+      "to": "united-states",
+      "because": "Its neighbour to the north"
+    }
+  ],
+  "image": {
+    "path": "/art/mexico.svg",
+    "credit": "Flag of Mexico, from flag-icons by Panayiotis Lipiridis",
+    "licence": "MIT"
+  }
+}

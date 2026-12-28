@@ -1,0 +1,60 @@
+{
+  "slug": "toss",
+  "name": "Toss",
+  "kind": "company",
+  "world": "companies",
+  "album": "startup-unicorns",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A South Korean app for sending, saving and spending money. It is made by a company called Viva Republica.",
+  "facts": [
+    {
+      "id": "dentist",
+      "text": "Its founder, Lee Seung-gun, was a dentist. Eight of his projects failed before Toss became a success.",
+      "asOf": null,
+      "sources": ["toss-cnbc", "toss-bloomberg"],
+      "reviewerNote": "CNBC says eight failed businesses, Bloomberg says eight failed apps."
+    },
+    {
+      "id": "name",
+      "text": "Its company name, Viva Republica, means \"long live the republic\". It comes from a call of the French Revolution.",
+      "asOf": null,
+      "sources": ["toss-newstomato", "toss-hankyung"],
+      "reviewerNote": "Explained by the founder in a 2014 interview. He calls it a Latin phrase; the French call was \"Vive la République\"."
+    },
+    {
+      "id": "face",
+      "text": "People can pay in shops with their face. More than 10 million people had used this Toss service by December 2026.",
+      "asOf": "2026-12",
+      "sources": ["toss-kh", "toss-dt"],
+      "reviewerNote": "The service is called FacePay. The number is the company's total since launch; some reports say users, others sign-ups. No stock market listing was found: a listing abroad was reported as paused in September 2026. Confirm this. Unicorn cards are rechecked every three months."
+    }
+  ],
+  "question": {
+    "factId": "dentist",
+    "text": "What was the founder of Toss before he started companies?",
+    "correct": "A dentist",
+    "wrong": ["A teacher", "A lawyer"]
+  },
+  "connections": [
+    {
+      "to": "south-korea",
+      "because": "Its home country"
+    },
+    {
+      "to": "french",
+      "because": "Its company name comes from a call of the French Revolution"
+    },
+    {
+      "to": "korean",
+      "because": "The main language of the app and its users"
+    }
+  ],
+  "image": {
+    "path": "/art/toss.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

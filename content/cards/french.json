@@ -1,0 +1,64 @@
+{
+  "slug": "french",
+  "name": "French",
+  "kind": "language",
+  "world": "languages",
+  "album": "languages-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A language that began in Europe and is now spoken on several continents, most of all in Africa.",
+  "facts": [
+    {
+      "id": "speakers",
+      "text": "About 396 million people speak French, counting second-language speakers. About 65 percent of them live in Africa.",
+      "asOf": "2026",
+      "sources": ["french-oif-2026", "french-diplomatie", "french-financialafrik"],
+      "reviewerNote": "The report counts people with different levels of French. It used a new method: the older method gives 348 million. Confirm the 65 percent in the report itself."
+    },
+    {
+      "id": "academy",
+      "text": "The Académie française, founded in 1635, looks after the language. It has 40 seats, and members are called \"the immortals\".",
+      "asOf": null,
+      "sources": ["french-academie", "french-france24", "french-oup"],
+      "reviewerNote": "The Académie's chronology supports 1635; the other two are for the seats and the nickname. Some seats can be empty. Some sources give 1634 for the start."
+    },
+    {
+      "id": "mayday",
+      "text": "The emergency call \"mayday\" has nothing to do with May. It comes from the French \"m'aider\", about asking for help.",
+      "asOf": null,
+      "sources": ["french-wordorigins", "french-etymonline", "french-connexion"],
+      "reviewerNote": "Some sources give the form 'm'aidez'. The popular story that Frederick Mockford invented the call is not proven, so it was left out."
+    }
+  ],
+  "question": {
+    "factId": "mayday",
+    "text": "Which emergency call comes from French words about help?",
+    "correct": "Mayday",
+    "wrong": ["SOS", "Code Red"]
+  },
+  "connections": [
+    {
+      "to": "france",
+      "because": "The country where the language began"
+    },
+    {
+      "to": "switzerland",
+      "because": "One of its official languages is French"
+    },
+    {
+      "to": "english",
+      "because": "English has borrowed many French words"
+    },
+    {
+      "to": "latin-alphabet",
+      "because": "Written with Latin letters and accents"
+    }
+  ],
+  "image": {
+    "path": "/art/french.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

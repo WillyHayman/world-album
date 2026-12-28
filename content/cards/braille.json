@@ -1,0 +1,60 @@
+{
+  "slug": "braille",
+  "name": "Braille",
+  "kind": "writing system",
+  "world": "languages",
+  "album": "writing-systems",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A way to read with your fingers. Each letter is a pattern of raised dots, up to six at a time.",
+  "facts": [
+    {
+      "id": "fifteen",
+      "text": "Louis Braille, who was blind, was only 15 when he made his first version. He improved a dot code made for soldiers.",
+      "asOf": null,
+      "sources": ["braille-afb", "braille-history", "braille-natgeo"],
+      "reviewerNote": "The year was 1824. The soldiers' code was Charles Barbier's 'night writing', with 12 dots. Check whether the army really used it."
+    },
+    {
+      "id": "music",
+      "text": "Musicians can read braille too. The same six dots also show musical notes and how long they last.",
+      "asOf": null,
+      "sources": ["braille-loc", "braille-nfb"],
+      "reviewerNote": null
+    },
+    {
+      "id": "lego",
+      "text": "There are LEGO bricks with braille on top. The round studs make the dots, so children can play and learn to read.",
+      "asOf": null,
+      "sources": ["braille-lego", "braille-aph"],
+      "reviewerNote": "Each brick also has the printed letter, number or symbol."
+    }
+  ],
+  "question": {
+    "factId": "fifteen",
+    "text": "Louis Braille improved an earlier dot code. Who was that code made for?",
+    "correct": "Soldiers",
+    "wrong": ["Sailors", "Farmers"]
+  },
+  "connections": [
+    {
+      "to": "france",
+      "because": "The country where Louis Braille was born"
+    },
+    {
+      "to": "latin-alphabet",
+      "because": "Braille has a dot pattern for each of its letters"
+    },
+    {
+      "to": "egyptian-hieroglyphs",
+      "because": "Braille was made, and they were first read again, in France in the 1820s"
+    }
+  ],
+  "image": {
+    "path": "/art/braille.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

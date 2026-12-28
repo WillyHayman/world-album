@@ -1,0 +1,60 @@
+{
+  "slug": "notion",
+  "name": "Notion",
+  "kind": "company",
+  "world": "companies",
+  "album": "startup-unicorns",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "An American app for keeping notes, plans and shared documents in one place.",
+  "facts": [
+    {
+      "id": "kyoto",
+      "text": "In 2015 the young company was nearly out of money. Its two founders moved to Kyoto, Japan, and built the app again.",
+      "asOf": null,
+      "sources": ["notion-sequoia", "notion-figma"],
+      "reviewerNote": "The founders are Ivan Zhao and Simon Last. They also let their few employees go. Sequoia is an investor in Notion."
+    },
+    {
+      "id": "korean",
+      "text": "When Notion began to add more languages in 2020, it started with Korean. It already had many keen users in South Korea.",
+      "asOf": null,
+      "sources": ["notion-korean"],
+      "reviewerNote": "Notion calls South Korea its \"first destination\" for new languages."
+    },
+    {
+      "id": "users",
+      "text": "Notion passed 100 million users in 2024.",
+      "asOf": "2024",
+      "sources": ["notion-users"],
+      "reviewerNote": "Notion was still private in November 2026. A possible listing is often discussed, so recheck."
+    }
+  ],
+  "question": {
+    "factId": "kyoto",
+    "text": "Where did Notion's founders go in 2015 to build their app again?",
+    "correct": "Kyoto",
+    "wrong": ["Singapore", "Berlin"]
+  },
+  "connections": [
+    {
+      "to": "japan",
+      "because": "Its founders rebuilt the app in Kyoto"
+    },
+    {
+      "to": "korean",
+      "because": "The first language it added after English"
+    },
+    {
+      "to": "kyoto-monuments",
+      "because": "In the city where Notion was rebuilt"
+    }
+  ],
+  "image": {
+    "path": "/art/notion.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

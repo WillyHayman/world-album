@@ -1,0 +1,60 @@
+{
+  "slug": "kyoto-monuments",
+  "name": "Historic Monuments of Ancient Kyoto",
+  "kind": "landmark",
+  "world": "countries",
+  "album": "landmarks",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "Seventeen old temples, shrines and a castle in and around Kyoto, once the capital of Japan.",
+  "facts": [
+    {
+      "id": "garden",
+      "text": "A garden at Ryoan-ji temple has 15 stones. From the ground, you can never see all of them at once.",
+      "asOf": null,
+      "sources": ["kyoto-monuments-ryoanji", "kyoto-monuments-natgeo"],
+      "reviewerNote": "Sources agree that at least one stone is always hidden. Some say all 15 can be seen from above."
+    },
+    {
+      "id": "floor",
+      "text": "At Nijo Castle, some wooden floors make a sound like singing birds when people walk on them.",
+      "asOf": null,
+      "sources": ["kyoto-monuments-nijo", "kyoto-monuments-edo", "kyoto-monuments-howstuff"],
+      "reviewerNote": "Many guides say this was an alarm against intruders. A sign at the castle reportedly says it was not planned, so the card gives no reason."
+    },
+    {
+      "id": "pavilion",
+      "text": "The Golden Pavilion burned down in 1950. The building there today is a copy finished in 1955.",
+      "asOf": null,
+      "sources": ["kyoto-monuments-city", "kyoto-monuments-worldhistory"],
+      "reviewerNote": "The City of Kyoto calls it an exact reproduction. The fire was started by a young monk, which the card leaves out."
+    }
+  ],
+  "question": {
+    "factId": "floor",
+    "text": "What do some old floors at Nijo Castle sound like when people walk on them?",
+    "correct": "Birds singing",
+    "wrong": ["Rain falling", "Bells ringing"]
+  },
+  "connections": [
+    {
+      "to": "japan",
+      "because": "Kyoto was its capital for more than 1,000 years"
+    },
+    {
+      "to": "nintendo",
+      "because": "A games company that also comes from Kyoto"
+    },
+    {
+      "to": "gyeongbokgung",
+      "because": "Another place where a lost building was rebuilt"
+    }
+  ],
+  "image": {
+    "path": "/art/kyoto-monuments.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

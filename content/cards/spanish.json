@@ -1,0 +1,64 @@
+{
+  "slug": "spanish",
+  "name": "Spanish",
+  "kind": "language",
+  "world": "languages",
+  "album": "languages-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A language that grew in Spain and is now spoken across much of the Americas.",
+  "facts": [
+    {
+      "id": "speakers",
+      "text": "About 520 million people have Spanish as a native language. This does not include people who learned it later.",
+      "asOf": "2025",
+      "sources": ["spanish-cervantes", "spanish-euronews"],
+      "reviewerNote": "The Instituto Cervantes counts about 635 million when learners and people with limited Spanish are included. Its 2026 report says over 640 million, so look for a newer native figure."
+    },
+    {
+      "id": "marks",
+      "text": "Spanish questions start with an upside-down mark: ¿. The Spanish Academy first recommended it in 1754.",
+      "asOf": null,
+      "sources": ["spanish-rae", "spanish-udep"],
+      "reviewerNote": "At first it was only for long sentences. The rule for every question came in 1870."
+    },
+    {
+      "id": "sugar",
+      "text": "The Spanish words for sugar, oil and pillow all come from Arabic: azúcar, aceite and almohada.",
+      "asOf": null,
+      "sources": ["spanish-dle", "spanish-natakallam", "spanish-spanishacademy"],
+      "reviewerNote": "The Academy's dictionary was found for azúcar only. Check aceite and almohada there too. The Arabic word for sugar came from older languages."
+    }
+  ],
+  "question": {
+    "factId": "sugar",
+    "text": "Which language gave Spanish its word for sugar, azúcar?",
+    "correct": "Arabic",
+    "wrong": ["German", "Basque"]
+  },
+  "connections": [
+    {
+      "to": "mexico",
+      "because": "Most people there speak Spanish"
+    },
+    {
+      "to": "arabic",
+      "because": "It gave Spanish many everyday words"
+    },
+    {
+      "to": "alhambra",
+      "because": "A palace in Spain built by Muslim rulers"
+    },
+    {
+      "to": "peru",
+      "because": "Spanish is an official language there"
+    }
+  ],
+  "image": {
+    "path": "/art/spanish.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

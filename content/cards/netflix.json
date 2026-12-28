@@ -1,0 +1,60 @@
+{
+  "slug": "netflix",
+  "name": "Netflix",
+  "kind": "company",
+  "world": "companies",
+  "album": "technology-giants",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "An American company that began by posting discs to people and now streams films and series.",
+  "facts": [
+    {
+      "id": "disc",
+      "text": "The first DVD Netflix sent by post was Beetlejuice, a funny film about ghosts, in March 1998.",
+      "asOf": null,
+      "sources": ["netflix-25"],
+      "reviewerNote": "Netflix gives 10 March 1998. Some news articles say April, when the website opened to the public."
+    },
+    {
+      "id": "kibble",
+      "text": "Before it opened, the company used the temporary name Kibble, an English word for dry pet food.",
+      "asOf": null,
+      "sources": ["netflix-kibble-ent", "netflix-kibble-wrap"],
+      "reviewerNote": "Told by co-founder Marc Randolph, who already owned the web address kibble.com."
+    },
+    {
+      "id": "sound",
+      "text": "The \"ta-dum\" sound at the start includes a sound designer knocking his wedding ring on furniture. A goat was also considered.",
+      "asOf": null,
+      "sources": ["netflix-sound-yahoo", "netflix-sound-musicradar", "netflix-sound-nerdist"],
+      "reviewerNote": "The designer is Lon Bender. Accounts differ on the furniture: a cabinet, a chest of drawers or a nightstand. One outlet mentions a rival story that it comes from the series House of Cards."
+    }
+  ],
+  "question": {
+    "factId": "sound",
+    "text": "What was knocked on furniture to help make the Netflix opening sound?",
+    "correct": "A wedding ring",
+    "wrong": ["A door key", "A silver spoon"]
+  },
+  "connections": [
+    {
+      "to": "united-states",
+      "because": "Its home country"
+    },
+    {
+      "to": "south-korea",
+      "because": "Its hit series Squid Game was made there"
+    },
+    {
+      "to": "spotify",
+      "because": "Both stream entertainment over the internet"
+    }
+  ],
+  "image": {
+    "path": "/art/netflix.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

@@ -50,6 +50,10 @@
     {
       "to": "latin-alphabet",
       "because": "Unlike Georgian, it starts sentences with capitals"
+    },
+    {
+      "to": "georgian",
+      "because": "The language these letters are used for"
     }
   ],
   "image": {

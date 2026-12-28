@@ -1,0 +1,60 @@
+{
+  "slug": "mongolian-script",
+  "name": "Mongolian script",
+  "kind": "writing system",
+  "world": "languages",
+  "album": "writing-systems",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "The traditional script of the Mongolian language, with flowing, joined letters.",
+  "facts": [
+    {
+      "id": "direction",
+      "text": "It is written from top to bottom. The lines then go from left to right across the page.",
+      "asOf": null,
+      "sources": ["mongolian-script-w3c"],
+      "reviewerNote": null
+    },
+    {
+      "id": "return",
+      "text": "Since January 2025, Mongolia's government offices must use this script together with Cyrillic letters.",
+      "asOf": "2025-01",
+      "sources": ["mongolian-script-qazinform", "mongolian-script-intellinews"],
+      "reviewerNote": "Applies to official documents. Reports give 1 or 2 January. How fully it is applied was not checked."
+    },
+    {
+      "id": "calligraphy",
+      "text": "In 2013, UNESCO said Mongolian calligraphy was in danger. Only three scholars were training young calligraphers.",
+      "asOf": "2013",
+      "sources": ["mongolian-script-unesco"],
+      "reviewerNote": "UNESCO spoke of three middle-aged scholars and just over twenty young calligraphers. Mongolia has since reported growing interest."
+    }
+  ],
+  "question": {
+    "factId": "direction",
+    "text": "In which direction is each line of Mongolian script written?",
+    "correct": "From top to bottom",
+    "wrong": ["From bottom to top", "From right to left"]
+  },
+  "connections": [
+    {
+      "to": "cyrillic",
+      "because": "The other script used for Mongolian in Mongolia"
+    },
+    {
+      "to": "arabic-script",
+      "because": "Both join the letters of a word together"
+    },
+    {
+      "to": "japan",
+      "because": "Japanese is also often written from top to bottom"
+    }
+  ],
+  "image": {
+    "path": "/art/mongolian-script.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

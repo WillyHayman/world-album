@@ -15,6 +15,10 @@ describe.each([...cards])("%s", (name, card) => {
   it("has a matching file name and its artwork", () => {
     expect(card.slug).toBe(name);
     expect(existsSync(`public${card.image.path}`)).toBe(true);
+    // Browsers refuse a whole picture that uses a prefix it never declares.
+    const art = readFileSync(`public${card.image.path}`, "utf8");
+    for (const [, prefix] of art.matchAll(/\s([a-z]+):[a-z-]+="/g))
+      if (prefix !== "xmlns" && prefix !== "xml") expect(art).toContain(`xmlns:${prefix}=`);
   });
   it("supports every fact with known, sufficient sources", () => {
     for (const fact of card.facts) {

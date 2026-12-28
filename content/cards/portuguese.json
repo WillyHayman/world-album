@@ -1,0 +1,60 @@
+{
+  "slug": "portuguese",
+  "name": "Portuguese",
+  "kind": "language",
+  "world": "languages",
+  "album": "languages-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A language that began in Europe. Today it is spoken on several continents, and most of its speakers live in Brazil.",
+  "facts": [
+    {
+      "id": "south",
+      "text": "Portuguese has more speakers than any other language in the southern half of the world.",
+      "asOf": null,
+      "sources": ["portuguese-ec", "portuguese-lancaster"],
+      "reviewerNote": "By number of speakers in the southern hemisphere. The sources do not say if second-language speakers are included."
+    },
+    {
+      "id": "pan",
+      "text": "The Japanese word for bread, pan, comes from Portuguese. Ships from Portugal reached Japan in the 1500s.",
+      "asOf": null,
+      "sources": ["portuguese-nippon", "portuguese-languagelog"],
+      "reviewerNote": "From the Portuguese word pão. It does not come from the Spanish word pan."
+    },
+    {
+      "id": "marmalade",
+      "text": "The word \"marmalade\" comes from marmelada, a Portuguese sweet made from a fruit called quince.",
+      "asOf": null,
+      "sources": ["portuguese-merriam", "portuguese-atlas"],
+      "reviewerNote": "The word reached English through French. Orange marmalade came later."
+    }
+  ],
+  "question": {
+    "factId": "marmalade",
+    "text": "Which fruit was in the Portuguese sweet that gave marmalade its name?",
+    "correct": "Quince",
+    "wrong": ["Orange", "Lemon"]
+  },
+  "connections": [
+    {
+      "to": "brazil",
+      "because": "Home to most Portuguese speakers"
+    },
+    {
+      "to": "japanese",
+      "because": "It borrowed the word for bread, pan"
+    },
+    {
+      "to": "quintoandar",
+      "because": "This Brazilian company has a Portuguese name"
+    }
+  ],
+  "image": {
+    "path": "/art/portuguese.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

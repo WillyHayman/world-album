@@ -1,0 +1,56 @@
+{
+  "slug": "moai",
+  "name": "Moai of Rapa Nui",
+  "kind": "landmark",
+  "world": "countries",
+  "album": "landmarks",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "Hundreds of giant stone figures on Rapa Nui, also called Easter Island, in the Pacific Ocean.",
+  "facts": [
+    {
+      "id": "bodies",
+      "text": "Many moai that look like heads have whole bodies. The rest of the statue is hidden under the ground.",
+      "asOf": null,
+      "sources": ["moai-nbc", "moai-snopes", "moai-eisp"],
+      "reviewerNote": "This is true of statues on the slopes of the Rano Raraku quarry. Archaeologists have known it since about 1914."
+    },
+    {
+      "id": "walking",
+      "text": "In a test, 18 people with ropes made a copy of a moai \"walk\" by rocking it from side to side.",
+      "asOf": null,
+      "sources": ["moai-binghamton", "moai-livescience"],
+      "reviewerNote": "The test was in 2012, with a copy of more than 4 tonnes, and was described again in a 2025 study. Not all experts agree that the real statues moved this way."
+    },
+    {
+      "id": "eyes",
+      "text": "Some moai once had eyes of white coral. A coral eye was found on the island in 1978.",
+      "asOf": null,
+      "sources": ["moai-library", "moai-factum"],
+      "reviewerNote": "Some sources give 1979 for the conclusion that the sockets held coral eyes."
+    }
+  ],
+  "question": {
+    "factId": "eyes",
+    "text": "What were the eyes of some moai made of?",
+    "correct": "White coral",
+    "wrong": ["Blue glass", "Polished gold"]
+  },
+  "connections": [
+    {
+      "to": "maori",
+      "because": "The Rapa Nui language and Māori are related"
+    },
+    {
+      "to": "stonehenge",
+      "because": "Another place where people moved huge stones long ago"
+    }
+  ],
+  "image": {
+    "path": "/art/moai.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

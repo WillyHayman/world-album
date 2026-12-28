@@ -1,0 +1,64 @@
+{
+  "slug": "burj-khalifa",
+  "name": "Burj Khalifa",
+  "kind": "landmark",
+  "world": "countries",
+  "album": "landmarks",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A very tall, thin tower in Dubai, in the United Arab Emirates. It opened in 2010.",
+  "facts": [
+    {
+      "id": "sunset",
+      "text": "The sun sets later at the top. In Ramadan, people on high floors have been told to end their fast 2 or 3 minutes later.",
+      "asOf": null,
+      "sources": [
+        "burj-khalifa-national-sunset",
+        "burj-khalifa-gulfnews-sunset",
+        "burj-khalifa-emirates247-sunset"
+      ],
+      "reviewerNote": "Advice of 2011 from Dubai's Islamic affairs department: 2 minutes for floors 80 to 150, 3 minutes above. A later circular gave other numbers. No recent confirmation found. A Muslim reader should check the wording."
+    },
+    {
+      "id": "windows",
+      "text": "The tower is 828 metres tall. Cleaning all its windows once takes about three months.",
+      "asOf": null,
+      "sources": ["burj-khalifa-ctbuh", "burj-khalifa-khaleej-windows", "burj-khalifa-national-windows"],
+      "reviewerNote": "The first source is for the height, the other two for the windows. Some sources say three to four months."
+    },
+    {
+      "id": "water",
+      "text": "Its cooling system collects water from the damp air, enough to fill about 20 Olympic pools a year. It helps water the gardens.",
+      "asOf": null,
+      "sources": ["burj-khalifa-official-water", "burj-khalifa-khaleej-water"],
+      "reviewerNote": "The owner's figure: about 15 million gallons a year. Other reports give much lower numbers. The figure may be on the 'facts and figures' page of the same site."
+    }
+  ],
+  "question": {
+    "factId": "windows",
+    "text": "How long does it take to clean all the windows once?",
+    "correct": "About three months",
+    "wrong": ["About three days", "About three years"]
+  },
+  "connections": [
+    {
+      "to": "samsung",
+      "because": "Samsung C&T was a main builder of the tower"
+    },
+    {
+      "to": "arabic",
+      "because": "The official language of the United Arab Emirates"
+    },
+    {
+      "to": "pyramids-of-giza",
+      "because": "The Great Pyramid was once the tallest too"
+    }
+  ],
+  "image": {
+    "path": "/art/burj-khalifa.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

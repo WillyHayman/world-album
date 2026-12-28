@@ -1,0 +1,60 @@
+{
+  "slug": "turkish",
+  "name": "Turkish",
+  "kind": "language",
+  "world": "languages",
+  "album": "languages-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "The main language of Turkey. In some mountain villages, people can whistle it as well as speak it.",
+  "facts": [
+    {
+      "id": "whistle",
+      "text": "In mountain villages in northern Turkey, some people can talk by whistling Turkish. UNESCO listed this in 2017.",
+      "asOf": null,
+      "sources": ["turkish-unesco", "turkish-atlas"],
+      "reviewerNote": "The list is for heritage in need of urgent safeguarding. Mobile phones are named as a threat. One Turkish report gives 2012 by mistake."
+    },
+    {
+      "id": "heard",
+      "text": "Turkish has a special word ending, -miş, that can show you heard about something but did not see it.",
+      "asOf": null,
+      "sources": ["turkish-iu", "turkish-euronews"],
+      "reviewerNote": "It can also show that the speaker worked something out from clues. The vowel changes with the word, so it is also written -mış, -muş or -müş."
+    },
+    {
+      "id": "yogurt",
+      "text": "The English word \"yogurt\" comes from Turkish. English has used it since the 1600s.",
+      "asOf": null,
+      "sources": ["turkish-merriam", "turkish-dictionary"],
+      "reviewerNote": "Merriam-Webster gives 1625 as the first known use."
+    }
+  ],
+  "question": {
+    "factId": "whistle",
+    "text": "How can some villagers in northern Turkey send messages in Turkish?",
+    "correct": "By whistling",
+    "wrong": ["By drumming", "By clapping"]
+  },
+  "connections": [
+    {
+      "to": "hagia-sophia",
+      "because": "It stands in Istanbul, Turkey's largest city"
+    },
+    {
+      "to": "latin-alphabet",
+      "because": "Turkish is written with Latin letters"
+    },
+    {
+      "to": "yoruba",
+      "because": "Drums can copy Yoruba, and whistles can copy Turkish"
+    }
+  ],
+  "image": {
+    "path": "/art/turkish.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

@@ -50,6 +50,10 @@
     {
       "to": "samsung",
       "because": "Founded in Daegu"
+    },
+    {
+      "to": "korean",
+      "because": "The official language of South Korea"
     }
   ],
   "image": {

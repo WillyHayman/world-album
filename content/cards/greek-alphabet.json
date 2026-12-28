@@ -1,0 +1,64 @@
+{
+  "slug": "greek-alphabet",
+  "name": "Greek alphabet",
+  "kind": "writing system",
+  "world": "languages",
+  "album": "writing-systems",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "From alpha to omega, these letters are used to write Greek. They also helped shape other alphabets.",
+  "facts": [
+    {
+      "id": "vowels",
+      "text": "The Greeks took letters from the Phoenicians, then used some of them for vowels. Phoenician wrote mainly consonants.",
+      "asOf": null,
+      "sources": ["greek-alphabet-fitzwilliam", "greek-alphabet-ebsco"],
+      "reviewerNote": "Many sources call it the first alphabet with full vowel letters. That claim was left out because scholars argue about 'first'."
+    },
+    {
+      "id": "question",
+      "text": "In Greek writing, a question ends with a mark that looks like this: ;",
+      "asOf": null,
+      "sources": ["greek-alphabet-unicode", "greek-alphabet-netflix"],
+      "reviewerNote": "Unicode has a separate code for the Greek question mark, but treats it as the same as a semicolon."
+    },
+    {
+      "id": "name",
+      "text": "The word \"alphabet\" joins the names of the first two Greek letters: alpha and beta.",
+      "asOf": null,
+      "sources": ["greek-alphabet-merriam", "greek-alphabet-dictionary"],
+      "reviewerNote": null
+    }
+  ],
+  "question": {
+    "factId": "question",
+    "text": "Which mark ends a question in Greek writing?",
+    "correct": "One like ;",
+    "wrong": ["One like !", "One like :"]
+  },
+  "connections": [
+    {
+      "to": "greek",
+      "because": "The language these letters are used for"
+    },
+    {
+      "to": "acropolis",
+      "because": "It stands above Athens, the capital of Greece"
+    },
+    {
+      "to": "cyrillic",
+      "because": "Many Cyrillic letters came from Greek ones"
+    },
+    {
+      "to": "latin-alphabet",
+      "because": "It also grew from the Greek alphabet"
+    }
+  ],
+  "image": {
+    "path": "/art/greek-alphabet.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

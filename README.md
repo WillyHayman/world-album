@@ -32,7 +32,7 @@ The app opens at `localhost:3000`, with the building blocks at `/styleguide`. It
 | `pnpm check` | Formatting, lint, types and unit tests |
 | `pnpm test:e2e` | Browser tests, needing local Supabase: accessibility, screen fit, right-to-left |
 | `pnpm db:start`, `pnpm db:test` | Local database and its security tests |
-| `pnpm supabase:start`, then `pnpm supabase:env` | Local Supabase with the first fifty cards, and the app pointed at it |
+| `pnpm supabase:start`, then `pnpm supabase:env` | Local Supabase with the first 150 cards, and the app pointed at it |
 | `pnpm staff:local` | Test accounts for `/admin`, in the local database only |
 | `pnpm import:build` | Turn `content/cards` into a file the editors' tool can import |
 | `pnpm seed:build`, then `pnpm db:reset` | Load changed cards from `content/` |

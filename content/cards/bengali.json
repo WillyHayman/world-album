@@ -1,0 +1,60 @@
+{
+  "slug": "bengali",
+  "name": "Bengali",
+  "kind": "language",
+  "world": "languages",
+  "album": "languages-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "The main language of Bangladesh, also spoken in eastern India. Its speakers often call it Bangla.",
+  "facts": [
+    {
+      "id": "day",
+      "text": "International Mother Language Day, 21 February, honours students killed in Dhaka in 1952 defending the Bengali language.",
+      "asOf": null,
+      "sources": ["bengali-un", "bengali-govza", "bengali-banglapedia"],
+      "reviewerNote": "Declared by UNESCO in 1999 after a proposal from Bangladesh. A sensitive event: check that the wording is right for children. Not only students died."
+    },
+    {
+      "id": "anthems",
+      "text": "The national anthems of both India and Bangladesh come from Bengali songs by one poet, Rabindranath Tagore.",
+      "asOf": null,
+      "sources": ["bengali-dailystar", "bengali-quint", "bengali-nationalia"],
+      "reviewerNote": "Check that a source clearly says India's anthem was first written in Bengali. Its Bengali is very formal and close to Sanskrit."
+    },
+    {
+      "id": "pronouns",
+      "text": "Bengali uses the same word for \"he\" and \"she\". Which word you choose depends on things like respect, not gender.",
+      "asOf": null,
+      "sources": ["bengali-msu", "bengali-arxiv"],
+      "reviewerNote": "There are several such words, for people near, far or shown respect. A Bengali speaker should check this card."
+    }
+  ],
+  "question": {
+    "factId": "pronouns",
+    "text": "Bengali has no separate words for which pair?",
+    "correct": "He and she",
+    "wrong": ["Day and night", "Hot and cold"]
+  },
+  "connections": [
+    {
+      "to": "bengali-script",
+      "because": "The script used to write Bengali"
+    },
+    {
+      "to": "india",
+      "because": "Widely spoken in the east, around Kolkata"
+    },
+    {
+      "to": "hindi",
+      "because": "Both belong to the same branch of languages"
+    }
+  ],
+  "image": {
+    "path": "/art/bengali.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

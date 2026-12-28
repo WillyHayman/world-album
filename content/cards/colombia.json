@@ -1,0 +1,60 @@
+{
+  "slug": "colombia",
+  "name": "Colombia",
+  "kind": "country",
+  "world": "countries",
+  "album": "countries-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A country in the north-west of South America, with high mountains, rainforest and two different seas.",
+  "facts": [
+    {
+      "id": "birds",
+      "text": "Colombia has more kinds of birds than any other country: over 1,800, or about one in six of all bird species.",
+      "asOf": "2023-10",
+      "sources": ["colombia-gwr", "colombia-week"],
+      "reviewerNote": "Guinness, using BirdLife data: 1,866 of 11,188 species, just ahead of Peru with 1,860. Other lists give higher totals, up to about 2,000."
+    },
+    {
+      "id": "ciclovia",
+      "text": "On Sundays, the capital, Bogotá, closes over 100 km of streets to cars so people can cycle, run and walk.",
+      "asOf": "2026-12",
+      "sources": ["colombia-idrd", "colombia-natgeo"],
+      "reviewerNote": "It runs from 7 a.m. to 2 p.m., also on public holidays. City pages give 127.69, 138.24 or 141.46 km, partly on cycle paths."
+    },
+    {
+      "id": "coasts",
+      "text": "It is the only country in South America with beaches on both the Pacific Ocean and the Caribbean Sea.",
+      "asOf": null,
+      "sources": ["colombia-cia", "colombia-obg", "colombia-rio"],
+      "reviewerNote": "Sources say 'coastlines'; 'beaches' is our simpler word. Check that at least two sources say 'only'; the CIA one does."
+    }
+  ],
+  "question": {
+    "factId": "ciclovia",
+    "text": "What happens on many big streets in Bogotá on Sundays?",
+    "correct": "They are closed to cars",
+    "wrong": ["They are covered in flowers", "They are used for horse races"]
+  },
+  "connections": [
+    {
+      "to": "spanish",
+      "because": "Its official language"
+    },
+    {
+      "to": "rappi",
+      "because": "A delivery company that began here"
+    },
+    {
+      "to": "brazil",
+      "because": "A neighbour to the south-east"
+    }
+  ],
+  "image": {
+    "path": "/art/colombia.svg",
+    "credit": "Flag of Colombia, from flag-icons by Panayiotis Lipiridis",
+    "licence": "MIT"
+  }
+}

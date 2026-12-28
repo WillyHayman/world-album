@@ -1,0 +1,60 @@
+{
+  "slug": "russian",
+  "name": "Russian",
+  "kind": "language",
+  "world": "languages",
+  "album": "languages-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A Slavic language written in Cyrillic letters. It is spoken in many countries, and even in space.",
+  "facts": [
+    {
+      "id": "space",
+      "text": "Astronauts learn Russian to work on the International Space Station. Canada's begin as soon as they are chosen.",
+      "asOf": null,
+      "sources": ["russian-csa", "russian-ucf"],
+      "reviewerNote": "Russian and English are the station's working languages. Check that the Canadian Space Agency page is still current."
+    },
+    {
+      "id": "blues",
+      "text": "Russian has two basic words for blue: siniy for dark blue and goluboy for light blue.",
+      "asOf": null,
+      "sources": ["russian-winawer", "russian-york"],
+      "reviewerNote": "A 2007 study said this helps Russian speakers tell some blues apart faster. A 2020 study questioned that, so the claim was left out."
+    },
+    {
+      "id": "sputnik",
+      "text": "Sputnik, the name of a satellite launched in 1957, means \"travelling companion\" in Russian.",
+      "asOf": null,
+      "sources": ["russian-merriam", "russian-dictionary"],
+      "reviewerNote": "It is also the ordinary Russian word for a satellite. Some sources say the meaning was not chosen as a poetic name."
+    }
+  ],
+  "question": {
+    "factId": "sputnik",
+    "text": "What does the Russian word \"sputnik\" mean, word for word?",
+    "correct": "Travelling companion",
+    "wrong": ["Shooting star", "Flying machine"]
+  },
+  "connections": [
+    {
+      "to": "cyrillic",
+      "because": "The alphabet used to write Russian"
+    },
+    {
+      "to": "finland",
+      "because": "Finland and Russia share a long border"
+    },
+    {
+      "to": "arabic",
+      "because": "Both are official languages of the United Nations"
+    }
+  ],
+  "image": {
+    "path": "/art/russian.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

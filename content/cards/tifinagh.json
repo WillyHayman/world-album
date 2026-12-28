@@ -1,0 +1,60 @@
+{
+  "slug": "tifinagh",
+  "name": "Tifinagh",
+  "kind": "writing system",
+  "world": "languages",
+  "album": "writing-systems",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A script for the Amazigh languages of North Africa, spoken from Morocco to the Sahara.",
+  "facts": [
+    {
+      "id": "direction",
+      "text": "For a long time there was no fixed direction for writing. Today, it is usually written from left to right.",
+      "asOf": null,
+      "sources": ["tifinagh-unicode"],
+      "reviewerNote": "Unicode says this of historical Berber texts, which include older forms of the script."
+    },
+    {
+      "id": "mothers",
+      "text": "Among the Tuareg people of the Sahara, mothers traditionally taught the letters to their children.",
+      "asOf": null,
+      "sources": ["tifinagh-brittlepaper", "tifinagh-tdar"],
+      "reviewerNote": "Sadiqi adds that mothers drew the letters in sand. Only one source says this, so it was left out. Find a second one: it would make a better fact."
+    },
+    {
+      "id": "morocco",
+      "text": "In 2003, Morocco chose a modern form of this old script to write the Amazigh language, including in primary schools.",
+      "asOf": null,
+      "sources": ["tifinagh-inalco", "tifinagh-leiden"],
+      "reviewerNote": "The modern form is called Neo-Tifinagh. Many people also write Amazigh with Latin or Arabic letters."
+    }
+  ],
+  "question": {
+    "factId": "mothers",
+    "text": "In Tuareg families, who traditionally taught children the Tifinagh letters?",
+    "correct": "Their mothers",
+    "wrong": ["Their uncles", "Their grandfathers"]
+  },
+  "connections": [
+    {
+      "to": "google",
+      "because": "Google Translate added Tamazight, an Amazigh language, in 2024"
+    },
+    {
+      "to": "nko-script",
+      "because": "Another script used in West Africa"
+    },
+    {
+      "to": "arabic-script",
+      "because": "Arabic, written with it, is also an official language in Morocco"
+    }
+  ],
+  "image": {
+    "path": "/art/tifinagh.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

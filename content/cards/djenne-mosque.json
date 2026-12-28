@@ -1,0 +1,60 @@
+{
+  "slug": "djenne-mosque",
+  "name": "Great Mosque of Djenné",
+  "kind": "landmark",
+  "world": "countries",
+  "album": "landmarks",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A very large mosque made of mud bricks, in the old town of Djenné in Mali.",
+  "facts": [
+    {
+      "id": "plaster",
+      "text": "Every year, people from across the town cover its walls with fresh mud, to protect them from the rain.",
+      "asOf": null,
+      "sources": ["djenne-mosque-arabnews", "djenne-mosque-ksat"],
+      "reviewerNote": "The date changes from year to year. Sources give April to June."
+    },
+    {
+      "id": "sticks",
+      "text": "Bundles of palm sticks stick out of the walls. Workers climb on them to repair the building.",
+      "asOf": null,
+      "sources": ["djenne-mosque-archnet", "djenne-mosque-smarthistory"],
+      "reviewerNote": "The bundles are called toron."
+    },
+    {
+      "id": "eggs",
+      "text": "The tops of its towers are decorated with ostrich eggs.",
+      "asOf": null,
+      "sources": ["djenne-mosque-archnet", "djenne-mosque-google"],
+      "reviewerNote": "Sources explain the meaning differently: fertility and purity, or creation. The card leaves the meaning out."
+    }
+  ],
+  "question": {
+    "factId": "eggs",
+    "text": "What decorates the tops of the mosque's towers?",
+    "correct": "Ostrich eggs",
+    "wrong": ["Copper bells", "Glass stars"]
+  },
+  "connections": [
+    {
+      "to": "arabic",
+      "because": "Verses of the Quran are recited there in Arabic"
+    },
+    {
+      "to": "great-zimbabwe",
+      "because": "Another famous landmark in Africa"
+    },
+    {
+      "to": "lalibela",
+      "because": "Another famous place of worship in Africa"
+    }
+  ],
+  "image": {
+    "path": "/art/djenne-mosque.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

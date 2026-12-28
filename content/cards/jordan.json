@@ -1,0 +1,60 @@
+{
+  "slug": "jordan",
+  "name": "Jordan",
+  "kind": "country",
+  "world": "countries",
+  "album": "countries-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A country of deserts and ancient towns in Western Asia. Its capital is Amman.",
+  "facts": [
+    {
+      "id": "bread",
+      "text": "The oldest known bread was found in Jordan. People baked it about 14,400 years ago, long before farming began.",
+      "asOf": null,
+      "sources": ["jordan-ucl-bread", "jordan-ku-bread", "jordan-guinness-bread"],
+      "reviewerNote": "'Oldest' means the oldest direct evidence of bread, from a 2018 study. Both universities took part. Ages from 14,000 to 14,500 years are quoted. Check that nothing older has been reported since."
+    },
+    {
+      "id": "wadi-rum",
+      "text": "In the desert of Wadi Rum, people carved about 25,000 pictures into the rocks over thousands of years.",
+      "asOf": null,
+      "sources": ["jordan-unesco-wadi-rum"],
+      "reviewerNote": "UNESCO gives 25,000 petroglyphs, plus 20,000 inscriptions. National Geographic says over 20,000 petroglyphs."
+    },
+    {
+      "id": "madaba",
+      "text": "A church floor in the town of Madaba holds a map made about 1,500 years ago. It is a mosaic that shows Jerusalem.",
+      "asOf": null,
+      "sources": ["jordan-natgeo-madaba", "jordan-bas-madaba"],
+      "reviewerNote": "Made in the sixth century. Often called the oldest map of the region, which the card leaves out."
+    }
+  ],
+  "question": {
+    "factId": "bread",
+    "text": "What very old food did scientists find in Jordan?",
+    "correct": "Bread",
+    "wrong": ["Cheese", "Honey"]
+  },
+  "connections": [
+    {
+      "to": "petra",
+      "because": "An ancient city in southern Jordan"
+    },
+    {
+      "to": "arabic",
+      "because": "The official language of Jordan"
+    },
+    {
+      "to": "arabic-script",
+      "because": "Used on street signs across the country"
+    }
+  ],
+  "image": {
+    "path": "/art/jordan.svg",
+    "credit": "Flag of Jordan, from flag-icons by Panayiotis Lipiridis",
+    "licence": "MIT"
+  }
+}

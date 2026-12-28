@@ -1,0 +1,60 @@
+{
+  "slug": "cherokee-syllabary",
+  "name": "Cherokee syllabary",
+  "kind": "writing system",
+  "world": "languages",
+  "album": "writing-systems",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A script made by one man for the Cherokee language of North America. Most signs show a whole syllable.",
+  "facts": [
+    {
+      "id": "sequoyah",
+      "text": "Sequoyah completed it around 1821. Before that, he could not read or write in any language.",
+      "asOf": null,
+      "sources": ["cherokee-syllabary-pbs", "cherokee-syllabary-history", "cherokee-syllabary-natgeo"],
+      "reviewerNote": "Some scholars think he knew some spoken English. The work took about 12 years."
+    },
+    {
+      "id": "newspaper",
+      "text": "In 1828 it was used in the Cherokee Phoenix, the first Native American newspaper in the United States.",
+      "asOf": null,
+      "sources": ["cherokee-syllabary-georgia", "cherokee-syllabary-uga", "cherokee-syllabary-oklahoma"],
+      "reviewerNote": "A 'first' claim. The paper was printed in both Cherokee and English. The first issue is dated 21 February 1828."
+    },
+    {
+      "id": "iphone",
+      "text": "Since 2010, people have been able to type Cherokee letters on an iPhone. The Cherokee Nation worked with Apple on this.",
+      "asOf": null,
+      "sources": ["cherokee-syllabary-npr", "cherokee-syllabary-upi", "cherokee-syllabary-apple"],
+      "reviewerNote": "The September 2010 release came from the Cherokee Nation. Apple's 2026 page confirms the keyboard, not the 2010 date."
+    }
+  ],
+  "question": {
+    "factId": "sequoyah",
+    "text": "What was unusual about Sequoyah when he began work on the Cherokee script?",
+    "correct": "He could not read or write",
+    "wrong": ["He was only ten years old", "He did not speak Cherokee"]
+  },
+  "connections": [
+    {
+      "to": "apple",
+      "because": "Cherokee letters can be typed on its phones and computers"
+    },
+    {
+      "to": "united-states",
+      "because": "The Cherokee Nation is in the state of Oklahoma"
+    },
+    {
+      "to": "hiragana",
+      "because": "Its signs also stand for syllables"
+    }
+  ],
+  "image": {
+    "path": "/art/cherokee-syllabary.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

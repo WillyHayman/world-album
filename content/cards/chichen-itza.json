@@ -1,0 +1,60 @@
+{
+  "slug": "chichen-itza",
+  "name": "Chichén Itzá",
+  "kind": "landmark",
+  "world": "countries",
+  "album": "landmarks",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "An ancient Maya city in south-east Mexico, known for its great stepped pyramid.",
+  "facts": [
+    {
+      "id": "echo",
+      "text": "Clap your hands in front of the great pyramid, and the echo sounds like the chirp of a bird.",
+      "asOf": null,
+      "sources": ["chichen-itza-nature", "chichen-itza-the", "chichen-itza-atlas"],
+      "reviewerNote": "The sound is compared to the quetzal, a bird important to the Maya. Nobody knows if the builders planned it."
+    },
+    {
+      "id": "inside",
+      "text": "The great pyramid has a smaller pyramid inside it. In 2016, scientists reported an even smaller one inside that.",
+      "asOf": null,
+      "sources": ["chichen-itza-unam", "chichen-itza-cbs"],
+      "reviewerNote": "Found by measuring electricity in the ground, not by digging. One archaeologist says the innermost layer may have been seen in the 1940s."
+    },
+    {
+      "id": "ball-court",
+      "text": "People played a ball game here in the largest court of ancient Mesoamerica. It is longer than a football field.",
+      "asOf": null,
+      "sources": ["chichen-itza-gwr", "chichen-itza-natgeo"],
+      "reviewerNote": "By size. Lengths given run from 149 to 168 metres; a football field is about 105 metres. Check which measure Guinness uses."
+    }
+  ],
+  "question": {
+    "factId": "echo",
+    "text": "What does the echo of a clap sound like in front of the great pyramid?",
+    "correct": "A bird",
+    "wrong": ["A drum", "A bell"]
+  },
+  "connections": [
+    {
+      "to": "mexico",
+      "because": "Stands in the state of Yucatán"
+    },
+    {
+      "to": "spanish",
+      "because": "The most spoken language in Mexico today"
+    },
+    {
+      "to": "pyramids-of-giza",
+      "because": "Another place famous for its ancient pyramids"
+    }
+  ],
+  "image": {
+    "path": "/art/chichen-itza.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

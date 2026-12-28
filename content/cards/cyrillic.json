@@ -1,0 +1,64 @@
+{
+  "slug": "cyrillic",
+  "name": "Cyrillic alphabet",
+  "kind": "writing system",
+  "world": "languages",
+  "album": "writing-systems",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "The letters used to write Russian, Bulgarian, Ukrainian and many other languages.",
+  "facts": [
+    {
+      "id": "cyril",
+      "text": "It is named after Saint Cyril, but most experts think his followers created it, in Bulgaria.",
+      "asOf": null,
+      "sources": ["cyrillic-ebsco", "cyrillic-worldhistory"],
+      "reviewerNote": "Cyril and his brother Methodius made an earlier script, Glagolitic, in about 863. A few scholars disagree about the order."
+    },
+    {
+      "id": "euro",
+      "text": "Newer euro banknotes also show the word \"euro\" in Cyrillic letters: ЕВРО. The first one came out in 2013.",
+      "asOf": null,
+      "sources": ["cyrillic-ecb", "cyrillic-novinite"],
+      "reviewerNote": "The first was the new 5 euro note. Bulgaria, which uses Cyrillic, joined the EU in 2007 and the euro in 2026."
+    },
+    {
+      "id": "holiday",
+      "text": "Every year on 24 May, Bulgaria has a public holiday for its alphabet, education and culture.",
+      "asOf": null,
+      "sources": ["cyrillic-bnt", "cyrillic-bta"],
+      "reviewerNote": "The official name, changed in 2020, also honours Saints Cyril and Methodius."
+    }
+  ],
+  "question": {
+    "factId": "holiday",
+    "text": "Which country has a public holiday for its alphabet on 24 May?",
+    "correct": "Bulgaria",
+    "wrong": ["Finland", "Greece"]
+  },
+  "connections": [
+    {
+      "to": "russian",
+      "because": "Russian is written in Cyrillic"
+    },
+    {
+      "to": "greek-alphabet",
+      "because": "Many Cyrillic letters came from Greek ones"
+    },
+    {
+      "to": "mongolian-script",
+      "because": "Mongolian is written in Cyrillic too"
+    },
+    {
+      "to": "finland",
+      "because": "It uses euro banknotes, which show Cyrillic letters"
+    }
+  ],
+  "image": {
+    "path": "/art/cyrillic.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

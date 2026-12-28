@@ -50,6 +50,10 @@
     {
       "to": "infosys",
       "because": "Based in the city of Bengaluru"
+    },
+    {
+      "to": "bengali",
+      "because": "Widely spoken in the east of the country"
     }
   ],
   "image": {

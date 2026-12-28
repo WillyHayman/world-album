@@ -46,6 +46,10 @@
     {
       "to": "zipline",
       "because": "Another delivery company, but one that uses drones"
+    },
+    {
+      "to": "colombia",
+      "because": "The country where Rappi began"
     }
   ],
   "image": {

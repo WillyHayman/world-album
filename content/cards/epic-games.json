@@ -1,0 +1,60 @@
+{
+  "slug": "epic-games",
+  "name": "Epic Games",
+  "kind": "company",
+  "world": "companies",
+  "album": "startup-unicorns",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "The American company behind the game Fortnite and Unreal Engine, a tool for building 3D worlds.",
+  "facts": [
+    {
+      "id": "name",
+      "text": "In 1992 Tim Sweeney renamed his tiny company Epic MegaGames. He wanted it to sound like a big business.",
+      "asOf": null,
+      "sources": ["epic-games-gamedeveloper", "epic-games-tedium"],
+      "reviewerNote": "It was first called Potomac Computer Systems and was run from his parents' home. It became Epic Games in 1999."
+    },
+    {
+      "id": "zzt",
+      "text": "Its first game, ZZT, used text symbols as pictures. In 2009, 18 years later, Sweeney's father still posted copies to buyers.",
+      "asOf": null,
+      "sources": ["epic-games-howtogeek", "epic-games-gamedeveloper", "epic-games-slashdot"],
+      "reviewerNote": "ZZT came out in January 1991. The detail about his father comes from Sweeney's own 2009 interview, which Slashdot quotes."
+    },
+    {
+      "id": "mandalorian",
+      "text": "The series The Mandalorian used its Unreal Engine to show moving backgrounds on a giant curved screen behind the actors.",
+      "asOf": null,
+      "sources": ["epic-games-unreal", "epic-games-ilm"],
+      "reviewerNote": "True of the first season. The studio used its own software for later work. Epic was still private in November 2026."
+    }
+  ],
+  "question": {
+    "factId": "name",
+    "text": "Why did Tim Sweeney choose the name Epic MegaGames in 1992?",
+    "correct": "To seem like a large firm",
+    "wrong": ["To match his first game", "To please his old teacher"]
+  },
+  "connections": [
+    {
+      "to": "united-states",
+      "because": "Its home country"
+    },
+    {
+      "to": "tencent",
+      "because": "Owns a part of Epic Games"
+    },
+    {
+      "to": "sony",
+      "because": "Owns a small part of Epic Games"
+    }
+  ],
+  "image": {
+    "path": "/art/epic-games.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

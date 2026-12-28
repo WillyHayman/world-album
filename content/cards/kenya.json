@@ -1,0 +1,60 @@
+{
+  "slug": "kenya",
+  "name": "Kenya",
+  "kind": "country",
+  "world": "countries",
+  "album": "countries-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A country in East Africa, crossed by the equator, with grasslands, high mountains and warm beaches.",
+  "facts": [
+    {
+      "id": "geothermal",
+      "text": "Hot rocks under the ground help to light Kenya. In 2024, they gave over 40% of the electricity it produced.",
+      "asOf": "2024",
+      "sources": ["kenya-zawya", "kenya-planete"],
+      "reviewerNote": "Zawya, from the official 2025 Economic Survey: 44.2% of local production. Planète Énergies: 46%. A Nation article, from the regulator: 39.8%, perhaps counting imports. Check the survey."
+    },
+    {
+      "id": "turkana-boy",
+      "text": "A boy who lived about 1.5 million years ago was found near Lake Turkana. Much of his skeleton was still there.",
+      "asOf": null,
+      "sources": ["kenya-museums", "kenya-scitable"],
+      "reviewerNote": "Found in 1984, with 108 bones. Dates vary from 1.5 to 1.6 million years. An early human, called Homo erectus or Homo ergaster."
+    },
+    {
+      "id": "iten",
+      "text": "So many running champions have trained in the small mountain town of Iten that it is called the Home of Champions.",
+      "asOf": null,
+      "sources": ["kenya-athletics", "kenya-cbc"],
+      "reviewerNote": "World Athletics gave the town a heritage plaque in 2019. It is about 2,400 metres above sea level."
+    }
+  ],
+  "question": {
+    "factId": "geothermal",
+    "text": "What gave Kenya over 40% of its electricity in 2024?",
+    "correct": "Heat from under the ground",
+    "wrong": ["Waves from the ocean", "Coal from deep mines"]
+  },
+  "connections": [
+    {
+      "to": "swahili",
+      "because": "An official language, with English"
+    },
+    {
+      "to": "ethiopia",
+      "because": "Its neighbour to the north"
+    },
+    {
+      "to": "english",
+      "because": "An official language, with Swahili"
+    }
+  ],
+  "image": {
+    "path": "/art/kenya.svg",
+    "credit": "Flag of Kenya, from flag-icons by Panayiotis Lipiridis",
+    "licence": "MIT"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "bengali-script",
+  "name": "Bengali script",
+  "kind": "writing system",
+  "world": "languages",
+  "album": "writing-systems",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "The script of Bangladesh and parts of eastern India. It is written from left to right.",
+  "facts": [
+    {
+      "id": "four",
+      "text": "Be careful with numbers: the Bengali sign ৪ looks like an 8, but it means 4.",
+      "asOf": null,
+      "sources": ["bengali-script-chart", "bengali-script-plover"],
+      "reviewerNote": "Check that the site's font shows the Bengali sign and not a box. The chart names the sign 'digit four'; the likeness to 8 is visual."
+    },
+    {
+      "id": "both-sides",
+      "text": "Some vowel signs have two parts. One part goes before the consonant and the other part goes after it.",
+      "asOf": null,
+      "sources": ["bengali-script-chart", "bengali-script-r12a"],
+      "reviewerNote": "These are the signs for O and AU, ো and ৌ. The vowel is spoken after the consonant."
+    },
+    {
+      "id": "assamese",
+      "text": "It is not only for Bengali. Assamese, a language of north-east India, uses the same script with a few letters of its own.",
+      "asOf": null,
+      "sources": ["bengali-script-faq"],
+      "reviewerNote": "Unicode treats the two as one script. In Assam the preferred name is Assamese or Asamiya script, so keep the wording respectful."
+    }
+  ],
+  "question": {
+    "factId": "four",
+    "text": "The Bengali number sign ৪ looks like an 8. What number does it mean?",
+    "correct": "4",
+    "wrong": ["6", "9"]
+  },
+  "connections": [
+    {
+      "to": "bengali",
+      "because": "The language that gives the script its name"
+    },
+    {
+      "to": "india",
+      "because": "Used in Assam and West Bengal"
+    },
+    {
+      "to": "devanagari",
+      "because": "A related script, used for Hindi and other languages"
+    }
+  ],
+  "image": {
+    "path": "/art/bengali-script.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

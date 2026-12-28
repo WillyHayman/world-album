@@ -46,6 +46,10 @@
     {
       "to": "japan",
       "because": "Children in Japan learn it before kanji"
+    },
+    {
+      "to": "katakana",
+      "because": "Another Japanese script, for the same sounds"
     }
   ],
   "image": {

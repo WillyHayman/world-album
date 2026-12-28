@@ -1,0 +1,60 @@
+{
+  "slug": "tencent",
+  "name": "Tencent",
+  "kind": "company",
+  "world": "companies",
+  "album": "technology-giants",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A Chinese technology company known for its chat app WeChat and for video games.",
+  "facts": [
+    {
+      "id": "penguin",
+      "text": "Its mascot is a penguin. The bird was first the logo of QQ, a chat app that Tencent launched in 1999.",
+      "asOf": null,
+      "sources": ["tencent-penguin"],
+      "reviewerNote": "From Tencent's own post on X. Accounts of the first logo differ: some say a pager or a pigeon came before the penguin."
+    },
+    {
+      "id": "envelopes",
+      "text": "At Lunar New Year, many people in China give money in red envelopes. In 2014, WeChat let them send these by phone.",
+      "asOf": null,
+      "sources": ["tencent-red-scmp", "tencent-red-tnw", "tencent-red-cd"],
+      "reviewerNote": null
+    },
+    {
+      "id": "bridges",
+      "text": "Its headquarters in Shenzhen has two towers joined by three bridges. Inside one bridge are a running track and a basketball court.",
+      "asOf": null,
+      "sources": ["tencent-hq-dezeen", "tencent-hq-wsp", "tencent-hq-designboom"],
+      "reviewerNote": "One source says the track continues through both towers. Tencent is building a newer campus, so check that this is still its headquarters."
+    }
+  ],
+  "question": {
+    "factId": "envelopes",
+    "text": "Which New Year gift could WeChat users send by phone from 2014?",
+    "correct": "Money in red envelopes",
+    "wrong": ["Paper lantern pictures", "Boxes of sweet cakes"]
+  },
+  "connections": [
+    {
+      "to": "mandarin-chinese",
+      "because": "The official language of China, its home country"
+    },
+    {
+      "to": "chinese-characters",
+      "because": "Many WeChat messages are written with them"
+    },
+    {
+      "to": "epic-games",
+      "because": "Tencent owns part of this games company"
+    }
+  ],
+  "image": {
+    "path": "/art/tencent.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

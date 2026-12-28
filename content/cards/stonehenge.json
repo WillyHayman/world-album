@@ -1,0 +1,60 @@
+{
+  "slug": "stonehenge",
+  "name": "Stonehenge",
+  "kind": "landmark",
+  "world": "countries",
+  "album": "landmarks",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A circle of huge standing stones in the south of England, built thousands of years ago.",
+  "facts": [
+    {
+      "id": "altar",
+      "text": "Its largest central stone came from northern Scotland, hundreds of kilometres away. No one knows how it was moved.",
+      "asOf": null,
+      "sources": ["stonehenge-ucl", "stonehenge-npr"],
+      "reviewerNote": "The Altar Stone. Study published in Nature in August 2024. The exact place in Scotland was not known. Check for newer research."
+    },
+    {
+      "id": "auction",
+      "text": "In 1915, a local man bought Stonehenge at an auction for £6,600. Three years later, he gave it to the nation.",
+      "asOf": null,
+      "sources": ["stonehenge-auction", "stonehenge-countrylife"],
+      "reviewerNote": "The buyer was Cecil Chubb. The story that he had gone to buy chairs is not confirmed, so the card leaves it out."
+    },
+    {
+      "id": "sun",
+      "text": "On the longest day of the year, the sun rises behind one special stone and shines into the centre.",
+      "asOf": null,
+      "sources": ["stonehenge-solstice", "stonehenge-celestial"],
+      "reviewerNote": "The Heel Stone, around 21 June. English Heritage says midwinter may have mattered more to the builders."
+    }
+  ],
+  "question": {
+    "factId": "auction",
+    "text": "How did a local man become the owner of Stonehenge in 1915?",
+    "correct": "He bought it at an auction",
+    "wrong": ["He won it in a card game", "He was given it by the king"]
+  },
+  "connections": [
+    {
+      "to": "english",
+      "because": "The language of England, where it stands"
+    },
+    {
+      "to": "moai",
+      "because": "Another place where people moved huge stones long ago"
+    },
+    {
+      "to": "great-zimbabwe",
+      "because": "Another old site famous for its great stones"
+    }
+  ],
+  "image": {
+    "path": "/art/stonehenge.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

@@ -50,6 +50,10 @@
     {
       "to": "swahili",
       "because": "Swahili has many words from Arabic"
+    },
+    {
+      "to": "arabic-script",
+      "because": "The letters used to write Arabic"
     }
   ],
   "image": {

@@ -1,0 +1,60 @@
+{
+  "slug": "cuneiform",
+  "name": "Cuneiform",
+  "kind": "writing system",
+  "world": "languages",
+  "album": "writing-systems",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "One of the oldest writing systems. It began in ancient Mesopotamia, in what is now Iraq.",
+  "facts": [
+    {
+      "id": "wedge",
+      "text": "Writers pressed a cut reed into wet clay. The marks looked like wedges, and \"cuneiform\" means \"wedge-shaped\".",
+      "asOf": null,
+      "sources": ["cuneiform-bm", "cuneiform-ucl"],
+      "reviewerNote": "The word comes from the Latin 'cuneus', a wedge."
+    },
+    {
+      "id": "complaint",
+      "text": "The oldest known customer complaint is in cuneiform. Nearly 4,000 years ago, a man was angry about bad copper.",
+      "asOf": null,
+      "sources": ["cuneiform-guinness", "cuneiform-natgeo", "cuneiform-liverpool"],
+      "reviewerNote": "Superlative. From about 1750 BC, so about 3,770 years ago. Nanni wrote to the merchant Ea-nasir. The tablet belongs to the British Museum."
+    },
+    {
+      "id": "long",
+      "text": "It was used for about 3,000 years. The last text with a known date, from the year 75, is about the stars and planets.",
+      "asOf": null,
+      "sources": ["cuneiform-ucl", "cuneiform-met", "cuneiform-archaeology"],
+      "reviewerNote": "First used about 3200 BC. Some sources date the last text to 79 or 80. The script may have been used a little longer."
+    }
+  ],
+  "question": {
+    "factId": "complaint",
+    "text": "What was a customer angry about in a cuneiform letter from nearly 4,000 years ago?",
+    "correct": "Bad copper",
+    "wrong": ["Sour milk", "Broken pots"]
+  },
+  "connections": [
+    {
+      "to": "amazon",
+      "because": "Its customers write reviews; one wrote a complaint in cuneiform"
+    },
+    {
+      "to": "egyptian-hieroglyphs",
+      "because": "Another of the oldest writing systems"
+    },
+    {
+      "to": "arabic",
+      "because": "A relative of Akkadian, a language written in cuneiform"
+    }
+  ],
+  "image": {
+    "path": "/art/cuneiform.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

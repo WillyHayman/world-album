@@ -1,0 +1,64 @@
+{
+  "slug": "united-states",
+  "name": "United States",
+  "kind": "country",
+  "world": "countries",
+  "album": "countries-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A country of 50 states in North America, from hot deserts to the icy north of Alaska.",
+  "facts": [
+    {
+      "id": "cave",
+      "text": "Mammoth Cave in Kentucky is the longest known cave in the world. People have mapped over 680 km of it so far.",
+      "asOf": "2026-12",
+      "sources": ["united-states-nps", "united-states-nps-cave", "united-states-livescience"],
+      "reviewerNote": "By mapped length: 426 miles, or about 686 km. An older park page still says 412 miles. The number grows."
+    },
+    {
+      "id": "diomede",
+      "text": "A small Alaskan island is only 3.8 km from a Russian one, but its clocks are almost a full day behind.",
+      "asOf": null,
+      "sources": ["united-states-nasa", "united-states-usgs"],
+      "reviewerNote": "Little Diomede and Big Diomede. The gap is 21 hours in winter and 20 in summer. The date line runs between them."
+    },
+    {
+      "id": "tornadoes",
+      "text": "The United States has more tornadoes than any other country: over 1,000 in a normal year.",
+      "asOf": null,
+      "sources": ["united-states-pbs", "united-states-fp"],
+      "reviewerNote": "By number reported. PBS says about 1,200 a year; Foreign Policy says over 1,000, from NOAA. By land area, the UK is said to have more."
+    }
+  ],
+  "question": {
+    "factId": "cave",
+    "text": "What is record-breaking about Mammoth Cave in Kentucky?",
+    "correct": "Its length",
+    "wrong": ["Its temperature", "Its age"]
+  },
+  "connections": [
+    {
+      "to": "english",
+      "because": "The most spoken language in the country"
+    },
+    {
+      "to": "statue-of-liberty",
+      "because": "Stands in New York Harbor"
+    },
+    {
+      "to": "nvidia",
+      "because": "A chip company based in California"
+    },
+    {
+      "to": "mexico",
+      "because": "Its neighbour to the south"
+    }
+  ],
+  "image": {
+    "path": "/art/united-states.svg",
+    "credit": "Flag of the United States, redrawn from the official design",
+    "licence": "See credit"
+  }
+}

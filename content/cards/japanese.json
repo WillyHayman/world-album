@@ -46,6 +46,10 @@
     {
       "to": "hiragana",
       "because": "One of its three scripts"
+    },
+    {
+      "to": "katakana",
+      "because": "One of the scripts used to write it"
     }
   ],
   "image": {

@@ -1,0 +1,60 @@
+{
+  "slug": "amazon",
+  "name": "Amazon",
+  "kind": "company",
+  "world": "companies",
+  "album": "technology-giants",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "An American company that began as an online bookshop and now sells almost everything.",
+  "facts": [
+    {
+      "id": "book",
+      "text": "The first book Amazon sold, in 1995, was about using computer models to study how people think.",
+      "asOf": null,
+      "sources": ["amazon-garage", "amazon-smithsonian", "amazon-indiana-book"],
+      "reviewerNote": "Fluid Concepts and Creative Analogies, by Douglas Hofstadter and colleagues. The buyer dates his order to 3 April 1995, during testing. Other sources say July."
+    },
+    {
+      "id": "desk",
+      "text": "In 1995, Amazon's early team needed desks. They made them from doors, because doors were cheaper.",
+      "asOf": null,
+      "sources": ["amazon-door-desk", "amazon-foxbusiness"],
+      "reviewerNote": "Check that Amazon's page gives the price as the reason. Fox Business does. One outlet dates the desk to 1998, but Amazon says summer 1995."
+    },
+    {
+      "id": "robots",
+      "text": "By mid-2025, Amazon had put one million robots to work. The millionth went to a centre in Japan.",
+      "asOf": "2025-06",
+      "sources": ["amazon-robots", "amazon-techcrunch"],
+      "reviewerNote": "This counts robots deployed over time. Check whether all are still in use."
+    }
+  ],
+  "question": {
+    "factId": "desk",
+    "text": "What did Amazon's early team use to make desks?",
+    "correct": "Doors",
+    "wrong": ["Shelves", "Crates"]
+  },
+  "connections": [
+    {
+      "to": "japan",
+      "because": "Its one millionth robot went to a centre there"
+    },
+    {
+      "to": "united-states",
+      "because": "Its home country"
+    },
+    {
+      "to": "netflix",
+      "because": "Both offer films and series online"
+    }
+  ],
+  "image": {
+    "path": "/art/amazon.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

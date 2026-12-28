@@ -1,0 +1,60 @@
+{
+  "slug": "intel",
+  "name": "Intel",
+  "kind": "company",
+  "world": "companies",
+  "album": "technology-giants",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "An American company that makes the main chips inside many computers.",
+  "facts": [
+    {
+      "id": "name",
+      "text": "Intel is short for \"integrated electronics\". A hotel chain had a similar name, so the founders paid for the right to use theirs.",
+      "asOf": null,
+      "sources": ["intel-name"],
+      "reviewerNote": "The hotel chain was called Intelco. Intel recalls a price of $15,000. Sources disagree on whether the change came weeks or a year after the founding in July 1968."
+    },
+    {
+      "id": "calculator",
+      "text": "Its famous 4004 chip, launched in 1971, began as an order from a Japanese company that made calculators.",
+      "asOf": null,
+      "sources": ["intel-4004", "intel-4004-vault"],
+      "reviewerNote": "The company was Busicom. The card avoids \"first microprocessor\", which other companies dispute."
+    },
+    {
+      "id": "sound",
+      "text": "The five notes in its adverts were written by an Austrian composer, Walter Werzowa. They mix sounds such as xylophone and marimba.",
+      "asOf": null,
+      "sources": ["intel-sound", "intel-sound-gamestar"],
+      "reviewerNote": "Most sources date the sound to 1994; one says earlier. Check that the page names the instruments."
+    }
+  ],
+  "question": {
+    "factId": "name",
+    "text": "Which business already had a name very close to Intel?",
+    "correct": "A hotel chain",
+    "wrong": ["A radio station", "A shoe factory"]
+  },
+  "connections": [
+    {
+      "to": "japan",
+      "because": "Its 4004 chip was first ordered by a Japanese company"
+    },
+    {
+      "to": "microsoft",
+      "because": "Many Windows computers run on Intel chips"
+    },
+    {
+      "to": "united-states",
+      "because": "Its home country"
+    }
+  ],
+  "image": {
+    "path": "/art/intel.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "blablacar",
+  "name": "BlaBlaCar",
+  "kind": "company",
+  "world": "companies",
+  "album": "startup-unicorns",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "An app from France that helps drivers share empty car seats with people going the same way.",
+  "facts": [
+    {
+      "id": "name",
+      "text": "The name comes from talking. Members say how chatty they are in a car: Bla, BlaBla or BlaBlaBla.",
+      "asOf": null,
+      "sources": ["blablacar-chatty", "blablacar-name"],
+      "reviewerNote": "Check which newsroom page tells the story of the name: p=6390 or p=6367. The French site was called Covoiturage.fr before."
+    },
+    {
+      "id": "christmas",
+      "text": "The idea came at Christmas in 2003. The trains were full, and Frédéric Mazzella saw many cars with empty seats on the road.",
+      "asOf": null,
+      "sources": ["blablacar-story"],
+      "reviewerNote": "His sister drove him home. The company itself was started later."
+    },
+    {
+      "id": "india",
+      "text": "BlaBlaCar closed its office in India in 2017. By 2025, India was its largest market for shared car rides.",
+      "asOf": "2025-10",
+      "sources": ["blablacar-india", "blablacar-techcrunch"],
+      "reviewerNote": "Largest by number of carpool passengers. Some sites give 2016 for leaving India. No listing or sale was reported in 2026."
+    }
+  ],
+  "question": {
+    "factId": "name",
+    "text": "On BlaBlaCar, what does choosing Bla, BlaBla or BlaBlaBla tell other people?",
+    "correct": "How much you talk",
+    "wrong": ["How fast you drive", "How far you travel"]
+  },
+  "connections": [
+    {
+      "to": "france",
+      "because": "Where the company began"
+    },
+    {
+      "to": "india",
+      "because": "Its largest market for shared car rides in 2025"
+    },
+    {
+      "to": "back-market",
+      "because": "Another company that began in France"
+    }
+  ],
+  "image": {
+    "path": "/art/blablacar.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "quintoandar",
+  "name": "QuintoAndar",
+  "kind": "company",
+  "world": "companies",
+  "album": "startup-unicorns",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A Brazilian company that helps people rent, buy and sell homes online. Its name means \"fifth floor\" in Portuguese.",
+  "facts": [
+    {
+      "id": "guarantor",
+      "text": "Many renters in Brazil need a person who promises to pay if they cannot. In 2015, QuintoAndar began renting homes without one.",
+      "asOf": null,
+      "sources": ["quintoandar-careers", "quintoandar-guarantor"],
+      "reviewerNote": "This person is called a fiador. The company says it has rented homes without one since 2015. Some newer contract types do ask for a paid guarantee."
+    },
+    {
+      "id": "logo",
+      "text": "Its logo is a letter Q drawn like the plan of a home, with an open door.",
+      "asOf": null,
+      "sources": ["quintoandar-porto", "quintoandar-startups"],
+      "reviewerNote": "Design from January 2022. Check that this logo is still in use."
+    },
+    {
+      "id": "photos",
+      "text": "Its AI search looks at photos of homes. People can ask for things they want to see, such as wooden floors.",
+      "asOf": "2025-01",
+      "sources": ["quintoandar-ai"],
+      "reviewerNote": "The company was still private in 2026. An executive said in June 2026 that it will probably list on a stock market outside Brazil one day. Unicorn cards are rechecked every three months."
+    }
+  ],
+  "question": {
+    "factId": "logo",
+    "text": "Which part of a home is open in QuintoAndar's logo?",
+    "correct": "A door",
+    "wrong": ["A window", "A gate"]
+  },
+  "connections": [
+    {
+      "to": "brazil",
+      "because": "Its home country"
+    },
+    {
+      "to": "portuguese",
+      "because": "Its name means \"fifth floor\" in Portuguese"
+    },
+    {
+      "to": "kavak",
+      "because": "Another company that began in Latin America"
+    }
+  ],
+  "image": {
+    "path": "/art/quintoandar.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

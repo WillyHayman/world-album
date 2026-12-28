@@ -1,0 +1,64 @@
+{
+  "slug": "chinese-characters",
+  "name": "Chinese characters",
+  "kind": "writing system",
+  "world": "languages",
+  "album": "writing-systems",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A writing system that began more than 3,000 years ago and is still used every day.",
+  "facts": [
+    {
+      "id": "bones",
+      "text": "The oldest large group of Chinese writings was cut into animal bones and turtle shells, over 3,000 years ago.",
+      "asOf": null,
+      "sources": ["chinese-characters-chinadaily", "chinese-characters-people"],
+      "reviewerNote": "Both are Chinese state media and may share one Xinhua report. A museum or UNESCO page would be better. Late Shang dynasty; UNESCO's Memory of the World register since 2017."
+    },
+    {
+      "id": "computers",
+      "text": "In 2025, the number of these characters in Unicode, the system computers use for text, passed 100,000.",
+      "asOf": "2025-09",
+      "sources": ["chinese-characters-unicode", "chinese-characters-irg"],
+      "reviewerNote": "The table gives 101,996. It covers characters from China, Japan, Korea, Vietnam and other places. Nobody uses them all."
+    },
+    {
+      "id": "forest",
+      "text": "The character for \"tree\" is 木. Put three trees together and you get 森, which means \"forest\".",
+      "asOf": null,
+      "sources": ["chinese-characters-houston", "chinese-characters-dong"],
+      "reviewerNote": "In modern Mandarin, the everyday word for forest is 森林."
+    }
+  ],
+  "question": {
+    "factId": "bones",
+    "text": "What were the oldest large group of Chinese writings cut into?",
+    "correct": "Bones and shells",
+    "wrong": ["Wood and leather", "Gold and silver"]
+  },
+  "connections": [
+    {
+      "to": "mandarin-chinese",
+      "because": "Used to write it"
+    },
+    {
+      "to": "japanese",
+      "because": "Japanese borrowed them and calls them kanji"
+    },
+    {
+      "to": "katakana",
+      "because": "Katakana signs were made from parts of them"
+    },
+    {
+      "to": "japan",
+      "because": "Children there learn them at school"
+    }
+  ],
+  "image": {
+    "path": "/art/chinese-characters.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

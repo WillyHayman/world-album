@@ -1,0 +1,60 @@
+{
+  "slug": "apple",
+  "name": "Apple",
+  "kind": "company",
+  "world": "companies",
+  "album": "technology-giants",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "An American company known for its computers, phones and music players.",
+  "facts": [
+    {
+      "id": "logo",
+      "text": "Apple's first logo, from 1976, showed the scientist Isaac Newton sitting under an apple tree.",
+      "asOf": null,
+      "sources": ["apple-infobae", "apple-creativebloq", "apple-cultofmac"],
+      "reviewerNote": "Drawn by co-founder Ronald Wayne and replaced within about a year by the bitten apple."
+    },
+    {
+      "id": "board",
+      "text": "Its first computer, the Apple-1, was sold as a circuit board. Buyers had to add a keyboard and a screen.",
+      "asOf": null,
+      "sources": ["apple-si", "apple-chm"],
+      "reviewerNote": "Buyers also needed a power supply. The Computer History Museum speaks of a kit, while others say the board came assembled. The card avoids this."
+    },
+    {
+      "id": "ipod",
+      "text": "The first iPod, shown in October 2001, held up to 1,000 songs and weighed about 185 grams.",
+      "asOf": null,
+      "sources": ["apple-ipod"],
+      "reviewerNote": "Apple gives the weight as 6.5 ounces, which is about 184 grams."
+    }
+  ],
+  "question": {
+    "factId": "logo",
+    "text": "Which scientist appeared in Apple's first logo?",
+    "correct": "Isaac Newton",
+    "wrong": ["Albert Einstein", "Galileo Galilei"]
+  },
+  "connections": [
+    {
+      "to": "arm",
+      "because": "Apple helped to start Arm in 1990"
+    },
+    {
+      "to": "adobe",
+      "because": "The first Photoshop ran only on Apple's Mac computers"
+    },
+    {
+      "to": "united-states",
+      "because": "Its home country"
+    }
+  ],
+  "image": {
+    "path": "/art/apple.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

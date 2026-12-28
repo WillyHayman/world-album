@@ -13,9 +13,9 @@ const id = (...parts) =>
     .replace(/^(.{8})(.{4})(.{4})(.{4})(.{12})$/, "$1-$2-$3-$4-$5");
 const sql = (v) =>
   v === null || v === undefined ? "null" : typeof v === "string" ? `'${v.replaceAll("'", "''")}'` : String(v);
-const insert = (table, columns, rows) =>
+const insert = (table, columns, rows, ending = "") =>
   rows.length
-    ? `insert into public.${table} (${columns}) values\n${rows.map((r) => `  (${r.map(sql).join(", ")})`).join(",\n")};\n`
+    ? `insert into public.${table} (${columns}) values\n${rows.map((r) => `  (${r.map(sql).join(", ")})`).join(",\n")}${ending};\n`
     : "";
 
 // Album by album, in card-number order. Repeats after ten.
@@ -105,6 +105,8 @@ export function buildSeed(only) {
         s.found,
         s.openedBy ? s.found : null,
       ]),
+      // A new card may cite a page that an earlier card already uses.
+      only ? " on conflict (id) do nothing" : "",
     ),
     insert(
       "facts",
@@ -141,12 +143,25 @@ export function buildSeed(only) {
     ),
     insert(
       "card_drafts",
-      "slug, doc, ai_assisted, live_doc",
-      cards.map((c) => {
-        const doc = JSON.stringify(toDoc(c, sources));
-        return [c.slug, doc, c.draftedBy === "ai", doc];
-      }),
+      "slug, doc, ai_assisted",
+      cards.map((c) => [c.slug, JSON.stringify(toDoc(c, sources)), c.draftedBy === "ai"]),
     ),
+    // Written once and copied, because every byte counts when the file is pasted into the SQL editor.
+    `update public.card_drafts set live_doc = doc where slug in (${cards.map((c) => sql(c.slug)).join(", ")});\n`,
+    // Links added to cards that are already there also go into their drafts, or publishing would lose them.
+    links
+      .filter((l) => !wanted.has(l.from))
+      .map((l) => {
+        const add = sql(JSON.stringify([{ to: l.to, note: l.because }]));
+        const has = sql(JSON.stringify({ links: [{ to: l.to }] }));
+        return ["doc", "live_doc"]
+          .map(
+            (field) =>
+              `update public.card_drafts set ${field} = jsonb_set(${field}, '{links}', (${field} -> 'links') || ${add}::jsonb) where slug = ${sql(l.from)} and not ${field} @> ${has}::jsonb;\n`,
+          )
+          .join("");
+      })
+      .join(""),
     "commit;\n",
   ].join("\n");
 }

@@ -1,0 +1,60 @@
+{
+  "slug": "lenovo",
+  "name": "Lenovo",
+  "kind": "company",
+  "world": "companies",
+  "album": "technology-giants",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A computer company that started in Beijing and now sells laptops around the world.",
+  "facts": [
+    {
+      "id": "start",
+      "text": "Lenovo began in Beijing in 1984 with ten engineers, one business leader and about 25,000 US dollars.",
+      "asOf": null,
+      "sources": ["lenovo-history", "lenovo-ebsco"],
+      "reviewerNote": "Lenovo says \"1 entrepreneur, 10 engineers\". Other sources count eleven engineers in total. The money was 200,000 yuan."
+    },
+    {
+      "id": "name",
+      "text": "It was once called Legend in English. The new name joins \"Le\" from Legend with \"novo\", from the Latin word for new.",
+      "asOf": null,
+      "sources": ["lenovo-ebsco", "lenovo-name-aa"],
+      "reviewerNote": "The change was announced in 2003."
+    },
+    {
+      "id": "bento",
+      "text": "Its black ThinkPad laptops were first made by IBM. Their simple shape was inspired by a bento, a Japanese lunch box.",
+      "asOf": null,
+      "sources": ["lenovo-bento-fortune", "lenovo-bento-time", "lenovo-ibm"],
+      "reviewerNote": "The designer, Richard Sapper, sometimes named a cigar box instead. Lenovo bought the IBM computer business in 2005. Check that the ibm card does not use the same fact."
+    }
+  ],
+  "question": {
+    "factId": "bento",
+    "text": "Which kind of box inspired the shape of ThinkPad laptops?",
+    "correct": "A Japanese lunch box",
+    "wrong": ["A Swiss music box", "A French jewellery box"]
+  },
+  "connections": [
+    {
+      "to": "mandarin-chinese",
+      "because": "The official language of China, where it began"
+    },
+    {
+      "to": "ibm",
+      "because": "Lenovo bought its personal computer business in 2005"
+    },
+    {
+      "to": "japan",
+      "because": "A Japanese lunch box inspired its ThinkPad laptops"
+    }
+  ],
+  "image": {
+    "path": "/art/lenovo.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

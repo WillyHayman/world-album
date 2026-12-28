@@ -1,0 +1,56 @@
+{
+  "slug": "airwallex",
+  "name": "Airwallex",
+  "kind": "company",
+  "world": "companies",
+  "album": "startup-unicorns",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A payments company that began in Melbourne. It helps businesses send and receive money across borders.",
+  "facts": [
+    {
+      "id": "coffee",
+      "text": "The idea came from a coffee shop. Its owners paid high fees when they bought cups and labels from China.",
+      "asOf": null,
+      "sources": ["airwallex-about", "airwallex-cnbc", "airwallex-contrary"],
+      "reviewerNote": "The cups and labels are named by Contrary Research. The company's own page confirms the Melbourne coffee shop and the trouble with overseas payments."
+    },
+    {
+      "id": "investor",
+      "text": "Co-founder Lucy Liu put 1 million US dollars into the idea in 2015, when she barely knew co-founder Jack Zhang.",
+      "asOf": null,
+      "sources": ["airwallex-forbes-au", "airwallex-tatler"],
+      "reviewerNote": "'Barely knew' comes from Forbes Australia. Sources disagree on whether it was agreed at a dinner or in the coffee shop, and Fortune says she first offered 2 million."
+    },
+    {
+      "id": "offer",
+      "text": "In 2018, a larger payments company, Stripe, offered to buy it for about $1.2 billion. The founders said no.",
+      "asOf": null,
+      "sources": ["airwallex-nasdaq", "airwallex-tc", "airwallex-about"],
+      "reviewerNote": "The amount comes from co-founder Jack Zhang in December 2025; an older report says $1 billion. Airwallex's own page mentions a bid from a much larger competitor without naming it. Still private in December 2026, but the company wants to be ready for a stock market listing. Unicorn cards are rechecked every three months."
+    }
+  ],
+  "question": {
+    "factId": "coffee",
+    "text": "What kind of business gave the founders the idea for Airwallex?",
+    "correct": "A coffee shop",
+    "wrong": ["A travel agency", "A toy factory"]
+  },
+  "connections": [
+    {
+      "to": "australia",
+      "because": "It was founded in Melbourne"
+    },
+    {
+      "to": "stripe",
+      "because": "It once offered to buy Airwallex"
+    }
+  ],
+  "image": {
+    "path": "/art/airwallex.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

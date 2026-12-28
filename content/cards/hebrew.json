@@ -50,6 +50,10 @@
     {
       "to": "ethiopia",
       "because": "Amharic, a relative of Hebrew, is widely spoken there"
+    },
+    {
+      "to": "hebrew-alphabet",
+      "because": "The letters used to write Hebrew"
     }
   ],
   "image": {

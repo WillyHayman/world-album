@@ -1,0 +1,60 @@
+{
+  "slug": "great-zimbabwe",
+  "name": "Great Zimbabwe",
+  "kind": "landmark",
+  "world": "countries",
+  "album": "landmarks",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "The ruins of a stone city in southern Africa. Its high walls were built without mortar.",
+  "facts": [
+    {
+      "id": "name",
+      "text": "The country of Zimbabwe took its name from this place. In Shona, it means \"houses of stone\".",
+      "asOf": null,
+      "sources": ["great-zimbabwe-gov", "great-zimbabwe-natgeo"],
+      "reviewerNote": "The government gives this meaning. Some scholars prefer 'venerated houses'."
+    },
+    {
+      "id": "birds",
+      "text": "Eight birds carved from soapstone were found in the ruins. One such bird is now on Zimbabwe's flag.",
+      "asOf": null,
+      "sources": ["great-zimbabwe-met", "great-zimbabwe-bird"],
+      "reviewerNote": "The government page is about the Zimbabwe Bird as a national symbol."
+    },
+    {
+      "id": "trade",
+      "text": "Pottery from China was found here, though the city is hundreds of kilometres from the sea.",
+      "asOf": null,
+      "sources": ["great-zimbabwe-pbs", "great-zimbabwe-blackpast"],
+      "reviewerNote": "PBS says the site is 300 miles (about 480 km) from the Indian Ocean. The pottery is green-glazed celadon."
+    }
+  ],
+  "question": {
+    "factId": "name",
+    "text": "What does the name Zimbabwe mean?",
+    "correct": "Houses of stone",
+    "wrong": ["River of gold", "Land of lions"]
+  },
+  "connections": [
+    {
+      "to": "zulu",
+      "because": "Shona, the language of its builders, is related to Zulu"
+    },
+    {
+      "to": "great-wall-of-china",
+      "because": "Another place known for its great stone walls"
+    },
+    {
+      "to": "djenne-mosque",
+      "because": "Another famous landmark in Africa"
+    }
+  ],
+  "image": {
+    "path": "/art/great-zimbabwe.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

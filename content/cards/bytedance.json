@@ -1,0 +1,60 @@
+{
+  "slug": "bytedance",
+  "name": "ByteDance",
+  "kind": "company",
+  "world": "companies",
+  "album": "startup-unicorns",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "The Chinese technology company behind the video apps TikTok and Douyin.",
+  "facts": [
+    {
+      "id": "apartment",
+      "text": "ByteDance began in a four-bedroom apartment in Beijing in March 2012.",
+      "asOf": null,
+      "sources": ["bytedance-about"],
+      "reviewerNote": null
+    },
+    {
+      "id": "developer",
+      "text": "In its first year, the team wanted to launch 12 apps at once. It had only one Android developer.",
+      "asOf": null,
+      "sources": ["bytedance-blog"],
+      "reviewerNote": "From a company blog post of 6 May 2021 about Li Qiuliang. The address is the blog's index page, so find the post itself. The only source is the company."
+    },
+    {
+      "id": "ame",
+      "text": "Its Chinese video app Douyin first had another name: A.me. It got its new name about three months later, in 2016.",
+      "asOf": null,
+      "sources": ["bytedance-pandaily", "bytedance-ckgsb"],
+      "reviewerNote": "Launched in September 2016, renamed in December 2016. Douyin and TikTok are separate apps. ByteDance is still private in December 2026. Unicorn cards are rechecked every three months."
+    }
+  ],
+  "question": {
+    "factId": "ame",
+    "text": "What was the video app Douyin called when it first came out?",
+    "correct": "A.me",
+    "wrong": ["V.go", "U.up"]
+  },
+  "connections": [
+    {
+      "to": "chinese-characters",
+      "because": "Its Chinese name is written 字节跳动"
+    },
+    {
+      "to": "mandarin-chinese",
+      "because": "The language of its video app Douyin"
+    },
+    {
+      "to": "tencent",
+      "because": "Another large technology company from China"
+    }
+  ],
+  "image": {
+    "path": "/art/bytedance.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

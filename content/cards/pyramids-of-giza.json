@@ -1,0 +1,64 @@
+{
+  "slug": "pyramids-of-giza",
+  "name": "Pyramids of Giza",
+  "kind": "landmark",
+  "world": "countries",
+  "album": "landmarks",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "Huge stone tombs built for kings of ancient Egypt, on the edge of today's Cairo.",
+  "facts": [
+    {
+      "id": "diary",
+      "text": "A diary over 4,500 years old survives. In it, an official called Merer tells how his team took stone to Giza by boat.",
+      "asOf": null,
+      "sources": [
+        "pyramids-of-giza-natgeo-merer",
+        "pyramids-of-giza-arxiv-merer",
+        "pyramids-of-giza-hoi-merer"
+      ],
+      "reviewerNote": "The limestone was probably for the outside of the Great Pyramid. The papyri were found in 2013 by the Red Sea."
+    },
+    {
+      "id": "ship",
+      "text": "A royal wooden ship over 40 metres long was buried in pieces beside the Great Pyramid. Experts have rebuilt it.",
+      "asOf": null,
+      "sources": ["pyramids-of-giza-nova-ship", "pyramids-of-giza-smithsonian-ship"],
+      "reviewerNote": "NOVA counts 1,224 pieces. Lengths of 42 to 43.4 metres are quoted. A second ship is being rebuilt now, so do not confuse the two."
+    },
+    {
+      "id": "tallest",
+      "text": "For about 3,800 years, the Great Pyramid was the tallest structure ever built by people.",
+      "asOf": null,
+      "sources": ["pyramids-of-giza-history-tallest", "pyramids-of-giza-wef-tallest"],
+      "reviewerNote": "By height, first about 146.6 metres. Lincoln Cathedral in England is usually named as the next, in about 1300 or 1311, though its spire's height is sometimes doubted."
+    }
+  ],
+  "question": {
+    "factId": "diary",
+    "text": "How did Merer's team take stone to Giza?",
+    "correct": "By boat",
+    "wrong": ["By camel", "By elephant"]
+  },
+  "connections": [
+    {
+      "to": "egypt",
+      "because": "Just outside the capital, Cairo"
+    },
+    {
+      "to": "burj-khalifa",
+      "because": "The tallest structure of our own time"
+    },
+    {
+      "to": "egyptian-hieroglyphs",
+      "because": "The writing of the people who built the pyramids"
+    }
+  ],
+  "image": {
+    "path": "/art/pyramids-of-giza.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

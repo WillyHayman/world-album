@@ -1,0 +1,60 @@
+{
+  "slug": "thai-script",
+  "name": "Thai script",
+  "kind": "writing system",
+  "world": "languages",
+  "album": "writing-systems",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "The script of Thailand, in which every consonant has a name that is easy to remember.",
+  "facts": [
+    {
+      "id": "names",
+      "text": "Each consonant is named after a word. The first is \"chicken\", and the second is \"egg\".",
+      "asOf": null,
+      "sources": ["thai-script-thaipod", "thai-script-lingodeer", "thai-script-preply"],
+      "reviewerNote": "ก ไก่ and ข ไข่. Only learning sites were found. Check that 'egg' is given as the second letter; a Thai speaker can confirm quickly."
+    },
+    {
+      "id": "typewriter",
+      "text": "Two letters were left off the first Thai typewriter in the 1890s. They are no longer used in normal writing.",
+      "asOf": null,
+      "sources": ["thai-script-bangkokpost", "thai-script-thailetters"],
+      "reviewerNote": "ฃ and ฅ. Sources date the machine 1891 or 1892, so check '1890s'. The letters were already rare, so the card does not say the typewriter was the cause."
+    },
+    {
+      "id": "spaces",
+      "text": "Thai does not put spaces between words. A space usually marks the end of a phrase or sentence.",
+      "asOf": null,
+      "sources": ["thai-script-w3c", "thai-script-w3c-lines"],
+      "reviewerNote": null
+    }
+  ],
+  "question": {
+    "factId": "typewriter",
+    "text": "What left out two Thai letters in the 1890s?",
+    "correct": "The first Thai typewriter",
+    "wrong": ["The first Thai newspaper", "The first Thai dictionary"]
+  },
+  "connections": [
+    {
+      "to": "khmer-script",
+      "because": "Thai script developed from an old form of Khmer script"
+    },
+    {
+      "to": "latin-alphabet",
+      "because": "Latin script puts spaces between words, but Thai does not"
+    },
+    {
+      "to": "cambodia",
+      "because": "Thailand's neighbour, whose old script shaped this one"
+    }
+  ],
+  "image": {
+    "path": "/art/thai-script.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

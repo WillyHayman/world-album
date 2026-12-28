@@ -1,0 +1,60 @@
+{
+  "slug": "khmer-script",
+  "name": "Khmer script",
+  "kind": "writing system",
+  "world": "languages",
+  "album": "writing-systems",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "The script of Cambodia. It has been carved in stone and written by hand for many centuries.",
+  "facts": [
+    {
+      "id": "zero",
+      "text": "A dot on a stone with old Khmer writing, from the year 683, is one of the oldest known zeros.",
+      "asOf": null,
+      "sources": ["khmer-script-smithsonian", "khmer-script-sciam"],
+      "reviewerNote": "Stone K-127 from Sambor. Smithsonian calls it the oldest; Scientific American points to stones from Sumatra. A few sources give 682 or 685."
+    },
+    {
+      "id": "feet",
+      "text": "Many Khmer letters have a second, smaller shape that sits under another letter. It is called the letter's \"foot\".",
+      "asOf": null,
+      "sources": ["khmer-script-r12a", "khmer-script-unicode"],
+      "reviewerNote": "In Khmer, 'cheung aksar'. A few of these shapes stand partly beside the letter. Check which source gives the meaning 'foot'."
+    },
+    {
+      "id": "letters",
+      "text": "Khmer is often said to have the longest alphabet, with 74 letters. A few are no longer used.",
+      "asOf": null,
+      "sources": ["khmer-script-worldatlas", "khmer-script-onzetaal", "khmer-script-seasia"],
+      "reviewerNote": "Superlative credited to Guinness World Records, but the Guinness page was not found. Onze Taal notes that Cherokee has 85 signs. The count includes vowel signs."
+    }
+  ],
+  "question": {
+    "factId": "zero",
+    "text": "Which number is shown as a dot on a Khmer stone from the year 683?",
+    "correct": "Zero",
+    "wrong": ["One", "Ten"]
+  },
+  "connections": [
+    {
+      "to": "cambodia",
+      "because": "Used to write Cambodia's official language"
+    },
+    {
+      "to": "thai-script",
+      "because": "Thai script developed from an old form of it"
+    },
+    {
+      "to": "tamil-script",
+      "because": "Both were once written on palm leaves"
+    }
+  ],
+  "image": {
+    "path": "/art/khmer-script.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

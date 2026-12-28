@@ -1,0 +1,60 @@
+{
+  "slug": "mistral-ai",
+  "name": "Mistral AI",
+  "kind": "company",
+  "world": "companies",
+  "album": "startup-unicorns",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A French company, founded in 2023, that builds artificial intelligence models.",
+  "facts": [
+    {
+      "id": "wind",
+      "text": "Its name is also the name of a wind. The mistral is strong and cold, and it blows across the south of France.",
+      "asOf": null,
+      "sources": ["mistral-ai-ibm", "mistral-ai-fortune", "mistral-ai-axios"],
+      "reviewerNote": "IBM says the founders took the name from the wind. One blog says the founders have never explained it in public."
+    },
+    {
+      "id": "chat",
+      "text": "Its chatbot was called Le Chat, which can be read as \"the cat\" in French. In May 2026 it was renamed Vibe.",
+      "asOf": "2026-05",
+      "sources": ["mistral-ai-vibe", "mistral-ai-release"],
+      "reviewerNote": "The sources support the new name. That \"chat\" is French for cat is dictionary knowledge. No Mistral page found says the joke was planned."
+    },
+    {
+      "id": "free",
+      "text": "It shared its first AI model in September 2023. Anyone could download it, use it and change it for free.",
+      "asOf": null,
+      "sources": ["mistral-ai-7b", "mistral-ai-techcrunch"],
+      "reviewerNote": "The model is Mistral 7B, under the Apache 2.0 licence. Not all later models are free. The company was private when it raised money in September 2026."
+    }
+  ],
+  "question": {
+    "factId": "wind",
+    "text": "In the south of France, what is the mistral?",
+    "correct": "A wind",
+    "wrong": ["A river", "A mountain"]
+  },
+  "connections": [
+    {
+      "to": "france",
+      "because": "Its home country, where the mistral wind blows"
+    },
+    {
+      "to": "asml",
+      "because": "Led a large investment in Mistral AI in 2025"
+    },
+    {
+      "to": "nvidia",
+      "because": "One of the companies that invested in Mistral AI"
+    }
+  ],
+  "image": {
+    "path": "/art/mistral-ai.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

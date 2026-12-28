@@ -1,0 +1,56 @@
+{
+  "slug": "databricks",
+  "name": "Databricks",
+  "kind": "company",
+  "world": "companies",
+  "album": "startup-unicorns",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A US company whose software helps organisations store, sort and study very large amounts of data.",
+  "facts": [
+    {
+      "id": "researchers",
+      "text": "Databricks was founded in 2013 by seven researchers from the University of California, Berkeley.",
+      "asOf": null,
+      "sources": ["databricks-press"],
+      "reviewerNote": null
+    },
+    {
+      "id": "sorting",
+      "text": "In 2014, it sorted 100 terabytes of data in 23 minutes with 206 computers. The old record: 2,100 computers, 72 minutes.",
+      "asOf": null,
+      "sources": ["databricks-sort", "databricks-spark", "databricks-osc"],
+      "reviewerNote": "Daytona GraySort benchmark, 2014, using Apache Spark. A team from UC San Diego tied for the title. The computers were rented cloud machines. One Databricks release gives 70 minutes for the old record."
+    },
+    {
+      "id": "writing",
+      "text": "In 2023, its workers wrote over 15,000 questions, answers and other texts by hand to help teach an AI model.",
+      "asOf": null,
+      "sources": ["databricks-dolly", "databricks-hf"],
+      "reviewerNote": "The dataset is databricks-dolly-15k. Check that the page says about, or more than, 15,000. The company was still private in December 2026, with no filing for a stock market listing. Unicorn cards are rechecked every three months."
+    }
+  ],
+  "question": {
+    "factId": "writing",
+    "text": "What did Databricks workers write by hand in 2023 to help teach an AI model?",
+    "correct": "Questions and answers",
+    "wrong": ["Songs and poems", "Recipes and menus"]
+  },
+  "connections": [
+    {
+      "to": "united-states",
+      "because": "It was started by researchers in California"
+    },
+    {
+      "to": "amazon",
+      "because": "Its 2014 sorting record ran on computers in Amazon's cloud"
+    }
+  ],
+  "image": {
+    "path": "/art/databricks.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

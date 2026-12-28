@@ -1,0 +1,60 @@
+{
+  "slug": "finnish",
+  "name": "Finnish",
+  "kind": "language",
+  "world": "languages",
+  "album": "languages-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "The most spoken language of Finland. It gave the world a famous word for a very hot room.",
+  "facts": [
+    {
+      "id": "han",
+      "text": "Finnish uses one word, hän, for both \"he\" and \"she\". It was already in the first printed Finnish book, in 1543.",
+      "asOf": null,
+      "sources": ["finnish-finland", "finnish-government"],
+      "reviewerNote": "In everyday speech many Finns say 'se' instead, which also has no gender."
+    },
+    {
+      "id": "tolkien",
+      "text": "J.R.R. Tolkien loved the sound of Finnish. It helped him create Quenya, an Elvish language in his books.",
+      "asOf": null,
+      "sources": ["finnish-bnf", "finnish-cuni"],
+      "reviewerNote": "He described finding Finnish as like discovering a cellar full of wine. Check that both pages name Quenya."
+    },
+    {
+      "id": "sauna",
+      "text": "\"Sauna\" is a Finnish word. English borrowed it in the 1880s.",
+      "asOf": null,
+      "sources": ["finnish-etymonline", "finnish-merriam"],
+      "reviewerNote": "Both sources give 1881."
+    }
+  ],
+  "question": {
+    "factId": "han",
+    "text": "What does the Finnish word \"hän\" mean?",
+    "correct": "He or she",
+    "wrong": ["You or me", "We or they"]
+  },
+  "connections": [
+    {
+      "to": "finland",
+      "because": "One of the country's two national languages"
+    },
+    {
+      "to": "nokia",
+      "because": "Nokia is a Finnish company named after a town"
+    },
+    {
+      "to": "english",
+      "because": "English borrowed the word \"sauna\""
+    }
+  ],
+  "image": {
+    "path": "/art/finnish.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

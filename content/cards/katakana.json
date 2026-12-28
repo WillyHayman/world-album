@@ -1,0 +1,60 @@
+{
+  "slug": "katakana",
+  "name": "Katakana",
+  "kind": "writing system",
+  "world": "languages",
+  "album": "writing-systems",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A Japanese script with simple, sharp shapes, often seen on menus and signs.",
+  "facts": [
+    {
+      "id": "parts",
+      "text": "Buddhist monks made katakana about 1,200 years ago. They used parts of Chinese characters as quick notes.",
+      "asOf": null,
+      "sources": ["katakana-omniglot", "katakana-jstage"],
+      "reviewerNote": "Dated to the 9th century, usually its early years. The notes showed how to read Chinese religious texts in Japanese."
+    },
+    {
+      "id": "foreign",
+      "text": "Today it is used for many words from other languages. It is also used for some animal and plant names.",
+      "asOf": null,
+      "sources": ["katakana-nucb", "katakana-nippon"],
+      "reviewerNote": "Check which source says this about animals and plants. The search summary gave 'toki' (crested ibis) and 'suika' (watermelon) from Nippon.com."
+    },
+    {
+      "id": "ainu",
+      "text": "Katakana also writes Ainu, a language of northern Japan. Extra small signs were added for its sounds.",
+      "asOf": null,
+      "sources": ["katakana-unicode"],
+      "reviewerNote": "The chart covers 16 small letters. 'Added' means to the usual katakana set; the date was not checked."
+    }
+  ],
+  "question": {
+    "factId": "parts",
+    "text": "Who made katakana from parts of Chinese characters?",
+    "correct": "Buddhist monks",
+    "wrong": ["Ship captains", "Palace cooks"]
+  },
+  "connections": [
+    {
+      "to": "japanese",
+      "because": "One of the scripts used to write it"
+    },
+    {
+      "to": "chinese-characters",
+      "because": "Its signs began as parts of these characters"
+    },
+    {
+      "to": "japan",
+      "because": "Seen on signs and menus across the country"
+    }
+  ],
+  "image": {
+    "path": "/art/katakana.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

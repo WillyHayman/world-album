@@ -1,0 +1,60 @@
+{
+  "slug": "back-market",
+  "name": "Back Market",
+  "kind": "company",
+  "world": "companies",
+  "album": "startup-unicorns",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A website from France where people buy and sell phones and computers that were used before and then repaired.",
+  "facts": [
+    {
+      "id": "start",
+      "text": "Back Market started in Paris in 2014. By July 2026 it worked in 17 countries.",
+      "asOf": "2026-07",
+      "sources": ["back-market-about", "back-market-school"],
+      "reviewerNote": "Other sites say 16 or 18 countries. Still private: the last funding round found was in January 2022, and no listing or sale was reported in 2026."
+    },
+    {
+      "id": "usb",
+      "text": "In 2026, Back Market and Google sold a $3 USB stick. It puts a new operating system on old laptops, so people can keep using them.",
+      "asOf": "2026",
+      "sources": ["back-market-usb", "back-market-google"],
+      "reviewerNote": "The system is ChromeOS Flex. It began as a trial of 3,000 sticks and sold out in some places."
+    },
+    {
+      "id": "mother",
+      "text": "In a 2026 advert, its founder joked that his mother would lose her things if the company broke its quality promise.",
+      "asOf": null,
+      "sources": ["back-market-promise", "back-market-drum"],
+      "reviewerNote": "Thibaud Hug de Larauze, one of three co-founders. The advert says he stakes his mother's life; the forfeit is her possessions. Check the wording against the advert."
+    }
+  ],
+  "question": {
+    "factId": "usb",
+    "text": "What did Back Market and Google sell in 2026 to help old laptops?",
+    "correct": "A USB stick",
+    "wrong": ["A spare battery", "A cooling fan"]
+  },
+  "connections": [
+    {
+      "to": "france",
+      "because": "It started in Paris, the capital"
+    },
+    {
+      "to": "google",
+      "because": "They made a kit together for old laptops"
+    },
+    {
+      "to": "blablacar",
+      "because": "Another company that began in France"
+    }
+  ],
+  "image": {
+    "path": "/art/back-market.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

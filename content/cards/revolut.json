@@ -1,0 +1,60 @@
+{
+  "slug": "revolut",
+  "name": "Revolut",
+  "kind": "company",
+  "world": "companies",
+  "album": "startup-unicorns",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A banking app from London that people use to keep, send, spend and exchange money.",
+  "facts": [
+    {
+      "id": "start",
+      "text": "Revolut began in July 2015. Its first product was a card and an app for spending money abroad with low fees.",
+      "asOf": null,
+      "sources": ["revolut-about", "revolut-ara"],
+      "reviewerNote": "Founded by Nikolay Storonsky and Vlad Yatsenko."
+    },
+    {
+      "id": "machines",
+      "text": "Revolut started as an app. Ten years later, in 2025, its own first cash machines appeared at a music festival in Barcelona.",
+      "asOf": null,
+      "sources": ["revolut-atms", "revolut-catalan"],
+      "reviewerNote": "The festival was Primavera Sound, in June 2025."
+    },
+    {
+      "id": "customers",
+      "text": "Revolut said in May 2026 that it had more than 70 million customers around the world.",
+      "asOf": "2026-05",
+      "sources": ["revolut-customers"],
+      "reviewerNote": "The company's own figure. Another Revolut page, without a date, says over 75 million. Still private: in April 2026 its chief executive said a listing was about two years away."
+    }
+  ],
+  "question": {
+    "factId": "machines",
+    "text": "Where did Revolut's own first cash machines appear in 2025?",
+    "correct": "At a music festival",
+    "wrong": ["At a football stadium", "At an island airport"]
+  },
+  "connections": [
+    {
+      "to": "spanish",
+      "because": "Its first cash machines appeared in Spain"
+    },
+    {
+      "to": "vinted",
+      "because": "From Lithuania, where Revolut got a banking licence in 2018"
+    },
+    {
+      "to": "english",
+      "because": "The main language of London, where it is based"
+    }
+  ],
+  "image": {
+    "path": "/art/revolut.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

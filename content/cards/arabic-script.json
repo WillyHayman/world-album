@@ -1,0 +1,64 @@
+{
+  "slug": "arabic-script",
+  "name": "Arabic script",
+  "kind": "writing system",
+  "world": "languages",
+  "album": "writing-systems",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "Letters written from right to left. They are used for Arabic and for many other languages.",
+  "facts": [
+    {
+      "id": "numbers",
+      "text": "The words run from right to left, but the numbers inside the text run from left to right.",
+      "asOf": null,
+      "sources": ["arabic-script-w3c", "arabic-script-unicode"],
+      "reviewerNote": "This is how numbers are written and shown. How people read them aloud can differ."
+    },
+    {
+      "id": "persian",
+      "text": "To write Persian, people added four letters to the Arabic alphabet, for sounds such as \"p\" and \"ch\".",
+      "asOf": null,
+      "sources": ["arabic-script-msu", "arabic-script-texas", "arabic-script-r12a"],
+      "reviewerNote": "The four stand for p, ch, zh and g. A fifth letter was used in the past."
+    },
+    {
+      "id": "calligraphy",
+      "text": "Beautiful Arabic writing is an art. In 2021, 16 countries together had it added to a UNESCO list of living heritage.",
+      "asOf": null,
+      "sources": ["arabic-script-unesco", "arabic-script-artnewspaper"],
+      "reviewerNote": "The list is the Representative List of the Intangible Cultural Heritage of Humanity."
+    }
+  ],
+  "question": {
+    "factId": "numbers",
+    "text": "Arabic words are written from right to left. Which part of the text goes the other way?",
+    "correct": "The numbers",
+    "wrong": ["The titles", "The questions"]
+  },
+  "connections": [
+    {
+      "to": "arabic",
+      "because": "The language that gives the script its name"
+    },
+    {
+      "to": "egypt",
+      "because": "One of the 16 countries in the UNESCO calligraphy listing"
+    },
+    {
+      "to": "alhambra",
+      "because": "Arabic writing is carved into its walls"
+    },
+    {
+      "to": "hebrew-alphabet",
+      "because": "Also written from right to left"
+    }
+  ],
+  "image": {
+    "path": "/art/arabic-script.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

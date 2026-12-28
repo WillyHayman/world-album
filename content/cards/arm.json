@@ -1,0 +1,60 @@
+{
+  "slug": "arm",
+  "name": "Arm",
+  "kind": "company",
+  "world": "companies",
+  "album": "technology-giants",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A British company that designs chips. Other companies use its designs in phones, cars and more.",
+  "facts": [
+    {
+      "id": "power",
+      "text": "The first ARM chip, tested in 1985, ran with no power supply connected. Leaking current was enough.",
+      "asOf": null,
+      "sources": ["arm-register", "arm-ieee"],
+      "reviewerNote": "Made at Acorn Computers, before the company Arm existed. The current leaked in from nearby circuits. Check that the IEEE Spectrum page also tells this story."
+    },
+    {
+      "id": "barn",
+      "text": "Arm began in 1990 with 12 engineers. They worked in an old turkey barn near Cambridge, in England.",
+      "asOf": null,
+      "sources": ["arm-history"],
+      "reviewerNote": "The barn was in the village of Swaffham Bulbeck. Another source calls it a farmhouse."
+    },
+    {
+      "id": "chips",
+      "text": "By May 2025, more than 310 billion chips based on Arm designs had been shipped.",
+      "asOf": "2025-05",
+      "sources": ["arm-computex"],
+      "reviewerNote": "Arm's own count, from its Computex 2025 post. A higher figure may exist by now."
+    }
+  ],
+  "question": {
+    "factId": "barn",
+    "text": "What kind of building was an early home for Arm?",
+    "correct": "A turkey barn",
+    "wrong": ["A flour mill", "A fire station"]
+  },
+  "connections": [
+    {
+      "to": "apple",
+      "because": "One of the companies that started Arm in 1990"
+    },
+    {
+      "to": "samsung",
+      "because": "Makes phone chips that use Arm technology"
+    },
+    {
+      "to": "japan",
+      "because": "A Japanese company, SoftBank, bought Arm in 2016"
+    }
+  ],
+  "image": {
+    "path": "/art/arm.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

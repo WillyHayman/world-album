@@ -1,0 +1,60 @@
+{
+  "slug": "brazil",
+  "name": "Brazil",
+  "kind": "country",
+  "world": "countries",
+  "album": "countries-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "The largest country in South America, with a huge rainforest, busy cities and a long Atlantic coast.",
+  "facts": [
+    {
+      "id": "borders",
+      "text": "Brazil shares a border with every country in South America except two: Chile and Ecuador.",
+      "asOf": null,
+      "sources": ["brazil-sela", "brazil-nations"],
+      "reviewerNote": "Brazil also borders French Guiana, which is part of France, so sources count nine or ten neighbours."
+    },
+    {
+      "id": "snake-island",
+      "text": "A snake called the golden lancehead lives in the wild on just one small island, off the coast of Brazil.",
+      "asOf": null,
+      "sources": ["brazil-icmbio", "brazil-wildlife"],
+      "reviewerNote": "The island is Queimada Grande. Superlatives about the number of snakes there vary widely, so the card gives none."
+    },
+    {
+      "id": "coffee",
+      "text": "No country grows more coffee. More than a third of the world's coffee comes from Brazil.",
+      "asOf": "2026-07",
+      "sources": ["brazil-usda", "brazil-asianews"],
+      "reviewerNote": "By amount produced. The July 2026 USDA report says nearly 40% (forecast for 2026/27); another source says about 35% for 2025/26. Check the table."
+    }
+  ],
+  "question": {
+    "factId": "borders",
+    "text": "Which two South American countries do not share a border with Brazil?",
+    "correct": "Chile and Ecuador",
+    "wrong": ["Peru and Uruguay", "Bolivia and Paraguay"]
+  },
+  "connections": [
+    {
+      "to": "portuguese",
+      "because": "Its official language"
+    },
+    {
+      "to": "christ-the-redeemer",
+      "because": "The statue looks over the city of Rio de Janeiro"
+    },
+    {
+      "to": "colombia",
+      "because": "A neighbour, and another big coffee grower"
+    }
+  ],
+  "image": {
+    "path": "/art/brazil.svg",
+    "credit": "Flag of Brazil, from flag-icons by Panayiotis Lipiridis",
+    "licence": "MIT"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "egypt",
+  "name": "Egypt",
+  "kind": "country",
+  "world": "countries",
+  "album": "countries-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A country in north-eastern Africa where most people live close to the River Nile.",
+  "facts": [
+    {
+      "id": "dagger",
+      "text": "The young king Tutankhamun had a dagger made with iron from a meteorite, a rock that fell from space.",
+      "asOf": null,
+      "sources": ["egypt-eos-dagger", "egypt-cbc-dagger"],
+      "reviewerNote": "From a 2016 study of the blade."
+    },
+    {
+      "id": "whales",
+      "text": "In an Egyptian desert, there are bones of ancient whales that still had small back legs, with feet and toes.",
+      "asOf": null,
+      "sources": ["egypt-unesco-whales", "egypt-livescience-whales"],
+      "reviewerNote": "Wadi Al-Hitan, or Whale Valley. Feet and toes are stated in the search results, probably by Live Science."
+    },
+    {
+      "id": "abu-simbel",
+      "text": "In the 1960s, the temples of Abu Simbel were cut into over 1,000 blocks and moved to higher ground to save them from water.",
+      "asOf": null,
+      "sources": ["egypt-unesco-abu-simbel", "egypt-natgeo-abu-simbel"],
+      "reviewerNote": "Block counts of 1,035 and 1,042 are quoted. The water was the lake behind the Aswan High Dam. Finished in September 1968."
+    }
+  ],
+  "question": {
+    "factId": "dagger",
+    "text": "Where did the iron in Tutankhamun's dagger come from?",
+    "correct": "A meteorite",
+    "wrong": ["A volcano", "A riverbed"]
+  },
+  "connections": [
+    {
+      "to": "pyramids-of-giza",
+      "because": "Close to the capital, Cairo"
+    },
+    {
+      "to": "arabic",
+      "because": "The official language of Egypt"
+    },
+    {
+      "to": "egyptian-hieroglyphs",
+      "because": "The picture signs of ancient Egypt"
+    }
+  ],
+  "image": {
+    "path": "/art/egypt.svg",
+    "credit": "Flag of Egypt, from flag-icons by Panayiotis Lipiridis",
+    "licence": "MIT"
+  }
+}

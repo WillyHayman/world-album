@@ -1,0 +1,64 @@
+{
+  "slug": "hebrew-alphabet",
+  "name": "Hebrew alphabet",
+  "kind": "writing system",
+  "world": "languages",
+  "album": "writing-systems",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "An old alphabet with 22 letters, written from right to left. Its letters can also be numbers.",
+  "facts": [
+    {
+      "id": "final",
+      "text": "Five letters change shape when they come at the end of a word. They still sound the same.",
+      "asOf": null,
+      "sources": ["hebrew-mjl", "hebrew-alphabet-chabad-final"],
+      "reviewerNote": "The letters are kaf, mem, nun, pe and tsadi. For kaf and pe, a Hebrew speaker should check that 'sound the same' is clear enough."
+    },
+    {
+      "id": "fifteen",
+      "text": "Letters can stand for numbers. But 15 is written as 9 and 6, because 10 and 5 would spell a name of God.",
+      "asOf": null,
+      "sources": ["hebrew-alphabet-mjl-tu", "hebrew-alphabet-tablet", "hebrew-alphabet-chabad-tu"],
+      "reviewerNote": "The letters are tet and vav instead of yod and he. This is mostly seen in dates of the Hebrew calendar and in lists."
+    },
+    {
+      "id": "yiddish",
+      "text": "Other languages have used it too, such as Yiddish, which is related to German, and Ladino, which is related to Spanish.",
+      "asOf": null,
+      "sources": ["hebrew-alphabet-washington", "hebrew-alphabet-mjl-languages", "hebrew-alphabet-jewfaq"],
+      "reviewerNote": "Yiddish still uses it. Ladino is mostly written with Latin letters today."
+    }
+  ],
+  "question": {
+    "factId": "fifteen",
+    "text": "In Hebrew letters, which two numbers are put together to write 15?",
+    "correct": "9 and 6",
+    "wrong": ["10 and 5", "8 and 7"]
+  },
+  "connections": [
+    {
+      "to": "hebrew",
+      "because": "The language written with this alphabet"
+    },
+    {
+      "to": "united-states",
+      "because": "Yiddish newspapers in these letters were printed in New York"
+    },
+    {
+      "to": "arabic-script",
+      "because": "Also written from right to left"
+    },
+    {
+      "to": "spanish",
+      "because": "Ladino, once written in these letters, is related to it"
+    }
+  ],
+  "image": {
+    "path": "/art/hebrew-alphabet.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

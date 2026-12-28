@@ -46,6 +46,10 @@
     {
       "to": "nvidia",
       "because": "Its machines are used to make NVIDIA's chips"
+    },
+    {
+      "to": "tsmc",
+      "because": "It uses ASML machines to make chips"
     }
   ],
   "image": {

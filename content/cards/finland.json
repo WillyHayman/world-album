@@ -46,6 +46,10 @@
     {
       "to": "latin-alphabet",
       "because": "Finnish uses it, with the extra letters ä and ö"
+    },
+    {
+      "to": "finnish",
+      "because": "One of the two national languages of Finland"
     }
   ],
   "image": {

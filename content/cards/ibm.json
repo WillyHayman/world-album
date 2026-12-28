@@ -1,0 +1,60 @@
+{
+  "slug": "ibm",
+  "name": "IBM",
+  "kind": "company",
+  "world": "companies",
+  "album": "technology-giants",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "An American technology company with more than 100 years of history.",
+  "facts": [
+    {
+      "id": "slicers",
+      "text": "Before computers, the company that became IBM sold scales, time clocks and even cheese slicers.",
+      "asOf": null,
+      "sources": ["ibm-origins"],
+      "reviewerNote": "It was formed in 1911 as the Computing-Tabulating-Recording Company and renamed IBM in 1924."
+    },
+    {
+      "id": "film",
+      "text": "In 2013, IBM made the world's smallest stop-motion film by moving single molecules to draw a boy.",
+      "asOf": null,
+      "sources": ["ibm-guinness", "ibm-sciam"],
+      "reviewerNote": "Superlative from Guinness World Records. The molecules were carbon monoxide. Check that the record still stands."
+    },
+    {
+      "id": "barcode",
+      "text": "IBM's George Laurer led the design of the striped barcode. Its first shop scan, in 1974, was a pack of gum.",
+      "asOf": null,
+      "sources": ["ibm-upc", "ibm-smithsonian-scanner"],
+      "reviewerNote": "Scanned in Troy, Ohio, on 26 June 1974. The code is the UPC. An earlier barcode design was round, and railways used other codes before."
+    }
+  ],
+  "question": {
+    "factId": "barcode",
+    "text": "What was sold in the first shop scan of a striped barcode?",
+    "correct": "A pack of gum",
+    "wrong": ["A loaf of bread", "A bar of soap"]
+  },
+  "connections": [
+    {
+      "to": "united-states",
+      "because": "Its home country"
+    },
+    {
+      "to": "lenovo",
+      "because": "Bought IBM's personal computer business in 2005"
+    },
+    {
+      "to": "microsoft",
+      "because": "Supplied software for IBM's first personal computer"
+    }
+  ],
+  "image": {
+    "path": "/art/ibm.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

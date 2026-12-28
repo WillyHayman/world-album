@@ -1,0 +1,60 @@
+{
+  "slug": "mandarin-chinese",
+  "name": "Mandarin Chinese",
+  "kind": "language",
+  "world": "languages",
+  "album": "languages-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "The language with the most native speakers. Its English name did not come from China.",
+  "facts": [
+    {
+      "id": "speakers",
+      "text": "More people speak Mandarin as a first language than any other. With second-language speakers, English is ahead.",
+      "asOf": "2026",
+      "sources": ["mandarin-chinese-ethnologue", "mandarin-chinese-guinness"],
+      "reviewerNote": "No number is given because sources report different years (898 and 918 million first-language speakers). Check that the current Ethnologue page still says this."
+    },
+    {
+      "id": "computer",
+      "text": "An everyday Mandarin word for computer is \"diannao\". Its two parts mean \"electric\" and \"brain\".",
+      "asOf": null,
+      "sources": ["mandarin-chinese-languagelog", "mandarin-chinese-chineasy"],
+      "reviewerNote": "Written 电脑 or 電腦. A more formal word, 计算机, means 'calculating machine'."
+    },
+    {
+      "id": "name",
+      "text": "The word \"mandarin\" reached English from Portuguese. It goes back to a Sanskrit word for an adviser.",
+      "asOf": null,
+      "sources": ["mandarin-chinese-mw", "mandarin-chinese-dictionary", "mandarin-chinese-malaymail"],
+      "reviewerNote": "The route was Sanskrit, Malay, Portuguese, English, and it first meant a Chinese official. A Portuguese newspaper article doubts this origin."
+    }
+  ],
+  "question": {
+    "factId": "computer",
+    "text": "What do the two parts of the Mandarin word \"diannao\" (computer) mean?",
+    "correct": "Electric and brain",
+    "wrong": ["Light and window", "Fast and letter"]
+  },
+  "connections": [
+    {
+      "to": "chinese-characters",
+      "because": "The script used to write it"
+    },
+    {
+      "to": "tamil",
+      "because": "Both are official languages of Singapore"
+    },
+    {
+      "to": "lenovo",
+      "because": "A computer company that began in Beijing"
+    }
+  ],
+  "image": {
+    "path": "/art/mandarin-chinese.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

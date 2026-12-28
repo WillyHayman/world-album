@@ -1,0 +1,60 @@
+{
+  "slug": "greece",
+  "name": "Greece",
+  "kind": "country",
+  "world": "countries",
+  "album": "countries-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A country of mountains, sea and islands in south-eastern Europe.",
+  "facts": [
+    {
+      "id": "machine",
+      "text": "In 1901, divers near a Greek island found a bronze machine about 2,000 years old. Its gears could predict eclipses.",
+      "asOf": null,
+      "sources": ["greece-ucl-antikythera", "greece-livescience-antikythera", "greece-sciam-antikythera"],
+      "reviewerNote": "The Antikythera mechanism. Sources differ on when it was made (about 200 to 60 BC). Some give 1900 for the wreck and 1901 for the machine."
+    },
+    {
+      "id": "islands",
+      "text": "Greece has about 6,000 islands and islets, but people live on only 227 of them.",
+      "asOf": "2026-12",
+      "sources": ["greece-visitgreece"],
+      "reviewerNote": "The official tourism figure. Other counts differ a lot: from 1,200 to over 29,000 islands, and from 119 to 227 with people, depending on size and method."
+    },
+    {
+      "id": "mastic",
+      "text": "On the island of Chios, people collect drops of tree resin called mastic. It was chewed like gum in ancient times.",
+      "asOf": null,
+      "sources": ["greece-unesco-mastic", "greece-natgeo-mastic", "greece-gct-mastic"],
+      "reviewerNote": "UNESCO supports the harvest on Chios. The chewing in ancient times comes from the other two."
+    }
+  ],
+  "question": {
+    "factId": "machine",
+    "text": "What could the ancient bronze machine from the sea predict?",
+    "correct": "Eclipses",
+    "wrong": ["Earthquakes", "Storms"]
+  },
+  "connections": [
+    {
+      "to": "greek",
+      "because": "The official language of Greece"
+    },
+    {
+      "to": "acropolis",
+      "because": "Stands above the capital, Athens"
+    },
+    {
+      "to": "greek-alphabet",
+      "because": "Seen on signs and in books across the country"
+    }
+  ],
+  "image": {
+    "path": "/art/greece.svg",
+    "credit": "Flag of Greece, from flag-icons by Panayiotis Lipiridis",
+    "licence": "MIT"
+  }
+}

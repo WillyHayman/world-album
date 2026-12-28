@@ -1,0 +1,60 @@
+{
+  "slug": "maori",
+  "name": "Māori",
+  "kind": "language",
+  "world": "languages",
+  "album": "languages-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "The Indigenous language of New Zealand, called te reo Māori by its speakers.",
+  "facts": [
+    {
+      "id": "tupaia",
+      "text": "In 1769, Tupaia, a Tahitian on Captain Cook's ship, could talk with Māori people. Their languages were similar.",
+      "asOf": null,
+      "sources": ["maori-teara-tupaia", "maori-nhm"],
+      "reviewerNote": "Tupaia came from Raiatea and joined the ship in Tahiti, so 'Tahitian' could be made more exact."
+    },
+    {
+      "id": "nest",
+      "text": "To help save the language, families began preschools called \"language nests\". The first opened in 1982.",
+      "asOf": null,
+      "sources": ["maori-nzhistory", "maori-kohanga"],
+      "reviewerNote": "Kōhanga reo in Māori. The first was Pukeatua in Wainuiomata, April 1982. Government officials and elders also helped start the movement."
+    },
+    {
+      "id": "time-space",
+      "text": "A modern Māori word for autism is \"takiwātanga\". It comes from a phrase meaning \"in their own time and space\".",
+      "asOf": null,
+      "sources": ["maori-education", "maori-altogether"],
+      "reviewerNote": "Created by Keri Opai. Sources disagree about the year, so none is given."
+    }
+  ],
+  "question": {
+    "factId": "nest",
+    "text": "What were the first Māori-language preschools, opened from 1982, called?",
+    "correct": "Language nests",
+    "wrong": ["Word gardens", "Story houses"]
+  },
+  "connections": [
+    {
+      "to": "new-zealand",
+      "because": "An official language there since 1987"
+    },
+    {
+      "to": "latin-alphabet",
+      "because": "Written with Latin letters"
+    },
+    {
+      "to": "hebrew",
+      "because": "Both grew again when young children learned them"
+    }
+  ],
+  "image": {
+    "path": "/art/maori.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

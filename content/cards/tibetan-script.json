@@ -1,0 +1,60 @@
+{
+  "slug": "tibetan-script",
+  "name": "Tibetan script",
+  "kind": "writing system",
+  "world": "languages",
+  "album": "writing-systems",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A script from the Himalayas, used for Tibetan and other languages of the region.",
+  "facts": [
+    {
+      "id": "headless",
+      "text": "One style of Tibetan writing is called \"headless\". Its letters do not have the line along the top.",
+      "asOf": null,
+      "sources": ["tibetan-script-typotheque", "tibetan-script-delhi"],
+      "reviewerNote": "The styles are uchen ('with a head') and ume ('headless'). A few 'headed' letters also lack a full top line."
+    },
+    {
+      "id": "dot",
+      "text": "Tibetan has no spaces between words. Instead, a small dot is placed between syllables.",
+      "asOf": null,
+      "sources": ["tibetan-script-w3c", "tibetan-script-unicode"],
+      "reviewerNote": "The dot is called a tsheg. Not every syllable has one after it: another mark can take its place at the end of a phrase."
+    },
+    {
+      "id": "bhutan",
+      "text": "The same script is used in Bhutan. The country's national language, Dzongkha, is written with it.",
+      "asOf": null,
+      "sources": ["tibetan-script-dzongkha", "tibetan-script-virginia"],
+      "reviewerNote": "Dzongkha is a separate language from Tibetan. Bhutan also has its own handwriting styles of the script."
+    }
+  ],
+  "question": {
+    "factId": "headless",
+    "text": "What do the \"headless\" letters of Tibetan writing not have?",
+    "correct": "A line along the top",
+    "wrong": ["A dot in the middle", "A curl at the bottom"]
+  },
+  "connections": [
+    {
+      "to": "devanagari",
+      "because": "Its letters also hang from a line along the top"
+    },
+    {
+      "to": "india",
+      "because": "It was modelled on scripts from India"
+    },
+    {
+      "to": "thai-script",
+      "because": "Neither puts spaces between words"
+    }
+  ],
+  "image": {
+    "path": "/art/tibetan-script.svg",
+    "credit": "Outline of a letter from Noto Serif Tibetan, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

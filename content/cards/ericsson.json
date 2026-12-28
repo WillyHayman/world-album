@@ -1,0 +1,60 @@
+{
+  "slug": "ericsson",
+  "name": "Ericsson",
+  "kind": "company",
+  "world": "companies",
+  "album": "technology-giants",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A Swedish company that has worked on ways to connect people since 1876.",
+  "facts": [
+    {
+      "id": "kitchen",
+      "text": "It began in 1876 as a telegraph repair shop in a Stockholm kitchen. The fire department was its first customer.",
+      "asOf": null,
+      "sources": ["ericsson-150"],
+      "reviewerNote": "Ericsson says first recorded customer. Its older history pages describe a 13 square metre room in a backyard building."
+    },
+    {
+      "id": "carphone",
+      "text": "In 1956, an Ericsson car phone weighed about 40 kilograms. It could cost as much as the car.",
+      "asOf": null,
+      "sources": ["ericsson-lauhren", "ericsson-luggables"],
+      "reviewerNote": "The MTA system in Stockholm. Ericsson sources say about 40 kg or more than 40 kg. Confirm the price comparison on the Lauhrén page."
+    },
+    {
+      "id": "bluetooth",
+      "text": "Ericsson engineers began work on Bluetooth in Sweden in 1994. It is named after a Viking king.",
+      "asOf": null,
+      "sources": ["ericsson-bluetooth", "ericsson-bluetooth-sig"],
+      "reviewerNote": "King Harald Bluetooth. The name was suggested in 1996 by Jim Kardach of Intel, not by Ericsson. Some sources give a slightly different start year."
+    }
+  ],
+  "question": {
+    "factId": "bluetooth",
+    "text": "Who is Bluetooth named after?",
+    "correct": "A Viking king",
+    "wrong": ["A Greek god", "A Swedish poet"]
+  },
+  "connections": [
+    {
+      "to": "nokia",
+      "because": "Another Nordic company that builds mobile networks"
+    },
+    {
+      "to": "spotify",
+      "because": "Another company that began in Stockholm"
+    },
+    {
+      "to": "finland",
+      "because": "A neighbour of Sweden, Ericsson's home country"
+    }
+  ],
+  "image": {
+    "path": "/art/ericsson.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

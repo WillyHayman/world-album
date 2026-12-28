@@ -1,0 +1,60 @@
+{
+  "slug": "korean",
+  "name": "Korean",
+  "kind": "language",
+  "world": "languages",
+  "album": "languages-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A language in which the end of a verb can show how you relate to the listener.",
+  "facts": [
+    {
+      "id": "politeness",
+      "text": "Korean verbs change their endings to suit the listener. A friend and an older stranger hear different endings.",
+      "asOf": null,
+      "sources": ["korean-herald", "korean-calper"],
+      "reviewerNote": "Grammars list up to seven levels, but only about three are common in daily life. A Korean speaker should confirm the simple wording."
+    },
+    {
+      "id": "numbers",
+      "text": "Korean has two sets of numbers. To tell the time, people use one set for the hours and the other for the minutes.",
+      "asOf": null,
+      "sources": ["korean-monash", "korean-transparent"],
+      "reviewerNote": "Native Korean numbers for hours, Sino-Korean numbers for minutes. The 24-hour clock can differ."
+    },
+    {
+      "id": "mukbang",
+      "text": "In 2021, the Oxford English Dictionary added 26 words from Korean. One was \"mukbang\", a video of a person eating.",
+      "asOf": null,
+      "sources": ["korean-npr", "korean-irish-times"],
+      "reviewerNote": "Most reports say 26; one Cambridge article says 28. Some of the 26 are English words with a Korean sense, such as 'fighting'."
+    }
+  ],
+  "question": {
+    "factId": "mukbang",
+    "text": "What does a person do in a mukbang video?",
+    "correct": "Eat food",
+    "wrong": ["Play music", "Paint pictures"]
+  },
+  "connections": [
+    {
+      "to": "south-korea",
+      "because": "The country's official language"
+    },
+    {
+      "to": "hangul",
+      "because": "The alphabet used to write it"
+    },
+    {
+      "to": "english",
+      "because": "English has borrowed Korean words such as kimchi and mukbang"
+    }
+  ],
+  "image": {
+    "path": "/art/korean.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "slug": "christ-the-redeemer",
+  "name": "Christ the Redeemer",
+  "kind": "landmark",
+  "world": "countries",
+  "album": "landmarks",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A giant statue with open arms on a mountain above Rio de Janeiro, finished in 1931.",
+  "facts": [
+    {
+      "id": "lightning",
+      "text": "Lightning hits the statue several times a year. In 2014, it broke off the tip of the right thumb.",
+      "asOf": null,
+      "sources": [
+        "christ-the-redeemer-smithsonian",
+        "christ-the-redeemer-mercopress",
+        "christ-the-redeemer-ibtimes"
+      ],
+      "reviewerNote": "Reports give 3 to 5 or about 6 hits a year, both said to come from Brazil's space research institute. Other outlets say 2 to 4, or more."
+    },
+    {
+      "id": "names",
+      "text": "It is covered in small stone tiles. Women who worked on them wrote the names of loved ones on the stones.",
+      "asOf": null,
+      "sources": ["christ-the-redeemer-sanctuary", "christ-the-redeemer-atlas"],
+      "reviewerNote": "The statue's own sanctuary tells this as fact. Atlas Obscura calls it a story people tell. Decide whether to add 'it is said'."
+    },
+    {
+      "id": "pieces",
+      "text": "A sculptor in France made the head and hands at full size. They then crossed the ocean by ship, in pieces.",
+      "asOf": null,
+      "sources": ["christ-the-redeemer-landowski", "christ-the-redeemer-collector"],
+      "reviewerNote": "Paul Landowski. The pieces were models, rebuilt in concrete in Rio. Check who runs the Landowski site: marked primary because it is presented as his official site."
+    }
+  ],
+  "question": {
+    "factId": "lightning",
+    "text": "What broke the statue's right thumb in 2014?",
+    "correct": "Lightning",
+    "wrong": ["An earthquake", "A small plane"]
+  },
+  "connections": [
+    {
+      "to": "brazil",
+      "because": "Stands in Rio de Janeiro"
+    },
+    {
+      "to": "portuguese",
+      "because": "The language spoken in the city below"
+    },
+    {
+      "to": "statue-of-liberty",
+      "because": "Another giant statue shaped by a French sculptor"
+    }
+  ],
+  "image": {
+    "path": "/art/christ-the-redeemer.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

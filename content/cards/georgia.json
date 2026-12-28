@@ -1,0 +1,60 @@
+{
+  "slug": "georgia",
+  "name": "Georgia",
+  "kind": "country",
+  "world": "countries",
+  "album": "countries-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A country in the Caucasus mountains, on the eastern shore of the Black Sea.",
+  "facts": [
+    {
+      "id": "song",
+      "text": "A Georgian folk song called Chakrulo is travelling through space. NASA sent it on two spacecraft in 1977.",
+      "asOf": null,
+      "sources": ["georgia-nasa-voyager", "georgia-agenda-chakrulo"],
+      "reviewerNote": "On the Golden Record of Voyager 1 and 2. NASA lists it under 'Georgian S.S.R., chorus'. The NASA address is a short form that should lead to the page 'Golden Record Sounds and Music'."
+    },
+    {
+      "id": "wine",
+      "text": "People in Georgia were making wine about 8,000 years ago. Scientists found traces of it in pieces of clay jars.",
+      "asOf": null,
+      "sources": ["georgia-natgeo-wine", "georgia-smithsonian-wine"],
+      "reviewerNote": "From a 2017 study dating the traces to about 6000 to 5800 BC. Reported then as the oldest grape wine, but the card claims no record."
+    },
+    {
+      "id": "dmanisi",
+      "text": "Bones of early humans found at Dmanisi are about 1.8 million years old. They are among the oldest known outside Africa.",
+      "asOf": null,
+      "sources": ["georgia-sciencenews-dmanisi", "georgia-discover-dmanisi"],
+      "reviewerNote": "Which species they belong to is debated. Older stone tools, but no bones, were reported from China in 2018."
+    }
+  ],
+  "question": {
+    "factId": "song",
+    "text": "What from Georgia did NASA send into space in 1977?",
+    "correct": "A folk song",
+    "wrong": ["A clay jar", "A grape seed"]
+  },
+  "connections": [
+    {
+      "to": "georgian",
+      "because": "The official language of Georgia"
+    },
+    {
+      "to": "georgian-scripts",
+      "because": "Three alphabets created for the Georgian language"
+    },
+    {
+      "to": "ethiopia",
+      "because": "Bones of very early human relatives were found there too"
+    }
+  ],
+  "image": {
+    "path": "/art/georgia.svg",
+    "credit": "Flag of Georgia, from flag-icons by Panayiotis Lipiridis",
+    "licence": "MIT"
+  }
+}

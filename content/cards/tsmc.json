@@ -1,0 +1,64 @@
+{
+  "slug": "tsmc",
+  "name": "TSMC",
+  "kind": "company",
+  "world": "companies",
+  "album": "technology-giants",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A company in Taiwan that makes the chips inside many phones and computers.",
+  "facts": [
+    {
+      "id": "model",
+      "text": "TSMC was founded in 1987 with an unusual idea: make chips that other companies design, and not sell its own.",
+      "asOf": null,
+      "sources": ["tsmc-about", "tsmc-chm"],
+      "reviewerNote": "TSMC calls itself the pioneer of this model. The card leaves out \"first\"."
+    },
+    {
+      "id": "products",
+      "text": "In 2025, it made 12,682 different products for 534 customers.",
+      "asOf": "2025",
+      "sources": ["tsmc-ar-2025"],
+      "reviewerNote": "Updated every year in the annual report."
+    },
+    {
+      "id": "water",
+      "text": "Chip making needs very clean water. In Tainan, TSMC cleans used factory water so well that it can help make chips again.",
+      "asOf": null,
+      "sources": ["tsmc-water", "tsmc-water-ctci"],
+      "reviewerNote": "The plant opened in September 2022 and its water entered chip making in January 2023. CTCI built and runs it."
+    }
+  ],
+  "question": {
+    "factId": "model",
+    "text": "What was TSMC's business idea in 1987?",
+    "correct": "Make chips others design",
+    "wrong": ["Design phones for others", "Repair broken computers"]
+  },
+  "connections": [
+    {
+      "to": "nvidia",
+      "because": "TSMC makes many of its chips"
+    },
+    {
+      "to": "asml",
+      "because": "TSMC uses its machines to make chips"
+    },
+    {
+      "to": "philips",
+      "because": "It was an early investor in TSMC"
+    },
+    {
+      "to": "chinese-characters",
+      "because": "They are used for writing in Taiwan"
+    }
+  ],
+  "image": {
+    "path": "/art/tsmc.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

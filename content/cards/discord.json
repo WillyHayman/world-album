@@ -1,0 +1,56 @@
+{
+  "slug": "discord",
+  "name": "Discord",
+  "kind": "company",
+  "world": "companies",
+  "album": "startup-unicorns",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "An app from the United States where groups of friends and fans talk by voice, video and text.",
+  "facts": [
+    {
+      "id": "game",
+      "text": "Its makers first built a game for the iPad. Too few people played it, so they turned to building a chat app instead.",
+      "asOf": null,
+      "sources": ["discord-gamesbeat", "discord-spark"],
+      "reviewerNote": "The game was Fates Forever (2014), by the studio Hammer & Chisel. Discord opened in May 2015. Spark Capital is an investor in Discord."
+    },
+    {
+      "id": "numbers",
+      "text": "For years, many people could use the same name. A four-digit number told them apart, but over 40% did not remember theirs.",
+      "asOf": "2023-05",
+      "sources": ["discord-usernames"],
+      "reviewerNote": "The 40% also includes people who did not know what the number was. Unique names replaced this from 2023."
+    },
+    {
+      "id": "daily",
+      "text": "Discord says more than 90 million people use it every day. Over 90% of its users play video games.",
+      "asOf": "2026-12",
+      "sources": ["discord-company", "discord-pocketgamer"],
+      "reviewerNote": "The company page has no date. Status: press reports said Discord filed privately for a listing in January 2026. It was still private on 9 November 2026. Recheck just before publishing."
+    }
+  ],
+  "question": {
+    "factId": "game",
+    "text": "What did the makers of Discord build before the chat app?",
+    "correct": "A game for the iPad",
+    "wrong": ["A radio for cyclists", "A camera for divers"]
+  },
+  "connections": [
+    {
+      "to": "united-states",
+      "because": "Its home country"
+    },
+    {
+      "to": "epic-games",
+      "because": "It makes video games, which most Discord users play"
+    }
+  ],
+  "image": {
+    "path": "/art/discord.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "greek",
+  "name": "Greek",
+  "kind": "language",
+  "world": "languages",
+  "album": "languages-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "The language of Greece and Cyprus. Pieces of it live on in words used all over the world.",
+  "facts": [
+    {
+      "id": "age",
+      "text": "People have been writing Greek for at least 2,800 years. UNESCO now gives the language its own day, 9 February.",
+      "asOf": null,
+      "sources": ["greek-mfa", "greek-tovima"],
+      "reviewerNote": "Older Greek texts in another script (Linear B) are about 3,400 years old, so other sources give higher numbers. 'At least' is deliberate."
+    },
+    {
+      "id": "yes",
+      "text": "The Greek word for \"yes\" is ναι, said a little like \"neh\". To English speakers it can sound like \"no\".",
+      "asOf": null,
+      "sources": ["greek-fluentin3months", "greek-culturetrip", "greek-trafalgar"],
+      "reviewerNote": "The sources are language and travel sites. A Greek speaker should confirm the sound."
+    },
+    {
+      "id": "dinosaur",
+      "text": "The word \"dinosaur\" was made from two Greek words. It is usually translated as \"terrible lizard\".",
+      "asOf": null,
+      "sources": ["greek-merriam", "greek-sciencefriday"],
+      "reviewerNote": "Coined by Richard Owen, in a report published in 1841 or 1842. He himself translated the first part as 'fearfully great'."
+    }
+  ],
+  "question": {
+    "factId": "yes",
+    "text": "What does the Greek word ναι, said a little like \"neh\", mean?",
+    "correct": "Yes",
+    "wrong": ["No", "Maybe"]
+  },
+  "connections": [
+    {
+      "to": "greece",
+      "because": "Greek is the official language"
+    },
+    {
+      "to": "greek-alphabet",
+      "because": "The letters used to write Greek"
+    },
+    {
+      "to": "english",
+      "because": "English took \"dinosaur\" from Greek words"
+    }
+  ],
+  "image": {
+    "path": "/art/greek.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

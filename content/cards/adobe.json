@@ -1,0 +1,60 @@
+{
+  "slug": "adobe",
+  "name": "Adobe",
+  "kind": "company",
+  "world": "companies",
+  "album": "technology-giants",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "An American software company whose tools help people make pictures, pages and films.",
+  "facts": [
+    {
+      "id": "creek",
+      "text": "Adobe is named after Adobe Creek, a small river that ran behind a founder's house in California.",
+      "asOf": null,
+      "sources": ["adobe-40-years", "adobe-chm-geschke"],
+      "reviewerNote": "Adobe says behind John Warnock's home. The Computer History Museum says the creek passed both founders' homes."
+    },
+    {
+      "id": "camelot",
+      "text": "The PDF began as an Adobe project called Camelot, the name of King Arthur's castle in old stories.",
+      "asOf": null,
+      "sources": ["adobe-acrobat-25", "adobe-pdf-timeline"],
+      "reviewerNote": "Adobe's own pages date the start to 1990 or 1991, so the card gives no year. The sources give the project name; the King Arthur explanation is common knowledge."
+    },
+    {
+      "id": "photoshop",
+      "text": "Photoshop grew from Display, a program that student Thomas Knoll began in 1987 and built with his brother.",
+      "asOf": null,
+      "sources": ["adobe-umich", "adobe-chm-knoll"],
+      "reviewerNote": "Adobe licensed it later and released Photoshop 1.0 in February 1990. Check that both pages use the name Display."
+    }
+  ],
+  "question": {
+    "factId": "camelot",
+    "text": "What was the first project name for the PDF?",
+    "correct": "Camelot",
+    "wrong": ["Atlantis", "Excalibur"]
+  },
+  "connections": [
+    {
+      "to": "united-states",
+      "because": "Its home country"
+    },
+    {
+      "to": "apple",
+      "because": "The first Photoshop ran only on Apple's Mac computers"
+    },
+    {
+      "to": "latin-alphabet",
+      "because": "Adobe designs digital fonts with these letters"
+    }
+  ],
+  "image": {
+    "path": "/art/adobe.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

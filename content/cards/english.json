@@ -1,0 +1,60 @@
+{
+  "slug": "english",
+  "name": "English",
+  "kind": "language",
+  "world": "languages",
+  "album": "languages-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A language that began in England. People in many countries now use it to talk to each other.",
+  "facts": [
+    {
+      "id": "run",
+      "text": "An editor of the Oxford English Dictionary spent nine months on the verb \"run\". He counted 645 meanings.",
+      "asOf": "2011",
+      "sources": ["english-npr", "english-mentalfloss"],
+      "reviewerNote": "The editor is Peter Gilliver. The number is for the verb only, and may have changed since."
+    },
+    {
+      "id": "pilots",
+      "text": "Pilots and air traffic controllers on international flights must show that they can speak and understand English.",
+      "asOf": null,
+      "sources": ["english-icao", "english-skybrary"],
+      "reviewerNote": "The rule has applied since 2008. Pilots may also use the local language of the ground station."
+    },
+    {
+      "id": "goodbye",
+      "text": "The word \"goodbye\" began as a longer phrase: \"God be with ye\". \"Ye\" is an old word for \"you\".",
+      "asOf": null,
+      "sources": ["english-etymonline", "english-dictionary"],
+      "reviewerNote": "The oldest short forms are from the late 1500s."
+    }
+  ],
+  "question": {
+    "factId": "goodbye",
+    "text": "Which phrase did the word \"goodbye\" come from?",
+    "correct": "God be with ye",
+    "wrong": ["Good day to you", "Go by the road"]
+  },
+  "connections": [
+    {
+      "to": "united-states",
+      "because": "The language most people speak there"
+    },
+    {
+      "to": "turkish",
+      "because": "It gave English the word \"yogurt\""
+    },
+    {
+      "to": "latin-alphabet",
+      "because": "English is written with its 26 letters"
+    }
+  ],
+  "image": {
+    "path": "/art/english.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "zulu",
+  "name": "Zulu",
+  "kind": "language",
+  "world": "languages",
+  "album": "languages-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A language of South Africa, also called isiZulu. Some of its sounds are clicks made with the tongue.",
+  "facts": [
+    {
+      "id": "home",
+      "text": "About one in four people in South Africa speak Zulu most often at home, more than any other language.",
+      "asOf": "2022",
+      "sources": ["zulu-statssa", "zulu-businesstech"],
+      "reviewerNote": "Census 2022: 24.4 percent, about 15.1 million people. This counts the main language at home, not everyone who can speak Zulu."
+    },
+    {
+      "id": "clicks",
+      "text": "Zulu has click sounds. Many experts think they came long ago from another group of languages, called Khoisan.",
+      "asOf": null,
+      "sources": ["zulu-theweek", "zulu-duolingo", "zulu-uct"],
+      "reviewerNote": "The usual view, not proven in detail. 'Khoisan' covers several language families; ask an expert if another name is better. The Cape Town paper is about clicks in Bantu languages in general."
+    },
+    {
+      "id": "lion-king",
+      "text": "The Lion King's song \"Circle of Life\" opens with words in Zulu, sung by the South African composer Lebo M.",
+      "asOf": null,
+      "sources": ["zulu-classicfm", "zulu-mymodernmet", "zulu-mg"],
+      "reviewerNote": "The 1994 film. Lebo M has described the words as Zulu and Xhosa, and translations differ, so no translation is given. A Zulu speaker should check this card."
+    }
+  ],
+  "question": {
+    "factId": "lion-king",
+    "text": "Which film song opens with words in Zulu?",
+    "correct": "Circle of Life",
+    "wrong": ["Let It Go", "A Whole New World"]
+  },
+  "connections": [
+    {
+      "to": "swahili",
+      "because": "Both belong to the large family of Bantu languages"
+    },
+    {
+      "to": "kenya",
+      "because": "Swahili, a relative of Zulu, is spoken there"
+    },
+    {
+      "to": "latin-alphabet",
+      "because": "Zulu is written with Latin letters"
+    }
+  ],
+  "image": {
+    "path": "/art/zulu.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}

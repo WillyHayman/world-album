@@ -1,0 +1,60 @@
+{
+  "slug": "statue-of-liberty",
+  "name": "Statue of Liberty",
+  "kind": "landmark",
+  "world": "countries",
+  "album": "landmarks",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A giant copper woman with a torch, given by the people of France, who welcomes ships to New York.",
+  "facts": [
+    {
+      "id": "skin",
+      "text": "Her copper skin is only about as thick as two small coins. It was brown at first and slowly turned green.",
+      "asOf": null,
+      "sources": ["statue-of-liberty-stats", "statue-of-liberty-faq"],
+      "reviewerNote": "The Park Service says two US pennies, about 2.4 mm. It says the green coat took about thirty years; other sources say about twenty."
+    },
+    {
+      "id": "crates",
+      "text": "In 1885, the statue travelled from France to New York by ship: 350 pieces packed in 214 boxes.",
+      "asOf": null,
+      "sources": ["statue-of-liberty-crates", "statue-of-liberty-loc"],
+      "reviewerNote": "The first source gives the 214 cases, the second the 350 pieces."
+    },
+    {
+      "id": "chains",
+      "text": "Broken chains lie at her feet, a sign of the end of slavery. People on the ground below cannot see them.",
+      "asOf": null,
+      "sources": ["statue-of-liberty-faq", "statue-of-liberty-abolition"],
+      "reviewerNote": "The Park Service also says many people see them as a sign of freedom from tyranny."
+    }
+  ],
+  "question": {
+    "factId": "chains",
+    "text": "What lies at the statue's feet, where people on the ground cannot see it?",
+    "correct": "Broken chains",
+    "wrong": ["Fallen crowns", "Sleeping lions"]
+  },
+  "connections": [
+    {
+      "to": "united-states",
+      "because": "Stands in New York Harbor"
+    },
+    {
+      "to": "french",
+      "because": "The language of its sculptor, Frédéric-Auguste Bartholdi"
+    },
+    {
+      "to": "eiffel-tower",
+      "because": "Gustave Eiffel's company also built the frame inside the statue"
+    }
+  ],
+  "image": {
+    "path": "/art/statue-of-liberty.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

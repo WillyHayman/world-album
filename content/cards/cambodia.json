@@ -1,0 +1,60 @@
+{
+  "slug": "cambodia",
+  "name": "Cambodia",
+  "kind": "country",
+  "world": "countries",
+  "album": "countries-of-the-world",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A country in Southeast Asia, with a great lake at its centre and a long history of dance and stone temples.",
+  "facts": [
+    {
+      "id": "river",
+      "text": "For part of each year, the Tonle Sap river flows backwards and fills a lake until it is several times bigger.",
+      "asOf": null,
+      "sources": ["cambodia-mrc", "cambodia-nasa", "cambodia-hess"],
+      "reviewerNote": "Sizes vary: about 2,500 to 3,000 square km in the dry season, and 10,000 to 16,000 at the peak. Recent studies say the flood is getting smaller."
+    },
+    {
+      "id": "magawa",
+      "text": "A rat named Magawa won a gold medal for finding landmines in Cambodia. He found over 100 mines and explosives.",
+      "asOf": null,
+      "sources": ["cambodia-pdsa", "cambodia-npr", "cambodia-cbs"],
+      "reviewerNote": "PDSA Gold Medal, 2020. The count was 39 mines and 28 other explosives at the time of the medal, and over 100 in all."
+    },
+    {
+      "id": "ballet",
+      "text": "In Cambodia's royal ballet, dancers tell stories with their hands. Basic gestures show a sprout, leaf, flower and fruit.",
+      "asOf": null,
+      "sources": ["cambodia-mcfa", "cambodia-ich"],
+      "reviewerNote": "The gestures stand for stages of life. UNESCO notes the graceful hand gestures. Check the ministry page for the exact wording."
+    }
+  ],
+  "question": {
+    "factId": "magawa",
+    "text": "What kind of animal was Magawa, who won a gold medal for finding landmines?",
+    "correct": "A rat",
+    "wrong": ["A dog", "A pig"]
+  },
+  "connections": [
+    {
+      "to": "khmer-script",
+      "because": "The script used to write its main language"
+    },
+    {
+      "to": "angkor-wat",
+      "because": "The temple is shown on its flag"
+    },
+    {
+      "to": "vietnam",
+      "because": "Its neighbour to the east"
+    }
+  ],
+  "image": {
+    "path": "/art/cambodia.svg",
+    "credit": "Flag of Cambodia, from flag-icons by Panayiotis Lipiridis",
+    "licence": "MIT"
+  }
+}

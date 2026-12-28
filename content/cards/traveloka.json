@@ -1,0 +1,56 @@
+{
+  "slug": "traveloka",
+  "name": "Traveloka",
+  "kind": "company",
+  "world": "companies",
+  "album": "startup-unicorns",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A travel company from Indonesia. People use it to book flights, hotels and things to do.",
+  "facts": [
+    {
+      "id": "bird",
+      "text": "The bird in its logo is a godwit. The company chose it because godwits can fly thousands of kilometres without a stop.",
+      "asOf": null,
+      "sources": ["traveloka-detik", "traveloka-tirto"],
+      "reviewerNote": null
+    },
+    {
+      "id": "name",
+      "text": "The name joins \"travel\" and \"loka\", a Sanskrit word for world. The company says it means \"world of travel\".",
+      "asOf": null,
+      "sources": ["traveloka-krasia", "traveloka-kontan"],
+      "reviewerNote": "KrASIA quotes a company spokesperson on the meaning. Kontan confirms only that the name uses Sanskrit."
+    },
+    {
+      "id": "leap-day",
+      "text": "It started on 29 February 2012, a date that comes only in leap years. At first, it only compared flight prices.",
+      "asOf": null,
+      "sources": ["traveloka-jp", "traveloka-tirto", "traveloka-detik"],
+      "reviewerNote": "The Jakarta Post article is paid content. Other sources say March 2012, or a public launch in September or October 2012. No stock market listing or sale was found as of December 2026. Unicorn cards are rechecked every three months."
+    }
+  ],
+  "question": {
+    "factId": "bird",
+    "text": "Which animal is in the Traveloka logo?",
+    "correct": "A bird",
+    "wrong": ["A fish", "A horse"]
+  },
+  "connections": [
+    {
+      "to": "indonesia",
+      "because": "Its home country"
+    },
+    {
+      "to": "vietnam",
+      "because": "One of the countries where people use Traveloka"
+    }
+  ],
+  "image": {
+    "path": "/art/traveloka.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

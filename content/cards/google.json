@@ -1,0 +1,60 @@
+{
+  "slug": "google",
+  "name": "Google",
+  "kind": "company",
+  "world": "companies",
+  "album": "technology-giants",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "An American company that began as a student project to search the web.",
+  "facts": [
+    {
+      "id": "name",
+      "text": "The name Google comes from googol, a word for the number 1 followed by 100 zeros.",
+      "asOf": null,
+      "sources": ["google-stanford-name", "google-androidauthority"],
+      "reviewerNote": "Whether the new spelling was an accident is told in different ways, so the card does not say."
+    },
+    {
+      "id": "bricks",
+      "text": "At Stanford University, one of its first computers had a case made partly of toy building bricks.",
+      "asOf": null,
+      "sources": ["google-story", "google-stanford-server"],
+      "reviewerNote": "Google says Lego. It held ten hard disks of 4 gigabytes each. Stanford describes toy blocks, plastic and packing tape."
+    },
+    {
+      "id": "doodle",
+      "text": "The first Google Doodle, in 1998, was a sign that the founders were away at a festival.",
+      "asOf": null,
+      "sources": ["google-doodle", "google-time"],
+      "reviewerNote": "The festival was Burning Man, on 30 August 1998, just before the company was officially formed."
+    }
+  ],
+  "question": {
+    "factId": "name",
+    "text": "What does the word googol, behind the name Google, mean?",
+    "correct": "A very large number",
+    "wrong": ["A very fast animal", "A very deep ocean"]
+  },
+  "connections": [
+    {
+      "to": "united-states",
+      "because": "Its home country"
+    },
+    {
+      "to": "samsung",
+      "because": "Makes phones that run Google's Android system"
+    },
+    {
+      "to": "back-market",
+      "because": "They made a kit together to give old laptops a new life"
+    }
+  ],
+  "image": {
+    "path": "/art/google.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

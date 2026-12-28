@@ -1,0 +1,56 @@
+{
+  "slug": "colosseum",
+  "name": "Colosseum",
+  "kind": "landmark",
+  "world": "countries",
+  "album": "landmarks",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A huge open-air arena in Rome, where crowds watched shows almost 2,000 years ago.",
+  "facts": [
+    {
+      "id": "numbers",
+      "text": "Most of its 80 entrances had a number. People matched it to their ticket, and some numbers can still be seen.",
+      "asOf": null,
+      "sources": ["colosseum-park", "colosseum-uchicago", "colosseum-worldhistory"],
+      "reviewerNote": "76 entrances were numbered and 4 were not. The Colosseum park says 29 numbers are still visible. Sources differ on what the tickets were made of."
+    },
+    {
+      "id": "awning",
+      "text": "A giant cloth awning gave shade to the crowd. Sailors probably worked it, because they knew ropes and sails.",
+      "asOf": null,
+      "sources": ["colosseum-roof", "colosseum-velarium"],
+      "reviewerNote": "Sources agree on sailors, usually from the fleet at Misenum, but this is partly inference, so the card says 'probably'."
+    },
+    {
+      "id": "plants",
+      "text": "In 1855, a book listed 420 kinds of plants growing wild in the ruins.",
+      "asOf": null,
+      "sources": ["colosseum-deakin", "colosseum-openculture"],
+      "reviewerNote": "Flora of the Colosseum of Rome, by the English doctor Richard Deakin. Later surveys found about 240 species."
+    }
+  ],
+  "question": {
+    "factId": "numbers",
+    "text": "What helped people find the right entrance to the Colosseum?",
+    "correct": "Numbers above the arches",
+    "wrong": ["Flags of different colours", "Statues of different animals"]
+  },
+  "connections": [
+    {
+      "to": "latin-alphabet",
+      "because": "Its entrance numbers were written with letters such as X, V and I"
+    },
+    {
+      "to": "acropolis",
+      "because": "Another famous site from the ancient world"
+    }
+  ],
+  "image": {
+    "path": "/art/colosseum.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

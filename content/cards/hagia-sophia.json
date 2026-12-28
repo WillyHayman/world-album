@@ -1,0 +1,60 @@
+{
+  "slug": "hagia-sophia",
+  "name": "Hagia Sophia",
+  "kind": "landmark",
+  "world": "countries",
+  "album": "landmarks",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "A great domed building in Istanbul, almost 1,500 years old. First a church, it became a mosque, a museum and a mosque again.",
+  "facts": [
+    {
+      "id": "speed",
+      "text": "The main building took only about five years to build. It opened in December 537.",
+      "asOf": null,
+      "sources": ["hagia-sophia-met", "hagia-sophia-asce"],
+      "reviewerNote": "Built between 532 and 537 for the emperor Justinian."
+    },
+    {
+      "id": "dome",
+      "text": "Its first dome fell down in 558. The new one, finished in 562, was built higher.",
+      "asOf": null,
+      "sources": ["hagia-sophia-met", "hagia-sophia-columbia"],
+      "reviewerNote": "Sources differ on how much higher the new dome was, so the card gives no number."
+    },
+    {
+      "id": "runes",
+      "text": "A worn carving in Viking letters is cut into its marble. It seems to hold the name Halfdan.",
+      "asOf": null,
+      "sources": ["hagia-sophia-nd", "hagia-sophia-atlas"],
+      "reviewerNote": "Only part of the name can be read. It was found in 1964. 'Halfdan was here' is a popular guess, not a confirmed reading."
+    }
+  ],
+  "question": {
+    "factId": "speed",
+    "text": "About how long did it take to build Hagia Sophia's main building?",
+    "correct": "5 years",
+    "wrong": ["50 years", "150 years"]
+  },
+  "connections": [
+    {
+      "to": "turkish",
+      "because": "The main language of Istanbul, where it stands"
+    },
+    {
+      "to": "greek",
+      "because": "Its name is Greek for \"Holy Wisdom\""
+    },
+    {
+      "to": "taj-mahal",
+      "because": "Another landmark famous for its great dome"
+    }
+  ],
+  "image": {
+    "path": "/art/hagia-sophia.svg",
+    "credit": "Original drawing for Worldful",
+    "licence": "Owned"
+  }
+}

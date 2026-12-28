@@ -1,0 +1,72 @@
+{
+  "slug": "egyptian-hieroglyphs",
+  "name": "Egyptian hieroglyphs",
+  "kind": "writing system",
+  "world": "languages",
+  "album": "writing-systems",
+  "status": "draft",
+  "draftedBy": "ai",
+  "reviewedBy": null,
+  "rarity": null,
+  "intro": "The picture signs of ancient Egypt. Some show ideas, and others show sounds.",
+  "facts": [
+    {
+      "id": "faces",
+      "text": "To know where to start, look at the animals and people. They face the beginning of the line.",
+      "asOf": null,
+      "sources": ["egyptian-hieroglyphs-ucl", "egyptian-hieroglyphs-glasgow"],
+      "reviewerNote": "Signs could be written from right to left, from left to right, or in columns."
+    },
+    {
+      "id": "last",
+      "text": "The last known hieroglyphs with a date were carved in a temple at Philae on 24 August in the year 394.",
+      "asOf": null,
+      "sources": [
+        "egyptian-hieroglyphs-guinness",
+        "egyptian-hieroglyphs-memphis",
+        "egyptian-hieroglyphs-greekreporter"
+      ],
+      "reviewerNote": "Superlative. The date comes from the text beside the carving, in another Egyptian script."
+    },
+    {
+      "id": "champollion",
+      "text": "For centuries, nobody could read them. In 1822, Jean-François Champollion worked out how, using the Rosetta Stone.",
+      "asOf": null,
+      "sources": [
+        "egyptian-hieroglyphs-natgeo",
+        "egyptian-hieroglyphs-livescience",
+        "egyptian-hieroglyphs-smithsonian"
+      ],
+      "reviewerNote": "He also used other texts, and built on earlier work by Thomas Young and others. The stone has one text in three scripts."
+    }
+  ],
+  "question": {
+    "factId": "faces",
+    "text": "How can you tell where a line of hieroglyphs begins?",
+    "correct": "Animals and people face the start",
+    "wrong": ["The first sign is the largest", "A small sun marks the start"]
+  },
+  "connections": [
+    {
+      "to": "egypt",
+      "because": "The country where this writing was made"
+    },
+    {
+      "to": "pyramids-of-giza",
+      "because": "Built by the same ancient civilisation"
+    },
+    {
+      "to": "france",
+      "because": "The home country of Champollion, who learned to read them"
+    },
+    {
+      "to": "cuneiform",
+      "because": "Another of the oldest writing systems"
+    }
+  ],
+  "image": {
+    "path": "/art/egyptian-hieroglyphs.svg",
+    "credit": "Outline of a letter from Noto Sans, SIL Open Font License",
+    "licence": "See credit"
+  }
+}
