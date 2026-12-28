@@ -42,7 +42,7 @@ const fact = (
 ${f.reviewerNote ? `<p class="note"><b>Check:</b> ${esc(f.reviewerNote)}</p>` : ""}${check(`${card.slug}.${f.id}`, `Result for ${label(f.id)}`)}</li>`;
 
 const section = (card, i) => `<section id="${card.slug}"><div class="wrap card-row"><div><div class="card">
-<div class="art" style="background:${tints[i % 5]}">${readFileSync(`public${card.image.path}`, "utf8").replace("<svg", '<svg role="img" aria-label="Card artwork"')}</div>
+<div class="art" style="background:${tints[i % 5]}"><img alt="Card artwork" src="data:image/svg+xml;base64,${readFileSync(`public${card.image.path}`).toString("base64")}"></div>
 <b>${esc(card.name)}</b><span>${label(card.kind)}</span></div><p class="credit">${label(card.album)}. ${esc(card.image.credit)}.</p></div>
 <div><h2>${esc(card.name)}</h2><p class="intro">${esc(card.intro)}</p><ul>${card.facts.map((f) => fact(card, f)).join("")}</ul>
 <h3>${esc(card.question.text)}</h3><p><b>${esc(card.question.correct)}</b> (right), ${card.question.wrong.map(esc).join(", ")}</p>
@@ -54,7 +54,7 @@ writeFileSync(
   output,
   `<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Worldful card review</title>
-<meta name="claude:search" content="Editorial review sheet for fifty draft collectible knowledge cards about countries, landmarks, companies, languages and scripts, grouped by album. Each fact lists its sources and warnings; a reviewer opens the source, marks the fact confirmed or a problem, adds comments and copies the result. Bright map colours with illustrated cards.">
+<meta name="claude:search" content="Editorial review sheet for 150 draft collectible knowledge cards about countries, landmarks, companies, languages and scripts, grouped by album. Each fact lists its sources and warnings; a reviewer opens the source, marks the fact confirmed or a problem, adds comments and copies the result. Bright map colours with illustrated cards.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@800&family=Figtree:wght@400;600&display=swap">
 <style>
