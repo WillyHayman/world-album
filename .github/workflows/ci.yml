@@ -33,6 +33,8 @@ jobs:
         with: { node-version-file: .nvmrc, cache: pnpm }
       - run: pnpm install --frozen-lockfile
       - run: pnpm playwright install --with-deps chromium
+      # Outgoing connections could otherwise borrow a port that Supabase needs.
+      - run: sudo sysctl -w net.ipv4.ip_local_reserved_ports=54320-54329
       - run: pnpm supabase:start
       - run: pnpm supabase:env
       - run: pnpm test:e2e
@@ -48,6 +50,8 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version-file: .nvmrc, cache: pnpm }
       - run: pnpm install --frozen-lockfile
+      # Outgoing connections could otherwise borrow a port that Supabase needs.
+      - run: sudo sysctl -w net.ipv4.ip_local_reserved_ports=54320-54329
       - run: pnpm supabase:start
       - run: pnpm db:test
       - name: Generated types are up to date
