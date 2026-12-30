@@ -92,6 +92,8 @@ Hands out the starter pack and today's pack if they are due, then returns packs,
 4. Write the opening, ledger and inventory, and every album that this finishes.
 5. Return the cards and which were new.
 
+**No repeats:** a card appears once in a pack. The rarity is drawn first, by the published odds, and then a card of that rarity that is not in the pack yet. Only if the pack already holds every card of that rarity can one come again.
+
 **Young albums:** a rarity that an album does not have yet is left out, and the others share its chance in proportion. `pack_odds()` returns these real odds, and the same code draws the cards, so what is published is always what happens.
 
 **Finishing an album:** `albums.size` says how many cards the finished album has, normally 50. Until that many exist nobody can finish it, so an album cannot be completed with its first three cards.

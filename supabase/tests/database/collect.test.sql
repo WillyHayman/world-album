@@ -2,7 +2,7 @@
 begin;
 create extension if not exists pgtap with schema extensions;
 set local search_path = public, extensions;
-select plan(51);
+select plan(53);
 
 create function pg_temp.act_as(who text) returns void language sql as $$
   select set_config('request.jwt.claims', json_build_object('sub', '00000000-0000-0000-0000-00000000010' || who, 'role', 'authenticated')::text, true), set_config('role', 'authenticated', true)
@@ -54,6 +54,22 @@ select is((select sum((c ->> 'quantity')::int)::int from jsonb_array_elements(my
 select is((select count(*) from jsonb_array_elements((select first from opened) -> 'cards') c where (c ->> 'isNew')::boolean), (select count(*) from jsonb_array_elements(my_state() -> 'cards')), '"new" is marked once per different card');
 select is(jsonb_array_length(my_state() -> 'packs'), 1, 'the opened pack is gone');
 grant select on opened to authenticated;
+
+-- 300 starter packs from t-full, which has two cards of each rarity, so a third of one rarity must repeat.
+select set_config('role', 'postgres', true);
+insert into auth.users (id, is_anonymous) select ('00000000-0000-0000-0000-0000000f' || lpad(n::text, 4, '0'))::uuid, true from generate_series(1, 300) n;
+do $$ begin
+  for n in 1 .. 300 loop
+    perform set_config('request.jwt.claims', json_build_object('sub', '00000000-0000-0000-0000-0000000f' || lpad(n::text, 4, '0'), 'role', 'authenticated')::text, true);
+    perform open_pack((select (p ->> 'id')::uuid from jsonb_array_elements(my_state() -> 'packs') p where p ->> 'type' = 'starter'), 't-full');
+  end loop;
+end $$;
+create temp table many as
+  select o.id, c.rarity, count(*) as drawn, count(distinct x.card_id) as different
+  from pack_openings o join pack_opening_cards x on x.opening_id = o.id join cards c on c.id = x.card_id
+  where o.user_id::text like '%0000000f____' group by 1, 2;
+select is((select sum(drawn) from many), 1500::numeric, '300 more starter packs are opened');
+select is_empty('select 1 from many where different <> least(drawn, 2)', 'a card repeats in a pack only when its rarity has no other left');
 
 select pg_temp.act_as('2');
 select throws_ok(format('select open_pack(%L, %L)', id, 't-full'), 'P0001', 'pack_not_found', 'nobody can open or see someone else''s pack') from opened;
