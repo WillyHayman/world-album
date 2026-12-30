@@ -60,3 +60,14 @@ test("search works without JavaScript", async ({ browser, baseURL }) => {
   ).toBeVisible();
   await context.close();
 });
+
+test("every kind of page has the tab icon", async ({ page, request }) => {
+  for (const path of ["/about", "/admin/sign-in", "/nothing-here"]) {
+    await page.goto(path);
+    const icons = await page
+      .locator('link[rel="icon"], link[rel="apple-touch-icon"]')
+      .evaluateAll((links) => links.map((link) => link.getAttribute("href")!));
+    expect(icons, path).toHaveLength(3);
+    for (const icon of icons) expect((await request.get(icon)).headers()["content-type"]).toMatch(/^image\//);
+  }
+});
