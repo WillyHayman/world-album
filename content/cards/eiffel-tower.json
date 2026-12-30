@@ -31,15 +31,15 @@
     },
     {
       "id": "names",
-      "text": "It carries the names of 72 scientists, all men. In January 2026, Paris presented 72 women to add.",
-      "asOf": "2026-01",
+      "text": "It carries the names of 72 scientists, all men. Paris plans to add the names of 72 women.",
+      "asOf": "2026",
       "sources": [
         "eiffel-tower-women",
         "eiffel-tower-physics-today",
         "eiffel-tower-irishtimes",
         "eiffel-tower-lepetitjournal"
       ],
-      "reviewerNote": "The women were proposals that still needed approval. Sources give 2026 or 2027 for adding them. Check whether the names are now in place."
+      "reviewerNote": "Reworded in December 2026: The plan is confirmed. The January 2026 date is not."
     }
   ],
   "question": {

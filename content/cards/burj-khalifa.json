@@ -35,16 +35,11 @@
       "reviewerNote": "The first source is for the height, the other two for the windows. Some sources say three to four months."
     },
     {
-      "id": "water",
-      "text": "Its cooling system collects water from the damp air, enough to fill about 20 Olympic pools a year. It helps water the gardens.",
+      "id": "flower",
+      "text": "The shape of the tower was inspired by a desert flower that grows in the area: the spider lily.",
       "asOf": null,
-      "sources": [
-        "burj-khalifa-official-water",
-        "burj-khalifa-khaleej-water",
-        "burj-khalifa-gulfnews-2",
-        "burj-khalifa-skyscrapercenter"
-      ],
-      "reviewerNote": "The owner's figure: about 15 million gallons a year. Other reports give much lower numbers. The figure may be on the 'facts and figures' page of the same site."
+      "sources": ["burj-khalifa-gulfnews-flower", "burj-khalifa-ebsco"],
+      "reviewerNote": "The flower is Hymenocallis. EBSCO says a desert flower native to Dubai. Gulf News names it. The design also uses patterns from Islamic architecture."
     }
   ],
   "question": {

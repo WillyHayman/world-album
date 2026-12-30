@@ -12,10 +12,10 @@
   "facts": [
     {
       "id": "name",
-      "text": "Intel is short for \"integrated electronics\". A hotel chain had a similar name, so the founders paid for the right to use theirs.",
+      "text": "Intel is short for \"integrated electronics\". The founders had to buy the name from a motel company.",
       "asOf": null,
       "sources": ["intel-name", "intel-pbs", "intel-ieee", "intel-fortune"],
-      "reviewerNote": "The hotel chain was called Intelco. Intel recalls a price of $15,000. Sources disagree on whether the change came weeks or a year after the founding in July 1968."
+      "reviewerNote": "The hotel chain was called Intelco. Intel recalls a price of $15,000. Sources disagree on whether the change came weeks or a year after the founding in July 1968. Reworded in December 2026: Intel's co-founder says they bought the name from a motel company."
     },
     {
       "id": "calculator",
@@ -34,9 +34,9 @@
   ],
   "question": {
     "factId": "name",
-    "text": "Which business already had a name very close to Intel?",
-    "correct": "A hotel chain",
-    "wrong": ["A radio station", "A shoe factory"]
+    "text": "What kind of company did the founders buy the name Intel from?",
+    "correct": "A motel company",
+    "wrong": ["A radio company", "A shoe company"]
   },
   "connections": [
     {

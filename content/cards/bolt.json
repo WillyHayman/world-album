@@ -12,7 +12,7 @@
   "facts": [
     {
       "id": "start",
-      "text": "Markus Villig was 19 when he started the company in 2013. A family loan of €5,000 helped him build the first app.",
+      "text": "Markus Villig was 19 when he started the company in 2013. A family loan of about €5,000 helped him build the first app.",
       "asOf": null,
       "sources": [
         "bolt-cnbc",
@@ -22,7 +22,7 @@
         "bolt-thenextweb",
         "bolt-qz"
       ],
-      "reviewerNote": "Accounts differ on whether he had just finished school or was still there. His brother Martin and Oliver Leisalu are also named as founders in some sources."
+      "reviewerNote": "Accounts differ on whether he had just finished school or was still there. His brother Martin and Oliver Leisalu are also named as founders in some sources. Reworded in December 2026: The founder says \"about 5,000\"."
     },
     {
       "id": "name",

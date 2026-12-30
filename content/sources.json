@@ -2400,20 +2400,6 @@
     "found": "2026-12-28",
     "openedBy": null
   },
-  "burj-khalifa-official-water": {
-    "url": "https://www.burjkhalifa.ae/en/the-tower/structures/",
-    "publisher": "Burj Khalifa, Emaar",
-    "kind": "primary",
-    "found": "2026-12-28",
-    "openedBy": null
-  },
-  "burj-khalifa-khaleej-water": {
-    "url": "https://www.khaleejtimes.com/nation/dubai/Dubais-Burj-Khalifa-turns-nine-50-facts-you-didnt-know-12",
-    "publisher": "Khaleej Times",
-    "kind": "secondary",
-    "found": "2026-12-28",
-    "openedBy": null
-  },
   "brazil-sela": {
     "url": "https://www.sela.org/en/member-states/brazil/",
     "publisher": "Latin American and Caribbean Economic System (SELA)",
@@ -5872,20 +5858,6 @@
     "found": "2026-12-28",
     "openedBy": null
   },
-  "airwallex-forbes-au": {
-    "url": "https://www.forbes.com.au/covers/magazine/airwallex-lucy-liu-on-building-a-10-billion-powerhouse/",
-    "publisher": "Forbes Australia",
-    "kind": "secondary",
-    "found": "2026-12-28",
-    "openedBy": null
-  },
-  "airwallex-tatler": {
-    "url": "https://www.tatlerasia.com/power-purpose/leadership/airwallex-lucy-liu-fintech-unicorn",
-    "publisher": "Tatler Asia",
-    "kind": "secondary",
-    "found": "2026-12-28",
-    "openedBy": null
-  },
   "airwallex-nasdaq": {
     "url": "https://www.nasdaq.com/articles/airwallex-founder-declined-12-billion-stripe-acquisition-offer",
     "publisher": "Nasdaq",
@@ -7013,20 +6985,6 @@
     "found": "2026-12-30",
     "openedBy": null
   },
-  "burj-khalifa-gulfnews-2": {
-    "url": "https://gulfnews.com/uae/cool-job-air-conditioning-burj-dubai-1.559999",
-    "publisher": "Gulf News (quoting the owner, Emaar)",
-    "kind": "secondary",
-    "found": "2026-12-30",
-    "openedBy": null
-  },
-  "burj-khalifa-skyscrapercenter": {
-    "url": "https://www.skyscrapercenter.com/dubai/burj-khalifa/3",
-    "publisher": "Council on Tall Buildings and Urban Habitat",
-    "kind": "secondary",
-    "found": "2026-12-30",
-    "openedBy": null
-  },
   "alhambra-alhambra-patronato": {
     "url": "https://www.alhambra-patronato.es/en/notas-prensa/washington-irvings-chambers-return-to-romanticism",
     "publisher": "Patronato de la Alhambra y Generalife",
@@ -7751,20 +7709,6 @@
   "airwallex-kr-asia": {
     "url": "https://kr-asia.com/airwallex-attains-license-to-facilitate-international-expansion-for-chinese-companies",
     "publisher": "KrASIA",
-    "kind": "secondary",
-    "found": "2026-12-30",
-    "openedBy": null
-  },
-  "airwallex-fortune": {
-    "url": "https://fortune.com/ranking/most-powerful-women-asia/2026/lucy-liu/",
-    "publisher": "Fortune",
-    "kind": "secondary",
-    "found": "2026-12-30",
-    "openedBy": null
-  },
-  "airwallex-fortune-2": {
-    "url": "https://fortune.com/article/airwallex-fundraise-lucy-liu-ai-fintech-ipo-08-20-2026/",
-    "publisher": "Fortune",
     "kind": "secondary",
     "found": "2026-12-30",
     "openedBy": null
@@ -8788,6 +8732,34 @@
     "url": "https://www.guinnessworldrecords.com/world-records/longest-alphabet",
     "publisher": "Guinness World Records",
     "kind": "primary",
+    "found": "2026-12-30",
+    "openedBy": null
+  },
+  "airwallex-billion": {
+    "url": "https://www.airwallex.com/global/blog/celebrating-1-billion-in-arr",
+    "publisher": "Airwallex",
+    "kind": "primary",
+    "found": "2026-12-30",
+    "openedBy": null
+  },
+  "airwallex-fortune-billion": {
+    "url": "https://fortune.com/2025/11/03/airwallex-1-billion-annualized-revenue-fintech-payments-ramp-stripe-jack-zhang/",
+    "publisher": "Fortune",
+    "kind": "secondary",
+    "found": "2026-12-30",
+    "openedBy": null
+  },
+  "burj-khalifa-gulfnews-flower": {
+    "url": "https://gulfnews.com/parenting/mums-dads/what-does-a-flower-have-to-do-with-the-burj-khalifa-facts-kids-will-love-about-dubais-record-breaking-hot-spots-1.1639402409070",
+    "publisher": "Gulf News",
+    "kind": "secondary",
+    "found": "2026-12-30",
+    "openedBy": null
+  },
+  "burj-khalifa-ebsco": {
+    "url": "https://www.ebsco.com/research-starters/social-sciences-and-humanities/burj-khalifa/",
+    "publisher": "EBSCO Research Starters",
+    "kind": "secondary",
     "found": "2026-12-30",
     "openedBy": null
   }

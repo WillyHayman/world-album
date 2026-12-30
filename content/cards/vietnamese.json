@@ -12,10 +12,10 @@
   "facts": [
     {
       "id": "tones",
-      "text": "Northern Vietnamese has six tones. Depending on the tone, \"ma\" can mean ghost, mother or tomb.",
+      "text": "Vietnamese has six tones. Depending on the tone, \"ma\" can mean ghost, mother or tomb.",
       "asOf": null,
       "sources": ["vietnamese-msu-tones", "vietnamese-omniglot", "vietnamese-ling-app"],
-      "reviewerNote": "Many southern speakers merge two tones and have five. Ghost is ma, mother is má, tomb is mả."
+      "reviewerNote": "Many southern speakers merge two tones and have five. Ghost is ma, mother is má, tomb is mả. Reworded in December 2026: \"Má\" for mother is a southern word, so \"Northern\" is wrong here."
     },
     {
       "id": "family",
@@ -26,7 +26,7 @@
     },
     {
       "id": "dictionary",
-      "text": "A Vietnamese dictionary printed in Rome in 1651 helped shape the Latin-based script used today.",
+      "text": "A Vietnamese dictionary from 1651 helped shape the Latin-based script used today.",
       "asOf": null,
       "sources": [
         "vietnamese-rhodes-paper",
@@ -35,7 +35,7 @@
         "vietnamese-inalco-2",
         "vietnamese-lepetitjournal"
       ],
-      "reviewerNote": "By Alexandre de Rhodes, building on earlier work by Portuguese Jesuits. Do not call him the inventor of the script. Check that both pages give the place and year."
+      "reviewerNote": "Reworded in December 2026: Rome is on only one page."
     }
   ],
   "question": {

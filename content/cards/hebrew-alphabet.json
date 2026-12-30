@@ -12,7 +12,7 @@
   "facts": [
     {
       "id": "final",
-      "text": "Five letters change shape when they come at the end of a word. They still sound the same.",
+      "text": "Five letters change shape when they come at the end of a word.",
       "asOf": null,
       "sources": [
         "hebrew-mjl",
@@ -20,7 +20,7 @@
         "arabic-script-unicode-2",
         "hebrew-alphabet-github"
       ],
-      "reviewerNote": "The letters are kaf, mem, nun, pe and tsadi. For kaf and pe, a Hebrew speaker should check that 'sound the same' is clear enough."
+      "reviewerNote": "The letters are kaf, mem, nun, pe and tsadi. For kaf and pe, a Hebrew speaker should check that 'sound the same' is clear enough. Reworded in December 2026: \"They still sound the same\" is not confirmed."
     },
     {
       "id": "fifteen",

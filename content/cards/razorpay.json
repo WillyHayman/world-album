@@ -12,17 +12,17 @@
   "facts": [
     {
       "id": "crowdfunding",
-      "text": "Its founders first wanted to build a website to raise money for good causes. Taking payments online was too hard.",
+      "text": "Its founders saw that it was very hard for young companies in India to take payments online. So they started Razorpay.",
       "asOf": null,
       "sources": ["razorpay-inc42", "razorpay-yc", "razorpay-entrepreneur", "razorpay-techcrunch"],
-      "reviewerNote": "Sources give 2013 or 2014 for this first project. That difficulty led them to build Razorpay."
+      "reviewerNote": "Sources give 2013 or 2014 for this first project. That difficulty led them to build Razorpay. Reworded in December 2026: Only one page mentions the website for good causes."
     },
     {
       "id": "banks",
-      "text": "Co-founder Harshil Mathur says that nearly 100 banks turned Razorpay down at the start.",
+      "text": "Razorpay's founders had to talk to more than 50 bankers before they found a bank that agreed to work with them.",
       "asOf": null,
       "sources": ["razorpay-bt", "razorpay-ys", "razorpay-razorpay", "razorpay-techcrunch"],
-      "reviewerNote": null
+      "reviewerNote": "Reworded in December 2026: The company says it approached 50 to 100 bankers. It does not say that 100 banks refused."
     },
     {
       "id": "malaysia",
@@ -34,9 +34,9 @@
   ],
   "question": {
     "factId": "banks",
-    "text": "About how many banks said no to Razorpay at the start?",
-    "correct": "Nearly 100",
-    "wrong": ["Nearly 10", "Nearly 1,000"]
+    "text": "What did Razorpay's founders need to find before they could start?",
+    "correct": "A bank to work with",
+    "wrong": ["A bigger office", "A famous customer"]
   },
   "connections": [
     {

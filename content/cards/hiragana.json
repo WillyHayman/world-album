@@ -12,10 +12,10 @@
   "facts": [
     {
       "id": "womens-hand",
-      "text": "About 1,000 years ago, this kind of writing was called \"women's hand\". Men used it too.",
+      "text": "About 1,000 years ago, this kind of writing was called \"women's hand\".",
       "asOf": null,
       "sources": ["hiragana-met", "hiragana-columbia", "hiragana-upenn", "hiragana-columbia-2"],
-      "reviewerNote": "The Met uses the word kana, the wider group that hiragana belongs to. Check that the Columbia page is the one that says both sexes used it."
+      "reviewerNote": "Reworded in December 2026: \"Men used it too\" is supported only by a reader comment."
     },
     {
       "id": "poem",

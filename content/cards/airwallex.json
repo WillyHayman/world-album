@@ -12,7 +12,7 @@
   "facts": [
     {
       "id": "coffee",
-      "text": "The idea came from a coffee shop. Its owners paid high fees when they bought cups and labels from China.",
+      "text": "The idea came from a coffee shop in Melbourne. Its owners paid high costs when they bought goods from other countries.",
       "asOf": null,
       "sources": [
         "airwallex-about",
@@ -21,14 +21,14 @@
         "airwallex-techcrunch",
         "airwallex-kr-asia"
       ],
-      "reviewerNote": "The cups and labels are named by Contrary Research. The company's own page confirms the Melbourne coffee shop and the trouble with overseas payments."
+      "reviewerNote": "The cups and labels are named by Contrary Research. The company's own page confirms the Melbourne coffee shop and the trouble with overseas payments. Reworded in December 2026: Sources name coffee beans, not cups and labels from China."
     },
     {
-      "id": "investor",
-      "text": "Co-founder Lucy Liu put 1 million US dollars into the idea in 2015, when she barely knew co-founder Jack Zhang.",
-      "asOf": null,
-      "sources": ["airwallex-forbes-au", "airwallex-tatler", "airwallex-fortune", "airwallex-fortune-2"],
-      "reviewerNote": "'Barely knew' comes from Forbes Australia. Sources disagree on whether it was agreed at a dinner or in the coffee shop, and Fortune says she first offered 2 million."
+      "id": "growth",
+      "text": "It took Airwallex nine years to reach 500 million US dollars in yearly sales. The next 500 million took just over one year.",
+      "asOf": "2025-10",
+      "sources": ["airwallex-billion", "airwallex-fortune-billion"],
+      "reviewerNote": "The company speaks of \"annualized run rate revenue\": one month of sales, counted as if for a whole year."
     },
     {
       "id": "offer",

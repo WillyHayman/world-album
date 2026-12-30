@@ -12,10 +12,10 @@
   "facts": [
     {
       "id": "people",
-      "text": "About 242 million people live in Nigeria, more than in any other African country.",
-      "asOf": "2026-07",
+      "text": "About 241 million people live in Nigeria, more than in any other African country.",
+      "asOf": "2026-04",
       "sources": ["nairametrics-pop", "statista-pop", "nigeria-un"],
-      "reviewerNote": "A UN estimate. The last census was in 2006. Better source: UN World Population Prospects."
+      "reviewerNote": "A UN estimate. The last census was in 2006. Better source: UN World Population Prospects. Reworded in December 2026: The UN gives 241 million."
     },
     {
       "id": "languages",
@@ -26,10 +26,10 @@
     },
     {
       "id": "flag",
-      "text": "A student in London, Taiwo Akinkunmi, designed the flag. It was chosen from almost 3,000 entries.",
+      "text": "Taiwo Akinkunmi designed the flag in 1959. He was 23 years old and a student in London.",
       "asOf": null,
       "sources": ["aj-flag", "thisday-flag"],
-      "reviewerNote": "Confirm that both pages give the number of entries."
+      "reviewerNote": "Reworded in December 2026: Sources disagree on the number of entries: 2,000 or 3,000."
     },
     {
       "id": "capital",

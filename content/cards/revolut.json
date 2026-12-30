@@ -12,10 +12,10 @@
   "facts": [
     {
       "id": "start",
-      "text": "Revolut began in July 2015. Its first product was a card and an app for spending money abroad with low fees.",
+      "text": "Revolut began in 2015. Its first product was a card and an app for spending money abroad with low fees.",
       "asOf": null,
       "sources": ["revolut-about", "revolut-ara", "revolut-pulse2", "revolut-techcrunch", "revolut-qz"],
-      "reviewerNote": "Founded by Nikolay Storonsky and Vlad Yatsenko."
+      "reviewerNote": "Founded by Nikolay Storonsky and Vlad Yatsenko. Reworded in December 2026: Only one page gives the month, July."
     },
     {
       "id": "machines",
@@ -26,10 +26,10 @@
     },
     {
       "id": "customers",
-      "text": "Revolut said in May 2026 that it had more than 70 million customers around the world.",
-      "asOf": "2026-05",
+      "text": "In 2026, Revolut had more than 70 million customers around the world.",
+      "asOf": "2026",
       "sources": ["revolut-customers", "revolut-irishtimes", "revolut-thenextweb", "revolut-techcrunch-2"],
-      "reviewerNote": "The company's own figure. Another Revolut page, without a date, says over 75 million. Still private: in April 2026 its chief executive said a listing was about two years away."
+      "reviewerNote": "The company's own figure. Another Revolut page, without a date, says over 75 million. Still private: in April 2026 its chief executive said a listing was about two years away. Reworded in December 2026: The 70 million is confirmed, but not the month. Later reports already say 80 million."
     }
   ],
   "question": {

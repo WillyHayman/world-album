@@ -12,10 +12,10 @@
   "facts": [
     {
       "id": "speed",
-      "text": "The main building took only about five years to build. It opened in December 537.",
+      "text": "The main building took less than six years to build. It opened in December 537.",
       "asOf": null,
       "sources": ["hagia-sophia-met", "hagia-sophia-asce", "hagia-sophia-history", "hagia-sophia-pbs"],
-      "reviewerNote": "Built between 532 and 537 for the emperor Justinian."
+      "reviewerNote": "Built between 532 and 537 for the emperor Justinian. Reworded in December 2026: PBS gives five years and ten months."
     },
     {
       "id": "dome",

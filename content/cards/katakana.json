@@ -12,7 +12,7 @@
   "facts": [
     {
       "id": "parts",
-      "text": "Buddhist monks made katakana about 1,200 years ago. They used parts of Chinese characters as quick notes.",
+      "text": "Buddhist scholars made katakana. They wrote only one part of a Chinese character, as a quick way to write.",
       "asOf": null,
       "sources": [
         "katakana-omniglot",
@@ -21,7 +21,7 @@
         "katakana-ling-app",
         "japanese-ebsco"
       ],
-      "reviewerNote": "Dated to the 9th century, usually its early years. The notes showed how to read Chinese religious texts in Japanese."
+      "reviewerNote": "Dated to the 9th century, usually its early years. The notes showed how to read Chinese religious texts in Japanese. Reworded in December 2026: The date is not firm: some sources say 1,200 years ago, others earlier."
     },
     {
       "id": "foreign",
@@ -41,7 +41,7 @@
   "question": {
     "factId": "parts",
     "text": "Who made katakana from parts of Chinese characters?",
-    "correct": "Buddhist monks",
+    "correct": "Buddhist scholars",
     "wrong": ["Ship captains", "Palace cooks"]
   },
   "connections": [

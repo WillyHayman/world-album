@@ -12,17 +12,17 @@
   "facts": [
     {
       "id": "first-car",
-      "text": "Founder Carlos García Ottati bought a used car in Mexico. It had legal and mechanical problems, so he started Kavak.",
+      "text": "Founder Carlos García Ottati tried to buy a used car in Mexico. It was such a bad experience that he started Kavak.",
       "asOf": null,
       "sources": ["kavak-anniversary", "kavak-oxford", "kavak-mbn", "kavak-techcrunch", "kavak-kavak"],
-      "reviewerNote": "The company's own pages say he tried to buy a used car and had a painful experience. Check which source gives the legal and mechanical problems."
+      "reviewerNote": "Reworded in December 2026: Kavak says he tried to buy a car. Sources tell the details differently."
     },
     {
       "id": "tree",
-      "text": "Kavak says it is named after a tree. In Turkish, the word kavak means poplar, a tall tree.",
+      "text": "Kavak says it is named after a tree. It chose the name because the tree is strong and lives for a long time.",
       "asOf": null,
       "sources": ["kavak-name", "kavak-tureng"],
-      "reviewerNote": "The company blog says the name stands for a kind of tree found in many parts of the world, but does not mention Turkish. A second company blog explains the name as trust, safety and simplicity. That one is kavak.com/mx/blog/que-significa-kavak-kavak. If the cited page does not mention the tree, look there."
+      "reviewerNote": "The company blog says the name stands for a kind of tree found in many parts of the world, but does not mention Turkish. A second company blog explains the name as trust, safety and simplicity. That one is kavak.com/mx/blog/que-significa-kavak-kavak. If the cited page does not mention the tree, look there. Reworded in December 2026: Kavak says its tree is the carob, not the poplar. The Turkish word misleads here."
     },
     {
       "id": "check",
@@ -34,9 +34,9 @@
   ],
   "question": {
     "factId": "tree",
-    "text": "What does the word kavak mean in Turkish?",
+    "text": "What is Kavak named after?",
     "correct": "A tree",
-    "wrong": ["A road", "A wheel"]
+    "wrong": ["A river", "A bird"]
   },
   "connections": [
     {

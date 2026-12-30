@@ -26,10 +26,10 @@
     },
     {
       "id": "clay",
-      "text": "To clean the marble, workers cover it with a thin layer of clay paste, then wash it off.",
+      "text": "To clean the marble, workers cover it with clay paste. The clay helps to remove yellow stains.",
       "asOf": null,
       "sources": ["taj-mahal-parliament", "taj-mahal-cbs", "taj-mahal-qz", "taj-mahal-voanews"],
-      "reviewerNote": "The method is Fuller's earth, in use since the 1990s. Some critics doubt that it helps in the long term. Check that it is still used."
+      "reviewerNote": "The method is Fuller's earth, in use since the 1990s. Some critics doubt that it helps in the long term. Check that it is still used. Reworded in December 2026: Sources disagree on how the clay comes off."
     }
   ],
   "question": {

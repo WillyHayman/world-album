@@ -12,17 +12,17 @@
   "facts": [
     {
       "id": "agent",
-      "text": "Huawei began in Shenzhen in 1987. It first sold office phone switches made by a Hong Kong company.",
+      "text": "Huawei began in Shenzhen in 1987. At first it sold phone switches made by other companies.",
       "asOf": null,
       "sources": ["huawei-milestones", "huawei-edu", "huawei-ebsco", "huawei-ieee"],
-      "reviewerNote": "The product was the private branch exchange (PBX), which connects phone calls inside a building."
+      "reviewerNote": "The product was the private branch exchange (PBX), which connects phone calls inside a building. Reworded in December 2026: Two sources tell the Hong Kong part differently."
     },
     {
       "id": "campus",
-      "text": "One Huawei campus has 12 areas, each designed to look like a different European town. A tram links them.",
+      "text": "One Huawei campus in China has 12 areas, each designed to look like a different European town.",
       "asOf": null,
       "sources": ["huawei-ox-horn", "huawei-rappler", "huawei-kr-asia"],
-      "reviewerNote": "The Ox Horn campus in Dongguan. Lists of the 12 places differ between sources."
+      "reviewerNote": "The Ox Horn campus in Dongguan. Lists of the 12 places differ between sources. Reworded in December 2026: Only one page mentions the train."
     },
     {
       "id": "everest",

@@ -19,10 +19,10 @@
     },
     {
       "id": "football",
-      "text": "The Dutch football club PSV began in 1913 as a sports club for Philips workers. Outsiders could not join until 1928.",
+      "text": "The Dutch football club PSV began in 1913 as a sports club for Philips workers.",
       "asOf": null,
       "sources": ["philips-psv", "philips-museum-psv", "philips-philips", "philips-philips-2"],
-      "reviewerNote": "PSV stands for Philips Sport Vereniging, Philips Sports Association."
+      "reviewerNote": "PSV stands for Philips Sport Vereniging, Philips Sports Association. Reworded in December 2026: Philips confirms 1913. No page confirms 1928."
     },
     {
       "id": "xray",

@@ -12,10 +12,10 @@
   "facts": [
     {
       "id": "slicers",
-      "text": "Before computers, the company that became IBM sold scales, time clocks and even cheese slicers.",
+      "text": "Before computers, the company that became IBM sold scales, time clocks and even meat slicers.",
       "asOf": null,
       "sources": ["ibm-origins", "ibm-ieee", "ibm-fortune", "ibm-thenextweb"],
-      "reviewerNote": "It was formed in 1911 as the Computing-Tabulating-Recording Company and renamed IBM in 1924."
+      "reviewerNote": "It was formed in 1911 as the Computing-Tabulating-Recording Company and renamed IBM in 1924. Reworded in December 2026: Two sources say meat slicers. One says cheese slicers."
     },
     {
       "id": "film",

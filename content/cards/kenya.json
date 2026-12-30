@@ -12,10 +12,10 @@
   "facts": [
     {
       "id": "geothermal",
-      "text": "Hot rocks under the ground help to light Kenya. In 2024, they gave over 40% of the electricity it produced.",
+      "text": "Hot rocks under the ground help to light Kenya. They give the country about 40% of its electricity.",
       "asOf": "2024",
       "sources": ["kenya-zawya", "kenya-planete", "kenya-nature", "kenya-qz", "kenya-aljazeera"],
-      "reviewerNote": "Zawya, from the official 2025 Economic Survey: 44.2% of local production. Planète Énergies: 46%. A Nation article, from the regulator: 39.8%, perhaps counting imports. Check the survey."
+      "reviewerNote": "Zawya, from the official 2025 Economic Survey: 44.2% of local production. Planète Énergies: 46%. A Nation article, from the regulator: 39.8%, perhaps counting imports. Check the survey. Reworded in December 2026: The figure for 2024 is disputed: 39.8% or 44.2%."
     },
     {
       "id": "turkana-boy",
@@ -34,7 +34,7 @@
   ],
   "question": {
     "factId": "geothermal",
-    "text": "What gave Kenya over 40% of its electricity in 2024?",
+    "text": "What gives Kenya about 40% of its electricity?",
     "correct": "Heat from under the ground",
     "wrong": ["Waves from the ocean", "Coal from deep mines"]
   },

@@ -19,7 +19,7 @@
     },
     {
       "id": "numbers",
-      "text": "Armenian letters could also be numbers. People added the values of the letters to write a number or a year.",
+      "text": "Armenian letters could also be numbers. Today, people usually write numbers with normal digits.",
       "asOf": null,
       "sources": [
         "armenian-alphabet-unesco",
@@ -27,7 +27,7 @@
         "armenian-alphabet-github",
         "hebrew-alphabet-w3"
       ],
-      "reviewerNote": "The UNESCO page says letters were used as numbers. The Princeton-hosted library guide shows how years were written. Today Armenians use the usual digits."
+      "reviewerNote": "The UNESCO page says letters were used as numbers. The Princeton-hosted library guide shows how years were written. Today Armenians use the usual digits. Reworded in December 2026: Adding the letters to write years has no good source."
     },
     {
       "id": "monument",

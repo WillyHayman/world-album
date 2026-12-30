@@ -31,14 +31,14 @@
     },
     {
       "id": "users",
-      "text": "More people use it than any other script. Estimates range from about 3 billion to 4.9 billion.",
-      "asOf": "2024",
+      "text": "More people use it than any other script. One estimate is more than 4.9 billion.",
+      "asOf": "2025-12",
       "sources": [
         "latin-alphabet-geographical",
         "latin-alphabet-britannica",
         "latin-alphabet-worldstandards"
       ],
-      "reviewerNote": "Superlative by number of users. Geographical says over 4.9 billion, Britannica nearly 70 percent of people, WorldStandards about 3 billion (updated December 2024). Check the date of the Geographical article."
+      "reviewerNote": "Reworded in December 2026: No page I opened gives the 3 billion."
     }
   ],
   "question": {

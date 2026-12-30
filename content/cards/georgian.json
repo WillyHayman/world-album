@@ -19,10 +19,10 @@
     },
     {
       "id": "twenties",
-      "text": "Georgian counts in twenties. Forty is \"two twenties\", and sixty is \"three twenties\".",
+      "text": "Georgian counts in twenties for numbers up to 99. Forty is \"two twenties\".",
       "asOf": null,
       "sources": ["georgian-mpi", "georgian-wals", "georgian-numbers", "georgian-ling-app"],
-      "reviewerNote": "True for numbers up to 99. Larger numbers use hundreds, so linguists call the system mixed. Forty is ormotsi and sixty is samotsi. Confirm these with a Georgian speaker."
+      "reviewerNote": "True for numbers up to 99. Larger numbers use hundreds, so linguists call the system mixed. Forty is ormotsi and sixty is samotsi. Confirm these with a Georgian speaker. Reworded in December 2026: Sixty is not spelled out on any page I opened."
     },
     {
       "id": "consonants",

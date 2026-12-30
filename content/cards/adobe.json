@@ -26,10 +26,10 @@
     },
     {
       "id": "photoshop",
-      "text": "Photoshop grew from Display, a program that student Thomas Knoll began in 1987 and built with his brother.",
+      "text": "Photoshop was not born at Adobe. Two brothers, Thomas and John Knoll, first created it in 1987.",
       "asOf": null,
       "sources": ["adobe-umich", "adobe-chm-knoll", "adobe-computerhistory", "adobe-ilm"],
-      "reviewerNote": "Adobe licensed it later and released Photoshop 1.0 in February 1990. Check that both pages use the name Display."
+      "reviewerNote": "Reworded in December 2026: The year and the brothers are confirmed twice. The name Display is not."
     }
   ],
   "question": {

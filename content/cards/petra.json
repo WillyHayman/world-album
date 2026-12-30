@@ -12,7 +12,7 @@
   "facts": [
     {
       "id": "urn",
-      "text": "The stone urn on the Treasury has bullet marks. People shot at it, hoping to find treasure inside.",
+      "text": "People once shot at the stone urn on the Treasury, hoping to find treasure inside.",
       "asOf": null,
       "sources": [
         "petra-visit-treasury",
@@ -21,7 +21,7 @@
         "petra-mymodernmet",
         "petra-smithsonianmag"
       ],
-      "reviewerNote": "The date of the shooting is unclear: some sources say the 1800s, others the early 1900s. The building was probably a tomb."
+      "reviewerNote": "The date of the shooting is unclear: some sources say the 1800s, others the early 1900s. The building was probably a tomb. Reworded in December 2026: The shooting is well supported. The marks are on only one page."
     },
     {
       "id": "pool",

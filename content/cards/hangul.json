@@ -19,10 +19,10 @@
     },
     {
       "id": "shapes",
-      "text": "Its five basic consonants are drawn from the shapes the mouth makes when saying them.",
+      "text": "Its consonant letters are often said to show the shape of the mouth when you say them.",
       "asOf": null,
       "sources": ["hangeul-museum", "hangul-nih", "hangul-ling-app"],
-      "reviewerNote": "Precisely: the shapes of the speech organs."
+      "reviewerNote": "Precisely: the shapes of the speech organs. Reworded in December 2026: One expert disagrees with this well-known story, so \"often said\" is more honest."
     },
     {
       "id": "day",
@@ -41,9 +41,9 @@
   ],
   "question": {
     "factId": "shapes",
-    "text": "What are Hangul's basic consonants modelled on?",
-    "correct": "Shapes made by the mouth",
-    "wrong": ["Animals", "Chinese numbers"]
+    "text": "What are Hangul's consonants often said to show?",
+    "correct": "The shape of the mouth",
+    "wrong": ["The shapes of animals", "The shapes of houses"]
   },
   "connections": [
     {

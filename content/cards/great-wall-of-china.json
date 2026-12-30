@@ -31,7 +31,7 @@
     },
     {
       "id": "signals",
-      "text": "Guards sent warnings from tower to tower. They used smoke in the daytime and fire at night.",
+      "text": "Soldiers on the towers sent signals. They used smoke in the daytime and fire at night.",
       "asOf": null,
       "sources": [
         "great-wall-of-china-tcg",
@@ -40,12 +40,12 @@
         "great-wall-of-china-people",
         "great-wall-of-china-nationalgeographic"
       ],
-      "reviewerNote": "Both sources are travel companies. A museum or UNESCO page would be stronger."
+      "reviewerNote": "Both sources are travel companies. A museum or UNESCO page would be stronger. Reworded in December 2026: Smoke and fire are confirmed. \"From tower to tower\" is on only one page."
     }
   ],
   "question": {
     "factId": "signals",
-    "text": "How did guards on the wall send warnings at night?",
+    "text": "How did soldiers on the wall send signals at night?",
     "correct": "With fire",
     "wrong": ["With kites", "With mirrors"]
   },

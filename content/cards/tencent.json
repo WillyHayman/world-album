@@ -12,10 +12,10 @@
   "facts": [
     {
       "id": "penguin",
-      "text": "Its mascot is a penguin. The bird was first the logo of QQ, a chat app that Tencent launched in 1999.",
+      "text": "Tencent launched the chat app QQ in 1999. Its logo is a penguin, which became famous all over China.",
       "asOf": null,
       "sources": ["tencent-penguin", "tencent-chinadaily", "tencent-scmp", "tencent-kr-asia"],
-      "reviewerNote": "From Tencent's own post on X. Accounts of the first logo differ: some say a pager or a pigeon came before the penguin."
+      "reviewerNote": "From Tencent's own post on X. Accounts of the first logo differ: some say a pager or a pigeon came before the penguin. Reworded in December 2026: No page says that the penguin was first the logo of QQ and then the company mascot."
     },
     {
       "id": "envelopes",
@@ -26,7 +26,7 @@
     },
     {
       "id": "bridges",
-      "text": "Its headquarters in Shenzhen has two towers joined by three bridges. Inside one bridge are a running track and a basketball court.",
+      "text": "Its headquarters in Shenzhen has two towers joined high in the air. Workers can do sport there, far above the ground.",
       "asOf": null,
       "sources": [
         "tencent-hq-dezeen",
@@ -35,7 +35,7 @@
         "tencent-skyscrapercenter",
         "tencent-fortune"
       ],
-      "reviewerNote": "One source says the track continues through both towers. Tencent is building a newer campus, so check that this is still its headquarters."
+      "reviewerNote": "One source says the track continues through both towers. Tencent is building a newer campus, so check that this is still its headquarters. Reworded in December 2026: The basketball court and the three bridges are not confirmed."
     }
   ],
   "question": {

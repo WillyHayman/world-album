@@ -12,10 +12,10 @@
   "facts": [
     {
       "id": "rice",
-      "text": "Before Sony, co-founder Masaru Ibuka built an electric rice cooker. It failed because the rice cooked unevenly.",
+      "text": "Before it was called Sony, the company tried to make an electric rice cooker. It was a failure.",
       "asOf": null,
       "sources": ["sony-chapter1", "sony-atlasobscura", "sony-ebsco", "sony-ieee"],
-      "reviewerNote": "Sony's history calls it a failed prototype and dates it 1945, before the company was formed in 1946. Reports that some were sold conflict."
+      "reviewerNote": "Sony's history calls it a failed prototype and dates it 1945, before the company was formed in 1946. Reports that some were sold conflict. Reworded in December 2026: Only one page says why it failed."
     },
     {
       "id": "name",
@@ -34,7 +34,7 @@
   ],
   "question": {
     "factId": "rice",
-    "text": "Which failed machine did Sony's co-founder build before the company began?",
+    "text": "Which failed machine did the company make before it was called Sony?",
     "correct": "A rice cooker",
     "wrong": ["A sewing machine", "A coffee grinder"]
   },

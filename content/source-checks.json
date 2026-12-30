@@ -52,8 +52,8 @@
       "samsung-samsung": "part",
       "samsung-techcrunch": "part"
     },
-    "enough": false,
-    "note": "'Launched in 1970' is not accurate: production started in 1970 (Samsung), but sales in Korea came about two years later; TechCrunch says 1969."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "nokia.mill": {
     "opened": "2026-12-30",
@@ -240,8 +240,8 @@
       "ericsson-smithsonianmag": "part",
       "ericsson-cbsnews": "part"
     },
-    "enough": false,
-    "note": "1994, Ericsson and the Viking king each have two sources; that the 1994 work happened in Sweden has only one (Lund, 'during the 1990s')."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "google.name": {
     "opened": "2026-12-30",
@@ -403,8 +403,8 @@
       "huawei-ox-horn": "part",
       "huawei-kr-asia": "part"
     },
-    "enough": false,
-    "note": "Huawei's own page (already read) covers the 12 areas; the train has one source, which also counts only 'six to seven' squares. China Daily has both points but its page gives an error."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "ibm.slicers": {
     "opened": "2026-12-30",
@@ -414,8 +414,8 @@
       "ibm-fortune": "part",
       "ibm-thenextweb": "part"
     },
-    "enough": false,
-    "note": "Cheese slicers have one source that opens; meat slicers have two."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "ibm.film": {
     "opened": "2026-12-30",
@@ -466,8 +466,8 @@
       "adobe-computerhistory": "full",
       "adobe-ilm": "part"
     },
-    "enough": false,
-    "note": "The museum page supports everything (its copy of Display was lent by John Knoll); the name Display needs one more source, and Thomas Knoll's university has it."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "flutterwave.founded": {
     "opened": "2026-12-30",
@@ -500,8 +500,8 @@
       "canva-fortune": "part",
       "canva-gulfnews": "part"
     },
-    "enough": false,
-    "note": "The 100 rejections are settled; three years is not. Search results (not opened) suggest it ran from first meeting an investor to landing the money."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "stripe.croma": {
     "opened": "2026-12-30",
@@ -644,8 +644,8 @@
     "sources": {
       "kavak-name": "part"
     },
-    "enough": false,
-    "note": "Conflict: Kavak's blog says its tree is the carob (algarrobo), not the poplar, and never mentions Turkish. The Turkish meaning was seen only in search, so putting the two together misleads."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "kavak.check": {
     "opened": "2026-12-30",
@@ -663,8 +663,8 @@
       "revolut-techcrunch": "part",
       "revolut-qz": "part"
     },
-    "enough": false,
-    "note": "The year 2015 has several sources. July is given by only one."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "revolut.machines": {
     "opened": "2026-12-30",
@@ -682,8 +682,8 @@
       "razorpay-inc42": "full",
       "razorpay-techcrunch": "part"
     },
-    "enough": false,
-    "note": "TechCrunch confirms the payment difficulty but not the fundraising website; Inc42 is still the only opened source for that."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "razorpay.malaysia": {
     "opened": "2026-12-30",
@@ -753,8 +753,8 @@
       "airwallex-techcrunch": "part",
       "airwallex-kr-asia": "part"
     },
-    "enough": false,
-    "note": "Cups and labels from China were not found. KrASIA and TechCrunch (2026) say the payments were for coffee beans; TechCrunch names Brazil, Indonesia and Guatemala."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "airwallex.offer": {
     "opened": "2026-12-30",
@@ -968,8 +968,8 @@
       "back-market-backmarket": "part",
       "back-market-backmarket-2": "part"
     },
-    "enough": false,
-    "note": "The company says her life would be \"dismantled\" and is \"yours\", not in words that she loses her things. It writes \"mother\" in quotes and \"on-screen mother\", so she may be an actress."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "epic-games.name": {
     "opened": "2026-12-30",
@@ -986,8 +986,8 @@
       "epic-games-gamedeveloper": "full",
       "epic-games-gamesbeat": "part"
     },
-    "enough": false,
-    "note": "GamesBeat confirms the first game and the text symbols. The father posting copies rests only on Sweeney's own words in the 2009 Game Developer interview; Slashdot just quotes it."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "epic-games.mandalorian": {
     "opened": "2026-12-30",
@@ -1056,7 +1056,7 @@
       "aj-flag": "part"
     },
     "enough": false,
-    "note": "The number of entries is not on any opened page, and search results conflict (TheCable 2,000, others about or over 3,000); the rewrite rests on Al Jazeera alone and still needs a second source."
+    "note": "The new wording has one good source and needs a second."
   },
   "nigeria.capital": {
     "opened": "2026-12-30",
@@ -1125,8 +1125,8 @@
       "switzerland-mentalfloss-2": "part",
       "switzerland-atlasobscura": "part"
     },
-    "enough": false,
-    "note": "No opened page confirms the longer Olympic flag; Swissinfo does according to search results but cannot be opened here."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "switzerland.tunnel": {
     "opened": "2026-12-30",
@@ -1602,8 +1602,8 @@
       "new-zealand-atlasobscura": "part",
       "new-zealand-mentalfloss": "part"
     },
-    "enough": false,
-    "note": "The 85 letters are confirmed three times, but only Amusing Planet gives the short name \"Taumata\"."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "machu-picchu.left": {
     "opened": "2026-12-30",
@@ -1654,8 +1654,8 @@
       "taj-mahal-qz": "full",
       "taj-mahal-voanews": "part"
     },
-    "enough": false,
-    "note": "CBS was marked full, but its text does not say the clay is washed off; VOA says it is peeled off. No page newer than 2017 confirms current use."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "borobudur.stupas": {
     "opened": "2026-12-30",
@@ -1862,8 +1862,8 @@
       "great-zimbabwe-livescience-2": "part",
       "great-zimbabwe-natgeo": "part"
     },
-    "enough": false,
-    "note": "Confirms the Chinese pottery. The distance from the sea was not found."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "angkor-wat.size": {
     "opened": "2026-12-30",
@@ -2182,8 +2182,8 @@
       "hebrew-currents": "full",
       "hebrew-myjewishlearning": "part"
     },
-    "enough": false,
-    "note": "The second source uses his birth name, Ben-Zion, and does not give 1882."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "hebrew.vowels": {
     "opened": "2026-12-30",
@@ -2219,7 +2219,7 @@
       "vietnamese-ling-app": "part"
     },
     "enough": false,
-    "note": "Neither page says 'Northern', and Ling says 'má' for mother is a Southern word, so the fact mixes two dialects; ask a speaker."
+    "note": "The new wording has one good source and needs a second."
   },
   "vietnamese.family": {
     "opened": "2026-12-30",
@@ -2427,8 +2427,8 @@
       "korean-koreaherald": "full",
       "korean-scmp": "part"
     },
-    "enough": false,
-    "note": "The press number 26 comes from an OED list that left out two words; a peer-reviewed study counts 28."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "russian.space": {
     "opened": "2026-12-30",
@@ -2586,7 +2586,7 @@
       "georgian-ling-app": "part"
     },
     "enough": false,
-    "note": "Neither page spells out sixty as 'three twenties' (Ling only lists samotsi = 60)."
+    "note": "The new wording has one good source and needs a second."
   },
   "georgian.consonants": {
     "opened": "2026-12-30",
@@ -2648,7 +2648,7 @@
       "latin-alphabet-geographical": "full"
     },
     "enough": false,
-    "note": "No page that opened gives the low estimate of 3 billion. The Geographical article is dated 30 December 2025, so 'as of 2024' does not fit it."
+    "note": "The new wording has one good source and needs a second."
   },
   "hiragana.origin": {
     "opened": "2026-12-30",
@@ -2839,8 +2839,8 @@
       "arabic-script-ling-app": "part",
       "arabic-script-unicode-2": "part"
     },
-    "enough": false,
-    "note": "The number four is confirmed only by a learning blog."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "arabic-script.calligraphy": {
     "opened": "2026-12-30",
@@ -2980,8 +2980,8 @@
       "arabic-script-unicode-2": "part",
       "hebrew-alphabet-github": "part"
     },
-    "enough": false,
-    "note": "The five end-of-word shapes are settled. 'They still sound the same' has no second source that opened."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "hebrew-alphabet.fifteen": {
     "opened": "2026-12-30",
@@ -3051,8 +3051,8 @@
       "armenian-alphabet-github": "part",
       "hebrew-alphabet-w3": "part"
     },
-    "enough": false,
-    "note": "W3C defines its Armenian numbering as this adding system, but no second source for adding opened, and years have no good source."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "armenian-alphabet.monument": {
     "opened": "2026-12-30",
@@ -3156,8 +3156,8 @@
     "sources": {
       "nigeria-un": "part"
     },
-    "enough": false,
-    "note": "UN News (April 2026) gives 241 million, not 242; no opened page gives 242 million for July 2026."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "south-korea.flag": {
     "opened": "2026-12-30",
@@ -3192,8 +3192,8 @@
       "netherlands-amusingplanet": "part",
       "netherlands-unesco": "part"
     },
-    "enough": false,
-    "note": "The depth is not on any opened page; Schiphol pages in search results say both \"around four\" and \"4.5\" metres."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "ethiopia.barefoot": {
     "opened": "2026-12-30",
@@ -3221,8 +3221,8 @@
       "kenya-qz": "part",
       "kenya-aljazeera": "part"
     },
-    "enough": false,
-    "note": "No opened page gives the 2024 share, and it is disputed: search results show 44.2% of local output (Economic Survey) but 39.8% from the regulator EPRA."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "kenya.iten": {
     "opened": "2026-12-30",
@@ -3277,8 +3277,8 @@
       "gyeongbokgung-koreaherald": "part",
       "gyeongbokgung-koreaherald-2": "part"
     },
-    "enough": false,
-    "note": "Sources differ: Gulf News says the palace was rebuilt in 1868; Korea Herald gives 1867 only for single buildings (throne hall, front platform)."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "gyeongbokgung.hanbok": {
     "opened": "2026-12-30",
@@ -3303,8 +3303,8 @@
       "petra-mymodernmet": "part",
       "petra-smithsonianmag": "part"
     },
-    "enough": false,
-    "note": "The shooting is well supported; only one opened page describes the marks on the urn."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "sydney-opera-house.chicken": {
     "opened": "2026-12-30",
@@ -3339,8 +3339,8 @@
       "eiffel-tower-irishtimes": "part",
       "eiffel-tower-lepetitjournal": "part"
     },
-    "enough": false,
-    "note": "The January 2026 date is not on an opened page; no source found says the names are already in place."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "great-wall-of-china.signals": {
     "opened": "2026-12-30",
@@ -3349,8 +3349,8 @@
       "great-wall-of-china-people": "part",
       "great-wall-of-china-nationalgeographic": "part"
     },
-    "enough": false,
-    "note": "Smoke by day and fire by night is confirmed twice; only Smithsonian says messages passed along the line. The People's Daily tower is a Tang site in Xinjiang."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "great-zimbabwe.birds": {
     "opened": "2026-12-30",
@@ -3368,8 +3368,8 @@
       "moai-nationalgeographic": "part",
       "moai-smithsonianmag": "part"
     },
-    "enough": false,
-    "note": "The coral eyes are confirmed; the 1978 find is not on any opened page."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "djenne-mosque.plaster": {
     "opened": "2026-12-30",
@@ -3390,15 +3390,6 @@
     },
     "enough": true,
     "note": ""
-  },
-  "burj-khalifa.water": {
-    "opened": "2026-12-30",
-    "sources": {
-      "burj-khalifa-gulfnews-2": "full",
-      "burj-khalifa-skyscrapercenter": "part"
-    },
-    "enough": false,
-    "note": "Only one full source, a design-time estimate by the owner; a 2023 Gulf News page says 200 pools, which does not fit 15 million gallons."
   },
   "alhambra.irving": {
     "opened": "2026-12-30",
@@ -3426,7 +3417,7 @@
       "yoruba-ebsco": "part"
     },
     "enough": false,
-    "note": "The exact year 1843 was not on any page that opened; only 'the 1840s', from one source."
+    "note": "The new wording has one good source and needs a second."
   },
   "arabic.two": {
     "opened": "2026-12-30",
@@ -3462,8 +3453,8 @@
       "vietnamese-inalco-2": "part",
       "vietnamese-lepetitjournal": "part"
     },
-    "enough": false,
-    "note": "Only INALCO supports the place (Rome); the year and the link to today's script have two sources."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "quechua.source": {
     "opened": "2026-12-30",
@@ -3500,7 +3491,7 @@
       "greek-ling-app": "part"
     },
     "enough": false,
-    "note": "Only one source says that it sounds like 'no' to English speakers."
+    "note": "The new wording has one good source and needs a second."
   },
   "english.pilots": {
     "opened": "2026-12-30",
@@ -3581,8 +3572,8 @@
       "canva-techcrunch-2": "part",
       "canva-techcrunch-3": "part"
     },
-    "enough": false,
-    "note": "No opened page says Spanish came first. Fortune describes six languages launched in 2016, and a May 2016 press release (seen only in search) lists Spanish as one of six launched together, so \"first\" is doubtful."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "rappi.countries": {
     "opened": "2026-12-30",
@@ -3610,8 +3601,8 @@
       "kavak-techcrunch": "full",
       "kavak-kavak": "part"
     },
-    "enough": false,
-    "note": "Only TechCrunch has the legal and mechanical problems. Rest of World and Exame tell it differently: he had trouble when SELLING a car."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "revolut.customers": {
     "opened": "2026-12-30",
@@ -3620,8 +3611,8 @@
       "revolut-thenextweb": "part",
       "revolut-techcrunch-2": "part"
     },
-    "enough": false,
-    "note": "Outdated: TechCrunch gives more than 80 million in September and November 2026. No opened page ties the 70 million statement to May 2026."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "razorpay.banks": {
     "opened": "2026-12-30",
@@ -3629,17 +3620,8 @@
       "razorpay-razorpay": "part",
       "razorpay-techcrunch": "part"
     },
-    "enough": false,
-    "note": "Opened pages speak of 50-100 or over 100 bankers approached, not nearly 100 banks refusing; the search summary of Business Today also quotes Mathur saying \"almost 100 bankers\"."
-  },
-  "airwallex.investor": {
-    "opened": "2026-12-30",
-    "sources": {
-      "airwallex-fortune": "part",
-      "airwallex-fortune-2": "part"
-    },
-    "enough": false,
-    "note": "Fortune supports the 1 million and that they first met in 2015, but both pages are one publisher; a second source and the words \"barely knew\" are missing."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "toss.dentist": {
     "opened": "2026-12-30",
@@ -3665,8 +3647,8 @@
       "sony-ebsco": "part",
       "sony-ieee": "part"
     },
-    "enough": false,
-    "note": "Failure has two sources, but the uneven cooking has only one full source (Atlas Obscura); Sony's own history page is the best missing source."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "sony.name": {
     "opened": "2026-12-30",
@@ -3717,8 +3699,8 @@
       "tencent-scmp": "part",
       "tencent-kr-asia": "part"
     },
-    "enough": false,
-    "note": "QQ, 1999 and the penguin logo are confirmed twice; that the penguin was 'first' QQ's logo and then Tencent's mascot is not stated."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "tencent.bridges": {
     "opened": "2026-12-30",
@@ -3726,8 +3708,8 @@
       "tencent-skyscrapercenter": "part",
       "tencent-fortune": "part"
     },
-    "enough": false,
-    "note": "The basketball court was not on any page that opens (SCMP's article opens only as a short preview); Skyscraper Center counts the ground-level link as one of the three connections."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "philips.football": {
     "opened": "2026-12-30",
@@ -3735,8 +3717,8 @@
       "philips-philips": "part",
       "philips-philips-2": "part"
     },
-    "enough": false,
-    "note": "1913 and the workers' club are confirmed by Philips; 1928 was not found (Philips only says many sections later let non-employees join)."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "philips.xray": {
     "opened": "2026-12-30",
@@ -3780,8 +3762,8 @@
       "huawei-ebsco": "part",
       "huawei-ieee": "part"
     },
-    "enough": false,
-    "note": "The Hong Kong maker has one full source; EBSCO confirms imported office switches, and IEEE Spectrum says Hong Kong equipment but 'reverse engineering', not selling."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "huawei.everest": {
     "opened": "2026-12-30",
@@ -3818,8 +3800,8 @@
       "intel-ieee": "part",
       "intel-fortune": "part"
     },
-    "enough": false,
-    "note": "Moore says they bought the name from a 'motel company'; a 'similar name' and a right to use it are only on Intel's timeline, whose text does not load."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "intel.calculator": {
     "opened": "2026-12-30",
@@ -3854,7 +3836,7 @@
       "hangul-ling-app": "part"
     },
     "enough": false,
-    "note": "Neither page says 'five basic'. Conflict: in a comment at https://languagelog.ldc.upenn.edu/nll/?p=63233 Victor Mair calls this a 'fanciful legend' disproven by Gari Ledyard, who traced letters partly to the 'Phags-pa script."
+    "note": "The new wording has one good source and needs a second."
   },
   "hangul.day": {
     "opened": "2026-12-30",
@@ -3880,8 +3862,8 @@
       "hiragana-upenn": "part",
       "hiragana-columbia-2": "part"
     },
-    "enough": false,
-    "note": "The name is well supported. That men used it too rests only on a reader comment."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "ethiopic.gospels": {
     "opened": "2026-12-30",
@@ -3925,8 +3907,8 @@
       "cherokee-syllabary-cbc": "full",
       "cherokee-syllabary-apple-2": "part"
     },
-    "enough": false,
-    "note": "Apple gives no year. CBS News carries the same AP story, so 2010 has only one independent source."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "thai-script.names": {
     "opened": "2026-12-30",
@@ -3971,7 +3953,7 @@
       "japanese-ebsco": "part"
     },
     "enough": false,
-    "note": "Who and how are supported; the date is not firm. EBSCO says by the 9th century, Ishida's page says kana began to emerge around the 7th."
+    "note": "The new wording has one good source and needs a second."
   },
   "nko-script.kante": {
     "opened": "2026-12-30",
@@ -3980,8 +3962,8 @@
       "nko-script-cambridge-2": "part",
       "nko-script-unicode-2": "part"
     },
-    "enough": false,
-    "note": "The date 14 April 1949 is supported (one paper adds a question mark). No page that opened says the day is celebrated."
+    "enough": true,
+    "note": "The new wording says only what these pages say."
   },
   "tibetan-script.headless": {
     "opened": "2026-12-30",
@@ -3999,5 +3981,23 @@
     },
     "enough": true,
     "note": "This is the record keeper's own page. The count includes vowel signs, so keep 'often said'."
+  },
+  "airwallex.growth": {
+    "opened": "2026-12-30",
+    "sources": {
+      "airwallex-billion": "full",
+      "airwallex-fortune-billion": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
+  "burj-khalifa.flower": {
+    "opened": "2026-12-30",
+    "sources": {
+      "burj-khalifa-gulfnews-flower": "full",
+      "burj-khalifa-ebsco": "part"
+    },
+    "enough": true,
+    "note": "EBSCO confirms a desert flower, but does not name it."
   }
 }

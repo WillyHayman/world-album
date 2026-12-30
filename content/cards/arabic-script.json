@@ -19,7 +19,7 @@
     },
     {
       "id": "persian",
-      "text": "To write Persian, people added four letters to the Arabic alphabet, for sounds such as \"p\" and \"ch\".",
+      "text": "To write Persian, people added new letters to the Arabic alphabet, for sounds such as \"p\" and \"ch\".",
       "asOf": null,
       "sources": [
         "arabic-script-msu",
@@ -28,7 +28,7 @@
         "arabic-script-ling-app",
         "arabic-script-unicode-2"
       ],
-      "reviewerNote": "The four stand for p, ch, zh and g. A fifth letter was used in the past."
+      "reviewerNote": "The four stand for p, ch, zh and g. A fifth letter was used in the past. Reworded in December 2026: The number four is on only one weak page."
     },
     {
       "id": "calligraphy",

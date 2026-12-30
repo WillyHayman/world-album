@@ -12,21 +12,21 @@
   "facts": [
     {
       "id": "yearbooks",
-      "text": "Before Canva, two of its founders made an online tool for designing school yearbooks. It launched in 2007.",
+      "text": "Before Canva, two of its founders made an online tool for designing school yearbooks.",
       "asOf": null,
       "sources": ["canva-vivatech", "canva-techcrunch", "canva-gulfnews", "canva-exame"],
-      "reviewerNote": "The tool was Fusion Books, by Melanie Perkins and Cliff Obrecht. Fortune gives 2011 for its launch. Canva's own pages say 2007."
+      "reviewerNote": "The tool was Fusion Books, by Melanie Perkins and Cliff Obrecht. Fortune gives 2011 for its launch. Canva's own pages say 2007. Reworded in December 2026: Sources give 2007 and 2011."
     },
     {
       "id": "rejections",
-      "text": "More than 100 investors said no to co-founder Melanie Perkins. Getting the first yes took three years.",
+      "text": "More than 100 investors said no to co-founder Melanie Perkins when she was looking for money to build Canva.",
       "asOf": null,
       "sources": ["canva-inc", "canva-fortune", "canva-smartcompany", "canva-gulfnews"],
-      "reviewerNote": "Over 100 is a round figure repeated by several outlets. Still a private company in late 2026: press reports expect a listing in 2027 or later. Recheck every three months."
+      "reviewerNote": "Over 100 is a round figure repeated by several outlets. Still a private company in late 2026: press reports expect a listing in 2027 or later. Recheck every three months. Reworded in December 2026: The three years are not confirmed."
     },
     {
       "id": "languages",
-      "text": "The first language it added after English was Spanish, in 2016. It now works in more than 100 languages.",
+      "text": "In 2016, Canva began adding many languages besides English. It now works in more than 100 languages.",
       "asOf": "2026-12",
       "sources": [
         "canva-vivatech",
@@ -35,7 +35,7 @@
         "canva-techcrunch-2",
         "canva-techcrunch-3"
       ],
-      "reviewerNote": "Canva's pages differ on when it reached 100 languages, so the card gives no year for that."
+      "reviewerNote": "Canva's pages differ on when it reached 100 languages, so the card gives no year for that. Reworded in December 2026: Six languages started in 2016, so \"Spanish first\" is doubtful."
     }
   ],
   "question": {

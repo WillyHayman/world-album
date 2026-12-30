@@ -26,10 +26,10 @@
     },
     {
       "id": "coasts",
-      "text": "It is the only country in South America with beaches on both the Pacific Ocean and the Caribbean Sea.",
+      "text": "It is the only country in South America with coasts on both the Pacific Ocean and the Caribbean Sea.",
       "asOf": null,
       "sources": ["colombia-cia", "colombia-obg", "colombia-rio", "colombia-ebsco", "colombia-nih"],
-      "reviewerNote": "Sources say 'coastlines'; 'beaches' is our simpler word. Check that at least two sources say 'only'; the CIA one does."
+      "reviewerNote": "Reworded in December 2026: Sources say \"coasts\", not \"beaches\"."
     }
   ],
   "question": {
