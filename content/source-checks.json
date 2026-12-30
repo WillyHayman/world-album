@@ -2,7 +2,16 @@
   "nintendo.cards": {
     "opened": "2026-12-30",
     "sources": {
-      "nintendo-careers": "full"
+      "nintendo-careers": "full",
+      "nintendo-history": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
+  "nintendo.western": {
+    "opened": "2026-12-30",
+    "sources": {
+      "nintendo-history": "full"
     },
     "enough": true,
     "note": ""
@@ -19,10 +28,11 @@
   "samsung.trader": {
     "opened": "2026-12-30",
     "sources": {
-      "ebsco-samsung": "part"
+      "ebsco-samsung": "part",
+      "gsm-samsung": "full"
     },
     "enough": false,
-    "note": "Confirms 1938, Daegu and dried fish. Noodles were not found on this page."
+    "note": "Confirms Daegu, 1938 and dried fish. Noodles were not found."
   },
   "samsung.name": {
     "opened": "2026-12-30",
@@ -35,7 +45,8 @@
   "samsung.tv": {
     "opened": "2026-12-30",
     "sources": {
-      "samsung-heritage": "part"
+      "samsung-heritage": "part",
+      "gsm-samsung": "full"
     },
     "enough": false,
     "note": "Confirms black-and-white televisions. The year 1970 was not found."
@@ -61,6 +72,7 @@
   "nokia.moon": {
     "opened": "2026-12-30",
     "sources": {
+      "nokia-moon": "part",
       "nokia-moon-converge": "part"
     },
     "enough": false,
@@ -101,9 +113,18 @@
   "nvidia.name": {
     "opened": "2026-12-30",
     "sources": {
-      "nvidia-name-fortune": "full"
+      "nvidia-name-fortune": "full",
+      "nvidia-name-bgr": "full"
     },
-    "enough": false,
+    "enough": true,
+    "note": ""
+  },
+  "nvidia.gpu": {
+    "opened": "2026-12-30",
+    "sources": {
+      "nvidia-1999": "full"
+    },
+    "enough": true,
     "note": ""
   },
   "spotify.name": {
@@ -147,6 +168,14 @@
     "enough": true,
     "note": ""
   },
+  "logitech.billion": {
+    "opened": "2026-12-30",
+    "sources": {
+      "logitech-billion": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
   "sony.walkman": {
     "opened": "2026-12-30",
     "sources": {
@@ -164,6 +193,14 @@
     "enough": true,
     "note": ""
   },
+  "apple.board": {
+    "opened": "2026-12-30",
+    "sources": {
+      "apple-chm": "full"
+    },
+    "enough": false,
+    "note": ""
+  },
   "apple.ipod": {
     "opened": "2026-12-30",
     "sources": {
@@ -179,6 +216,22 @@
     },
     "enough": false,
     "note": "Confirms 1987 and making chips for other companies. Not selling its own chips was not found word for word."
+  },
+  "ericsson.bluetooth": {
+    "opened": "2026-12-30",
+    "sources": {
+      "ericsson-bluetooth-sig": "part"
+    },
+    "enough": false,
+    "note": "Confirms the king's name. The year 1994 and Sweden were not found."
+  },
+  "google.name": {
+    "opened": "2026-12-30",
+    "sources": {
+      "google-stanford-name": "part"
+    },
+    "enough": false,
+    "note": "Confirms googol. The 100 zeros were not found on this page."
   },
   "google.bricks": {
     "opened": "2026-12-30",
@@ -199,9 +252,18 @@
   "tencent.envelopes": {
     "opened": "2026-12-30",
     "sources": {
+      "tencent-red-scmp": "full",
       "tencent-red-tnw": "full"
     },
-    "enough": false,
+    "enough": true,
+    "note": ""
+  },
+  "philips.cassette": {
+    "opened": "2026-12-30",
+    "sources": {
+      "philips-museum-sound": "full"
+    },
+    "enough": true,
     "note": ""
   },
   "amazon.book": {
@@ -233,10 +295,11 @@
   "lenovo.start": {
     "opened": "2026-12-30",
     "sources": {
+      "lenovo-history": "full",
       "lenovo-ebsco": "part"
     },
-    "enough": false,
-    "note": "Gives 1984 and 25,000 dollars, but describes the eleven founders as all engineers."
+    "enough": true,
+    "note": "Lenovo says 1 entrepreneur, 10 engineers and 25,000 dollars. Another source counts eleven engineers."
   },
   "lenovo.name": {
     "opened": "2026-12-30",
@@ -249,9 +312,18 @@
   "lenovo.bento": {
     "opened": "2026-12-30",
     "sources": {
-      "lenovo-bento-fortune": "full"
+      "lenovo-bento-fortune": "full",
+      "lenovo-ibm": "part"
     },
     "enough": false,
+    "note": ""
+  },
+  "microsoft.start": {
+    "opened": "2026-12-30",
+    "sources": {
+      "microsoft-1975": "full"
+    },
+    "enough": true,
     "note": ""
   },
   "microsoft.hill": {
@@ -328,6 +400,14 @@
     "enough": true,
     "note": ""
   },
+  "netflix.disc": {
+    "opened": "2026-12-30",
+    "sources": {
+      "netflix-25": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
   "adobe.creek": {
     "opened": "2026-12-30",
     "sources": {
@@ -353,12 +433,29 @@
     "enough": false,
     "note": "Confirms the brothers and 1987. The name Display was not found."
   },
+  "flutterwave.founded": {
+    "opened": "2026-12-30",
+    "sources": {
+      "prn-flw": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
+  "flutterwave.name": {
+    "opened": "2026-12-30",
+    "sources": {
+      "itsg-flw": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
   "flutterwave.value": {
     "opened": "2026-12-30",
     "sources": {
-      "tc-flw": "full"
+      "tc-flw": "full",
+      "block-flw": "full"
     },
-    "enough": false,
+    "enough": true,
     "note": ""
   },
   "canva.rejections": {
@@ -372,15 +469,24 @@
   "stripe.croma": {
     "opened": "2026-12-30",
     "sources": {
-      "stripe-irishtimes-croma": "full"
+      "stripe-irishtimes-croma": "full",
+      "stripe-siliconrepublic": "full"
     },
-    "enough": false,
+    "enough": true,
     "note": ""
   },
   "stripe.volume": {
     "opened": "2026-12-30",
     "sources": {
       "stripe-letter-2025": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
+  "stripe.books": {
+    "opened": "2026-12-30",
+    "sources": {
+      "stripe-press-blog": "full"
     },
     "enough": true,
     "note": ""
@@ -409,6 +515,15 @@
     "enough": false,
     "note": ""
   },
+  "zipline.toy": {
+    "opened": "2026-12-30",
+    "sources": {
+      "zipline-sequoia": "full",
+      "zipline-ted": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
   "bolt.start": {
     "opened": "2026-12-30",
     "sources": {
@@ -435,6 +550,14 @@
     "enough": true,
     "note": ""
   },
+  "vinted.move": {
+    "opened": "2026-12-30",
+    "sources": {
+      "vinted-about": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
   "vinted.france": {
     "opened": "2026-12-30",
     "sources": {
@@ -444,12 +567,21 @@
     "enough": true,
     "note": ""
   },
+  "bytedance.apartment": {
+    "opened": "2026-12-30",
+    "sources": {
+      "bytedance-about": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
   "bytedance.ame": {
     "opened": "2026-12-30",
     "sources": {
+      "bytedance-pandaily": "full",
       "bytedance-ckgsb": "full"
     },
-    "enough": false,
+    "enough": true,
     "note": ""
   },
   "kavak.tree": {
@@ -476,6 +608,39 @@
     "enough": false,
     "note": ""
   },
+  "revolut.machines": {
+    "opened": "2026-12-30",
+    "sources": {
+      "revolut-catalan": "full"
+    },
+    "enough": false,
+    "note": ""
+  },
+  "razorpay.crowdfunding": {
+    "opened": "2026-12-30",
+    "sources": {
+      "razorpay-inc42": "full"
+    },
+    "enough": false,
+    "note": ""
+  },
+  "razorpay.malaysia": {
+    "opened": "2026-12-30",
+    "sources": {
+      "razorpay-curlec": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
+  "discord.game": {
+    "opened": "2026-12-30",
+    "sources": {
+      "discord-gamesbeat": "full",
+      "discord-spark": "part"
+    },
+    "enough": false,
+    "note": ""
+  },
   "discord.numbers": {
     "opened": "2026-12-30",
     "sources": {
@@ -495,9 +660,10 @@
   "wave.penguin": {
     "opened": "2026-12-30",
     "sources": {
+      "wave-row": "full",
       "wave-lpj": "full"
     },
-    "enough": false,
+    "enough": true,
     "note": ""
   },
   "wave.card": {
@@ -505,6 +671,14 @@
     "sources": {
       "wave-qz": "full",
       "wave-lpj": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
+  "wave.fee": {
+    "opened": "2026-12-30",
+    "sources": {
+      "wave-home": "full"
     },
     "enough": true,
     "note": ""
@@ -535,12 +709,21 @@
     "enough": true,
     "note": ""
   },
+  "mistral-ai.chat": {
+    "opened": "2026-12-30",
+    "sources": {
+      "mistral-ai-vibe": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
   "mistral-ai.free": {
     "opened": "2026-12-30",
     "sources": {
+      "mistral-ai-7b": "full",
       "mistral-ai-techcrunch": "full"
     },
-    "enough": false,
+    "enough": true,
     "note": ""
   },
   "traveloka.bird": {
@@ -552,13 +735,47 @@
     "enough": false,
     "note": ""
   },
+  "traveloka.name": {
+    "opened": "2026-12-30",
+    "sources": {
+      "traveloka-krasia": "full"
+    },
+    "enough": false,
+    "note": ""
+  },
   "traveloka.leap-day": {
     "opened": "2026-12-30",
     "sources": {
+      "traveloka-jp": "full",
       "traveloka-tirto": "full",
       "traveloka-detik": "part"
     },
-    "enough": false,
+    "enough": true,
+    "note": ""
+  },
+  "notion.kyoto": {
+    "opened": "2026-12-30",
+    "sources": {
+      "notion-sequoia": "full",
+      "notion-figma": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
+  "notion.korean": {
+    "opened": "2026-12-30",
+    "sources": {
+      "notion-korean": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
+  "notion.users": {
+    "opened": "2026-12-30",
+    "sources": {
+      "notion-users": "full"
+    },
+    "enough": true,
     "note": ""
   },
   "blablacar.name": {
@@ -590,9 +807,18 @@
   "toss.face": {
     "opened": "2026-12-30",
     "sources": {
-      "toss-kh": "full"
+      "toss-kh": "full",
+      "toss-dt": "full"
     },
-    "enough": false,
+    "enough": true,
+    "note": ""
+  },
+  "celonis.broadcaster": {
+    "opened": "2026-12-30",
+    "sources": {
+      "celonis-tum": "full"
+    },
+    "enough": true,
     "note": ""
   },
   "celonis.traces": {
@@ -608,6 +834,22 @@
     "sources": {
       "quintoandar-careers": "full",
       "quintoandar-guarantor": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
+  "quintoandar.logo": {
+    "opened": "2026-12-30",
+    "sources": {
+      "quintoandar-porto": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
+  "quintoandar.photos": {
+    "opened": "2026-12-30",
+    "sources": {
+      "quintoandar-ai": "full"
     },
     "enough": true,
     "note": ""
@@ -639,9 +881,10 @@
   "back-market.start": {
     "opened": "2026-12-30",
     "sources": {
+      "back-market-about": "full",
       "back-market-school": "part"
     },
-    "enough": false,
+    "enough": true,
     "note": "Confirms 2014 and 17 countries. Paris was not found on this page."
   },
   "back-market.usb": {
@@ -661,20 +904,64 @@
     "enough": false,
     "note": "The company says the founder staked his mother's life. That she would lose her things was not found here."
   },
+  "epic-games.name": {
+    "opened": "2026-12-30",
+    "sources": {
+      "epic-games-gamedeveloper": "full",
+      "epic-games-tedium": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
+  "epic-games.zzt": {
+    "opened": "2026-12-30",
+    "sources": {
+      "epic-games-gamedeveloper": "full"
+    },
+    "enough": false,
+    "note": ""
+  },
+  "epic-games.mandalorian": {
+    "opened": "2026-12-30",
+    "sources": {
+      "epic-games-ilm": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
+  "deepl.iceland": {
+    "opened": "2026-12-30",
+    "sources": {
+      "deepl-top500": "part"
+    },
+    "enough": false,
+    "note": "Confirms the supercomputer in Iceland and renewable energy. Water and underground heat are not named."
+  },
   "deepl.founder": {
     "opened": "2026-12-30",
     "sources": {
-      "deepl-tnw": "full"
+      "deepl-tnw": "full",
+      "deepl-pulse": "full"
     },
-    "enough": false,
+    "enough": true,
+    "note": ""
+  },
+  "deepl.languages": {
+    "opened": "2026-12-30",
+    "sources": {
+      "deepl-languages": "full",
+      "deepl-seventy": "full"
+    },
+    "enough": true,
     "note": ""
   },
   "japan.shinkansen": {
     "opened": "2026-12-30",
     "sources": {
-      "nippon-1964": "full"
+      "nippon-1964": "full",
+      "jt-shinkansen": "full"
     },
-    "enough": false,
+    "enough": true,
     "note": ""
   },
   "japan.hotel": {
@@ -705,9 +992,10 @@
   "nigeria.capital": {
     "opened": "2026-12-30",
     "sources": {
+      "blackpast-abuja": "full",
       "archivi-abuja": "full"
     },
-    "enough": false,
+    "enough": true,
     "note": ""
   },
   "nigeria.nollywood": {
@@ -739,6 +1027,38 @@
     "opened": "2026-12-30",
     "sources": {
       "finland-unesco-sauna": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
+  "finland.santa-post": {
+    "opened": "2026-12-30",
+    "sources": {
+      "finland-posti-santa": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
+  "switzerland.guinea-pigs": {
+    "opened": "2026-12-30",
+    "sources": {
+      "switzerland-blv-ordinance": "part"
+    },
+    "enough": false,
+    "note": "The law says social animals must have company. Guinea pigs were not found by name in the text."
+  },
+  "switzerland.flag": {
+    "opened": "2026-12-30",
+    "sources": {
+      "switzerland-wipo-flag": "part"
+    },
+    "enough": false,
+    "note": "Confirms the square flag. The Olympic flag was not found on this page."
+  },
+  "switzerland.tunnel": {
+    "opened": "2026-12-30",
+    "sources": {
+      "switzerland-uvek-tunnel": "full"
     },
     "enough": true,
     "note": ""
@@ -781,7 +1101,8 @@
   "indonesia.flower": {
     "opened": "2026-12-30",
     "sources": {
-      "indonesia-gwr-flower": "part"
+      "indonesia-gwr-flower": "part",
+      "indonesia-discoverwildlife-flower": "full"
     },
     "enough": false,
     "note": "Confirms the size and a foul smell. Does not say \"like rotten meat\"."
@@ -792,6 +1113,14 @@
       "netherlands-gov-bikes": "full"
     },
     "enough": true,
+    "note": ""
+  },
+  "netherlands.skating": {
+    "opened": "2026-12-30",
+    "sources": {
+      "netherlands-nltimes-skating": "full"
+    },
+    "enough": false,
     "note": ""
   },
   "peru.potatoes": {
@@ -824,10 +1153,11 @@
     "opened": "2026-12-30",
     "sources": {
       "india-unesco-roots": "part",
-      "india-smithsonian-roots": "full"
+      "india-smithsonian-roots": "full",
+      "india-natgeo-roots": "full"
     },
-    "enough": false,
-    "note": "Both pages confirm the living bridges. One shows bridges over a riverbed."
+    "enough": true,
+    "note": ""
   },
   "india.chess": {
     "opened": "2026-12-30",
@@ -857,9 +1187,10 @@
     "opened": "2026-12-30",
     "sources": {
       "ethiopia-natgeo-lucy": "part",
-      "ethiopia-history-lucy": "full"
+      "ethiopia-history-lucy": "full",
+      "ethiopia-asu-lucy": "full"
     },
-    "enough": false,
+    "enough": true,
     "note": "One page confirms the Beatles song, the other the age, place and year."
   },
   "france.time-zones": {
@@ -869,6 +1200,30 @@
     },
     "enough": true,
     "note": "The number is 13 for part of the year."
+  },
+  "france.lascaux": {
+    "opened": "2026-12-30",
+    "sources": {
+      "france-lascaux-visit": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
+  "mexico.maize": {
+    "opened": "2026-12-30",
+    "sources": {
+      "mexico-pnas": "full"
+    },
+    "enough": false,
+    "note": ""
+  },
+  "mexico.sinking": {
+    "opened": "2026-12-30",
+    "sources": {
+      "mexico-jpl": "full"
+    },
+    "enough": true,
+    "note": ""
   },
   "mexico.monarchs": {
     "opened": "2026-12-30",
@@ -939,22 +1294,40 @@
     "enough": true,
     "note": ""
   },
+  "greece.islands": {
+    "opened": "2026-12-30",
+    "sources": {
+      "greece-visitgreece": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
   "greece.mastic": {
     "opened": "2026-12-30",
     "sources": {
       "greece-unesco-mastic": "part",
-      "greece-natgeo-mastic": "full"
+      "greece-natgeo-mastic": "full",
+      "greece-gct-mastic": "full"
     },
-    "enough": false,
-    "note": "UNESCO confirms the harvest. National Geographic also confirms that the Romans chewed it."
+    "enough": true,
+    "note": ""
   },
   "kenya.turkana-boy": {
     "opened": "2026-12-30",
     "sources": {
-      "kenya-museums": "part"
+      "kenya-museums": "part",
+      "kenya-scitable": "full"
     },
     "enough": false,
     "note": "The museum says over 1.6 million years ago, not 1.5. The card's wording is corrected."
+  },
+  "brazil.snake-island": {
+    "opened": "2026-12-30",
+    "sources": {
+      "brazil-wildlife": "full"
+    },
+    "enough": false,
+    "note": ""
   },
   "brazil.coffee": {
     "opened": "2026-12-30",
@@ -1001,18 +1374,20 @@
   "cambodia.magawa": {
     "opened": "2026-12-30",
     "sources": {
+      "cambodia-pdsa": "full",
       "cambodia-cbs": "full"
     },
-    "enough": false,
+    "enough": true,
     "note": "Confirms more than 100 mines and explosives."
   },
   "cambodia.ballet": {
     "opened": "2026-12-30",
     "sources": {
+      "cambodia-mcfa": "full",
       "cambodia-ich": "part"
     },
-    "enough": false,
-    "note": "Confirms the hand gestures. Does not mention sprout, leaf, flower and fruit."
+    "enough": true,
+    "note": "The ministry names sprout, leaf, flower and fruit."
   },
   "united-states.cave": {
     "opened": "2026-12-30",
@@ -1027,17 +1402,19 @@
   "united-states.diomede": {
     "opened": "2026-12-30",
     "sources": {
-      "united-states-nasa": "part"
+      "united-states-nasa": "part",
+      "united-states-usgs": "full"
     },
-    "enough": false,
-    "note": "Confirms 3.8 km and the date line between the islands. The clock difference was not found word for word."
+    "enough": true,
+    "note": "Confirms the distance. The government page says the clocks differ by 21 hours."
   },
   "united-states.tornadoes": {
     "opened": "2026-12-30",
     "sources": {
-      "united-states-pbs": "full"
+      "united-states-pbs": "full",
+      "united-states-fp": "full"
     },
-    "enough": false,
+    "enough": true,
     "note": ""
   },
   "iceland.heating": {
@@ -1069,9 +1446,10 @@
   "jordan.bread": {
     "opened": "2026-12-30",
     "sources": {
+      "jordan-ku-bread": "full",
       "jordan-guinness-bread": "full"
     },
-    "enough": false,
+    "enough": true,
     "note": ""
   },
   "jordan.wadi-rum": {
@@ -1094,18 +1472,28 @@
   "colombia.birds": {
     "opened": "2026-12-30",
     "sources": {
-      "colombia-gwr": "full"
+      "colombia-gwr": "full",
+      "colombia-week": "full"
     },
     "enough": true,
-    "note": "Gives 1,866 species, 16.7 percent."
+    "note": "Guinness gives 1,866 species, 16.7 percent. A magazine says 1,900 and 20 percent."
   },
   "colombia.ciclovia": {
     "opened": "2026-12-30",
     "sources": {
+      "colombia-idrd": "full",
       "colombia-natgeo": "full"
     },
-    "enough": false,
-    "note": "Gives about 120 km."
+    "enough": true,
+    "note": ""
+  },
+  "new-zealand.bats": {
+    "opened": "2026-12-30",
+    "sources": {
+      "new-zealand-doc-bats": "full"
+    },
+    "enough": true,
+    "note": ""
   },
   "new-zealand.long-name": {
     "opened": "2026-12-30",
@@ -1124,6 +1512,14 @@
     "enough": true,
     "note": ""
   },
+  "machu-picchu.name": {
+    "opened": "2026-12-30",
+    "sources": {
+      "machu-picchu-uic": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
   "machu-picchu.underground": {
     "opened": "2026-12-30",
     "sources": {
@@ -1137,6 +1533,14 @@
     "opened": "2026-12-30",
     "sources": {
       "taj-mahal-unesco": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
+  "taj-mahal.letters": {
+    "opened": "2026-12-30",
+    "sources": {
+      "taj-mahal-calligraphy": "full"
     },
     "enough": true,
     "note": ""
@@ -1185,9 +1589,10 @@
   "lalibela.christmas": {
     "opened": "2026-12-30",
     "sources": {
-      "lalibela-smithsonian": "full"
+      "lalibela-smithsonian": "full",
+      "lalibela-voa": "full"
     },
-    "enough": false,
+    "enough": true,
     "note": ""
   },
   "petra.platform": {
@@ -1252,9 +1657,10 @@
   "colosseum.awning": {
     "opened": "2026-12-30",
     "sources": {
-      "colosseum-roof": "full"
+      "colosseum-roof": "full",
+      "colosseum-velarium": "full"
     },
-    "enough": false,
+    "enough": true,
     "note": ""
   },
   "great-wall-of-china.length": {
@@ -1265,20 +1671,30 @@
     "enough": false,
     "note": ""
   },
+  "great-wall-of-china.space": {
+    "opened": "2026-12-30",
+    "sources": {
+      "great-wall-of-china-nasa": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
   "chichen-itza.echo": {
     "opened": "2026-12-30",
     "sources": {
+      "chichen-itza-nature": "full",
       "chichen-itza-atlas": "full"
     },
-    "enough": false,
+    "enough": true,
     "note": ""
   },
   "chichen-itza.inside": {
     "opened": "2026-12-30",
     "sources": {
+      "chichen-itza-unam": "full",
       "chichen-itza-cbs": "full"
     },
-    "enough": false,
+    "enough": true,
     "note": ""
   },
   "chichen-itza.ball-court": {
@@ -1361,10 +1777,12 @@
   "sagrada-familia.tallest": {
     "opened": "2026-12-30",
     "sources": {
-      "sagrada-familia-natgeo": "part"
+      "sagrada-familia-natgeo": "part",
+      "sagrada-familia-domus": "full",
+      "sagrada-familia-catalannews": "full"
     },
-    "enough": false,
-    "note": "Confirms the record and February. The exact height was not found."
+    "enough": true,
+    "note": ""
   },
   "sagrada-familia.hill": {
     "opened": "2026-12-30",
@@ -1375,20 +1793,54 @@
     "enough": true,
     "note": ""
   },
+  "sagrada-familia.forest": {
+    "opened": "2026-12-30",
+    "sources": {
+      "sagrada-familia-booklet": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
+  "moai.bodies": {
+    "opened": "2026-12-30",
+    "sources": {
+      "moai-eisp": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
   "moai.walking": {
     "opened": "2026-12-30",
     "sources": {
+      "moai-binghamton": "part",
       "moai-livescience": "part"
     },
     "enough": false,
-    "note": "Confirms the walking test. This page says as few as 15 people, and 18 was not found."
+    "note": "Confirms the test with a copy. The number 18 was not found; one page says as few as 15 people."
+  },
+  "hagia-sophia.speed": {
+    "opened": "2026-12-30",
+    "sources": {
+      "hagia-sophia-asce": "full"
+    },
+    "enough": false,
+    "note": ""
+  },
+  "hagia-sophia.dome": {
+    "opened": "2026-12-30",
+    "sources": {
+      "hagia-sophia-columbia": "full"
+    },
+    "enough": false,
+    "note": ""
   },
   "hagia-sophia.runes": {
     "opened": "2026-12-30",
     "sources": {
+      "hagia-sophia-nd": "full",
       "hagia-sophia-atlas": "full"
     },
-    "enough": false,
+    "enough": true,
     "note": ""
   },
   "statue-of-liberty.skin": {
@@ -1426,6 +1878,7 @@
   "kyoto-monuments.garden": {
     "opened": "2026-12-30",
     "sources": {
+      "kyoto-monuments-ryoanji": "part",
       "kyoto-monuments-natgeo": "full"
     },
     "enough": false,
@@ -1434,9 +1887,18 @@
   "kyoto-monuments.floor": {
     "opened": "2026-12-30",
     "sources": {
+      "kyoto-monuments-nijo": "full",
       "kyoto-monuments-edo": "full"
     },
-    "enough": false,
+    "enough": true,
+    "note": ""
+  },
+  "kyoto-monuments.pavilion": {
+    "opened": "2026-12-30",
+    "sources": {
+      "kyoto-monuments-city": "full"
+    },
+    "enough": true,
     "note": ""
   },
   "acropolis.uses": {
@@ -1470,9 +1932,10 @@
     "opened": "2026-12-30",
     "sources": {
       "christ-the-redeemer-smithsonian": "part",
-      "christ-the-redeemer-mercopress": "full"
+      "christ-the-redeemer-mercopress": "full",
+      "christ-the-redeemer-ibtimes": "full"
     },
-    "enough": false,
+    "enough": true,
     "note": ""
   },
   "christ-the-redeemer.names": {
@@ -1484,6 +1947,31 @@
     "enough": true,
     "note": ""
   },
+  "christ-the-redeemer.pieces": {
+    "opened": "2026-12-30",
+    "sources": {
+      "christ-the-redeemer-landowski": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
+  "burj-khalifa.sunset": {
+    "opened": "2026-12-30",
+    "sources": {
+      "burj-khalifa-gulfnews-sunset": "full",
+      "burj-khalifa-emirates247-sunset": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
+  "burj-khalifa.windows": {
+    "opened": "2026-12-30",
+    "sources": {
+      "burj-khalifa-ctbuh": "part"
+    },
+    "enough": false,
+    "note": "Confirms the height. The time for the windows was not found on this page."
+  },
   "alhambra.name": {
     "opened": "2026-12-30",
     "sources": {
@@ -1493,10 +1981,27 @@
     "enough": true,
     "note": ""
   },
+  "alhambra.poem": {
+    "opened": "2026-12-30",
+    "sources": {
+      "alhambra-lions": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
+  "japanese.kanji": {
+    "opened": "2026-12-30",
+    "sources": {
+      "heise-kanji": "full"
+    },
+    "enough": false,
+    "note": ""
+  },
   "japanese.emoji": {
     "opened": "2026-12-30",
     "sources": {
-      "mw-emoji": "full"
+      "mw-emoji": "full",
+      "scifri-emoji": "full"
     },
     "enough": true,
     "note": ""
@@ -1512,9 +2017,10 @@
   "yoruba.drums": {
     "opened": "2026-12-30",
     "sources": {
+      "frontiers-drum": "full",
       "smithsonian-drum": "full"
     },
-    "enough": false,
+    "enough": true,
     "note": ""
   },
   "arabic.shapes": {
@@ -1524,6 +2030,22 @@
       "arabic-msu": "full"
     },
     "enough": true,
+    "note": ""
+  },
+  "arabic.words": {
+    "opened": "2026-12-30",
+    "sources": {
+      "arabic-theweek": "full"
+    },
+    "enough": false,
+    "note": ""
+  },
+  "hebrew.child": {
+    "opened": "2026-12-30",
+    "sources": {
+      "hebrew-currents": "full"
+    },
+    "enough": false,
     "note": ""
   },
   "hebrew.vowels": {
@@ -1542,6 +2064,14 @@
       "hindi-dictionary-com": "full"
     },
     "enough": true,
+    "note": ""
+  },
+  "hindi.day": {
+    "opened": "2026-12-30",
+    "sources": {
+      "hindi-quint": "full"
+    },
+    "enough": false,
     "note": ""
   },
   "vietnamese.tones": {
@@ -1563,9 +2093,10 @@
   "swahili.safari": {
     "opened": "2026-12-30",
     "sources": {
-      "swahili-mw-safari": "full"
+      "swahili-mw-safari": "full",
+      "swahili-grammarphobia": "full"
     },
-    "enough": false,
+    "enough": true,
     "note": ""
   },
   "swahili.day": {
@@ -1576,21 +2107,47 @@
     "enough": false,
     "note": "Confirms the day. Being the first African language was not found on this page."
   },
+  "quechua.family": {
+    "opened": "2026-12-30",
+    "sources": {
+      "quechua-utexas": "part"
+    },
+    "enough": false,
+    "note": "Confirms a language family. The comparison with Latin was not found."
+  },
   "quechua.jerky": {
     "opened": "2026-12-30",
     "sources": {
-      "quechua-mw-jerky": "full"
+      "quechua-mw-jerky": "full",
+      "quechua-wordorigins": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
+  "amharic.family": {
+    "opened": "2026-12-30",
+    "sources": {
+      "amharic-cambridge": "part"
     },
     "enough": false,
-    "note": ""
+    "note": "Confirms that Amharic is Semitic. Arabic and Hebrew are not named on this page."
   },
   "spanish.speakers": {
     "opened": "2026-12-30",
     "sources": {
+      "spanish-cervantes": "full",
       "spanish-euronews": "part"
     },
-    "enough": false,
-    "note": "Says over 500 million native speakers in 2025. The figure 520 was not found."
+    "enough": true,
+    "note": "The Instituto Cervantes gives 519 million native speakers."
+  },
+  "spanish.marks": {
+    "opened": "2026-12-30",
+    "sources": {
+      "spanish-rae": "full"
+    },
+    "enough": true,
+    "note": ""
   },
   "spanish.sugar": {
     "opened": "2026-12-30",
@@ -1612,9 +2169,10 @@
   "mandarin-chinese.computer": {
     "opened": "2026-12-30",
     "sources": {
-      "mandarin-chinese-languagelog": "full"
+      "mandarin-chinese-languagelog": "full",
+      "mandarin-chinese-chineasy": "full"
     },
-    "enough": false,
+    "enough": true,
     "note": ""
   },
   "mandarin-chinese.name": {
@@ -1629,17 +2187,19 @@
   "zulu.home": {
     "opened": "2026-12-30",
     "sources": {
+      "zulu-statssa": "full",
       "zulu-businesstech": "full"
     },
-    "enough": false,
+    "enough": true,
     "note": ""
   },
   "zulu.clicks": {
     "opened": "2026-12-30",
     "sources": {
+      "zulu-theweek": "full",
       "zulu-duolingo": "full"
     },
-    "enough": false,
+    "enough": true,
     "note": ""
   },
   "zulu.lion-king": {
@@ -1654,9 +2214,10 @@
   "greek.dinosaur": {
     "opened": "2026-12-30",
     "sources": {
-      "greek-merriam": "full"
+      "greek-merriam": "full",
+      "greek-sciencefriday": "full"
     },
-    "enough": false,
+    "enough": true,
     "note": ""
   },
   "bengali.day": {
@@ -1667,6 +2228,15 @@
     },
     "enough": false,
     "note": "Both pages confirm the date and the year. The students and Dhaka were not found on them."
+  },
+  "bengali.anthems": {
+    "opened": "2026-12-30",
+    "sources": {
+      "bengali-quint": "full",
+      "bengali-nationalia": "full"
+    },
+    "enough": true,
+    "note": ""
   },
   "bengali.pronouns": {
     "opened": "2026-12-30",
@@ -1702,6 +2272,22 @@
     "enough": false,
     "note": "Confirms the word mukbang. The number 26 was not found."
   },
+  "russian.space": {
+    "opened": "2026-12-30",
+    "sources": {
+      "russian-csa": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
+  "russian.blues": {
+    "opened": "2026-12-30",
+    "sources": {
+      "russian-winawer": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
   "russian.sputnik": {
     "opened": "2026-12-30",
     "sources": {
@@ -1722,9 +2308,10 @@
   "basque.iceland": {
     "opened": "2026-12-30",
     "sources": {
-      "basque-jona": "full"
+      "basque-jona": "full",
+      "basque-sss": "full"
     },
-    "enough": false,
+    "enough": true,
     "note": ""
   },
   "basque.korrika": {
@@ -1740,6 +2327,14 @@
     "sources": {
       "tamil-livescience": "full",
       "tamil-archaeology": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
+  "tamil.classical": {
+    "opened": "2026-12-30",
+    "sources": {
+      "tamil-pib": "full"
     },
     "enough": true,
     "note": ""
@@ -1822,6 +2417,14 @@
     "enough": false,
     "note": ""
   },
+  "georgian.twenties": {
+    "opened": "2026-12-30",
+    "sources": {
+      "georgian-wals": "full"
+    },
+    "enough": false,
+    "note": ""
+  },
   "georgian.consonants": {
     "opened": "2026-12-30",
     "sources": {
@@ -1830,10 +2433,27 @@
     "enough": true,
     "note": ""
   },
+  "french.speakers": {
+    "opened": "2026-12-30",
+    "sources": {
+      "french-oif-2026": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
   "french.academy": {
     "opened": "2026-12-30",
     "sources": {
+      "french-france24": "full",
       "french-oup": "full"
+    },
+    "enough": true,
+    "note": "One page gives 1634 for the founding. The 40 members and the name Immortals are confirmed on both."
+  },
+  "french.mayday": {
+    "opened": "2026-12-30",
+    "sources": {
+      "french-wordorigins": "full"
     },
     "enough": false,
     "note": ""
@@ -1841,15 +2461,24 @@
   "latin-alphabet.j": {
     "opened": "2026-12-30",
     "sources": {
-      "latin-alphabet-dictionary-j": "full"
+      "latin-alphabet-dictionary-j": "full",
+      "latin-alphabet-wordsmarts": "full"
     },
-    "enough": false,
+    "enough": true,
     "note": ""
   },
   "latin-alphabet.lower-case": {
     "opened": "2026-12-30",
     "sources": {
       "latin-alphabet-mental-floss": "full"
+    },
+    "enough": false,
+    "note": ""
+  },
+  "latin-alphabet.users": {
+    "opened": "2026-12-30",
+    "sources": {
+      "latin-alphabet-geographical": "full"
     },
     "enough": false,
     "note": ""
@@ -1923,7 +2552,8 @@
   "georgian-scripts.bolnisi": {
     "opened": "2026-12-30",
     "sources": {
-      "georgian-scripts-exeter": "part"
+      "georgian-scripts-exeter": "part",
+      "georgian-scripts-encyclopedia": "full"
     },
     "enough": false,
     "note": "Confirms the year 493. The name of the script was not found."
@@ -1964,12 +2594,21 @@
     "enough": true,
     "note": ""
   },
+  "braille.lego": {
+    "opened": "2026-12-30",
+    "sources": {
+      "braille-lego": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
   "egyptian-hieroglyphs.faces": {
     "opened": "2026-12-30",
     "sources": {
-      "egyptian-hieroglyphs-ucl": "full"
+      "egyptian-hieroglyphs-ucl": "full",
+      "egyptian-hieroglyphs-glasgow": "full"
     },
-    "enough": false,
+    "enough": true,
     "note": ""
   },
   "egyptian-hieroglyphs.last": {
@@ -1997,6 +2636,14 @@
     },
     "enough": false,
     "note": "Confirms Cyril's followers. Bulgaria was not found as the place."
+  },
+  "cyrillic.euro": {
+    "opened": "2026-12-30",
+    "sources": {
+      "cyrillic-ecb": "part"
+    },
+    "enough": false,
+    "note": "Confirms the Cyrillic name on the newer notes. The year of the first note was not found."
   },
   "arabic-script.numbers": {
     "opened": "2026-12-30",
@@ -2111,6 +2758,15 @@
     "enough": true,
     "note": ""
   },
+  "tifinagh.morocco": {
+    "opened": "2026-12-30",
+    "sources": {
+      "tifinagh-inalco": "part",
+      "tifinagh-leiden": "part"
+    },
+    "enough": false,
+    "note": "Confirms the modern script and primary schools. The year 2003 was not found."
+  },
   "tamil-script.numbers": {
     "opened": "2026-12-30",
     "sources": {
@@ -2118,6 +2774,14 @@
       "tamil-script-numbers": "full"
     },
     "enough": true,
+    "note": ""
+  },
+  "tamil-script.count": {
+    "opened": "2026-12-30",
+    "sources": {
+      "tamil-script-learntamil": "full"
+    },
+    "enough": false,
     "note": ""
   },
   "hebrew-alphabet.final": {
@@ -2139,9 +2803,10 @@
   "hebrew-alphabet.yiddish": {
     "opened": "2026-12-30",
     "sources": {
+      "hebrew-alphabet-washington": "full",
       "hebrew-alphabet-mjl-languages": "full"
     },
-    "enough": false,
+    "enough": true,
     "note": ""
   },
   "mongolian-script.direction": {
@@ -2191,6 +2856,14 @@
     },
     "enough": false,
     "note": "Confirms letters used as numbers. Adding the values was not found."
+  },
+  "armenian-alphabet.monument": {
+    "opened": "2026-12-30",
+    "sources": {
+      "armenian-alphabet-amusingplanet": "full"
+    },
+    "enough": false,
+    "note": ""
   },
   "nko-script.numbers": {
     "opened": "2026-12-30",
