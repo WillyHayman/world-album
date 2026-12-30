@@ -70,7 +70,7 @@ They were written from general knowledge to test the experience and have **not**
 
 150 cards are drafted, 25 in each of the six albums. `content/albums.json` holds each card's fixed number in its album. Add new cards at the end, so numbers never move.
 
-**Not yet verified.** They were written from search summaries, because the drafting environment could not open the pages. Every fact lists its sources, and doubts are in its reviewer note. Next steps:
+**Not yet verified.** They were written from search summaries, because the drafting environment could not open the pages. Every fact lists its sources, and doubts are in its reviewer note. `content/source-checks.json` holds what Claude found when it opened some of the pages, and the review sheet shows it. It helps the reviewer but does not count as a check. Next steps:
 
 1. A person opens every source and marks each fact.
 2. Speakers check the language cards: every card in Languages of the World and Writing Systems.

@@ -1,0 +1,278 @@
+{
+  "nigeria.flag": {
+    "opened": "2026-12-30",
+    "sources": {
+      "aj-flag": "part"
+    },
+    "enough": false,
+    "note": "Confirms the student and the design. Does not mention almost 3,000 entries."
+  },
+  "nigeria.nollywood": {
+    "opened": "2026-12-30",
+    "sources": {
+      "un-nollywood": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
+  "south-korea.kimjang": {
+    "opened": "2026-12-30",
+    "sources": {
+      "unesco-kimjang": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
+  "south-korea.age": {
+    "opened": "2026-12-30",
+    "sources": {
+      "aj-age": "full"
+    },
+    "enough": false,
+    "note": ""
+  },
+  "finland.saunas": {
+    "opened": "2026-12-30",
+    "sources": {
+      "finland-unesco-sauna": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
+  "vietnam.cave": {
+    "opened": "2026-12-30",
+    "sources": {
+      "vietnam-gwr-cave": "part"
+    },
+    "enough": false,
+    "note": "Confirms the largest passage. Does not mention the jungle."
+  },
+  "indonesia.hand": {
+    "opened": "2026-12-30",
+    "sources": {
+      "indonesia-natgeo-stencil": "full",
+      "indonesia-aljazeera-stencil": "full"
+    },
+    "enough": true,
+    "note": "One page says \"at least\" 67,800 years, the other \"up to\"."
+  },
+  "indonesia.flower": {
+    "opened": "2026-12-30",
+    "sources": {
+      "indonesia-gwr-flower": "part"
+    },
+    "enough": false,
+    "note": "Confirms the size and a foul smell. Does not say \"like rotten meat\"."
+  },
+  "peru.potatoes": {
+    "opened": "2026-12-30",
+    "sources": {
+      "peru-cip-wild": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
+  "peru.bridge": {
+    "opened": "2026-12-30",
+    "sources": {
+      "peru-unesco-bridge": "full",
+      "peru-natgeo-bridge": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
+  "india.root-bridges": {
+    "opened": "2026-12-30",
+    "sources": {
+      "india-unesco-roots": "part"
+    },
+    "enough": false,
+    "note": "Confirms guided living roots in Meghalaya. No sentence found that says they cross rivers."
+  },
+  "ethiopia.calendar": {
+    "opened": "2026-12-30",
+    "sources": {
+      "ethiopia-embassy-calendar": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
+  "ethiopia.lucy": {
+    "opened": "2026-12-30",
+    "sources": {
+      "ethiopia-natgeo-lucy": "part"
+    },
+    "enough": false,
+    "note": "Confirms the age, place and year. Does not mention the song."
+  },
+  "france.time-zones": {
+    "opened": "2026-12-30",
+    "sources": {
+      "france-guinness-zones": "full"
+    },
+    "enough": true,
+    "note": "The number is 13 for part of the year."
+  },
+  "mexico.monarchs": {
+    "opened": "2026-12-30",
+    "sources": {
+      "mexico-monarch": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
+  "egypt.whales": {
+    "opened": "2026-12-30",
+    "sources": {
+      "egypt-unesco-whales": "part"
+    },
+    "enough": false,
+    "note": "Confirms whales losing their back legs. Does not mention feet or toes."
+  },
+  "egypt.abu-simbel": {
+    "opened": "2026-12-30",
+    "sources": {
+      "egypt-unesco-abu-simbel": "full",
+      "egypt-natgeo-abu-simbel": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
+  "australia.fence": {
+    "opened": "2026-12-30",
+    "sources": {
+      "australia-guinness-fence": "full"
+    },
+    "enough": true,
+    "note": "Gives 5,531 km."
+  },
+  "australia.stromatolites": {
+    "opened": "2026-12-30",
+    "sources": {
+      "australia-unesco-shark-bay": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
+  "greece.mastic": {
+    "opened": "2026-12-30",
+    "sources": {
+      "greece-unesco-mastic": "part",
+      "greece-natgeo-mastic": "full"
+    },
+    "enough": false,
+    "note": "UNESCO confirms the harvest. National Geographic also confirms that the Romans chewed it."
+  },
+  "kenya.turkana-boy": {
+    "opened": "2026-12-30",
+    "sources": {
+      "kenya-museums": "part"
+    },
+    "enough": false,
+    "note": "The museum says over 1.6 million years ago, not 1.5. Suggested wording: \"more than 1.5 million years ago\"."
+  },
+  "brazil.coffee": {
+    "opened": "2026-12-30",
+    "sources": {
+      "brazil-usda": "full"
+    },
+    "enough": true,
+    "note": "Gives nearly 40 percent."
+  },
+  "georgia.song": {
+    "opened": "2026-12-30",
+    "sources": {
+      "georgia-nasa-voyager": "part"
+    },
+    "enough": false,
+    "note": "Confirms the song on the Golden Record. The year and the two spacecraft are not on this page."
+  },
+  "georgia.wine": {
+    "opened": "2026-12-30",
+    "sources": {
+      "georgia-natgeo-wine": "full"
+    },
+    "enough": false,
+    "note": ""
+  },
+  "cambodia.river": {
+    "opened": "2026-12-30",
+    "sources": {
+      "cambodia-nasa": "full"
+    },
+    "enough": true,
+    "note": "Says the lake roughly triples."
+  },
+  "cambodia.ballet": {
+    "opened": "2026-12-30",
+    "sources": {
+      "cambodia-ich": "part"
+    },
+    "enough": false,
+    "note": "Confirms the hand gestures. Does not mention sprout, leaf, flower and fruit."
+  },
+  "united-states.diomede": {
+    "opened": "2026-12-30",
+    "sources": {
+      "united-states-nasa": "part"
+    },
+    "enough": false,
+    "note": "Confirms 3.8 km and the date line between the islands. The clock difference was not found word for word."
+  },
+  "iceland.althing": {
+    "opened": "2026-12-30",
+    "sources": {
+      "iceland-unesco-thingvellir": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
+  "jordan.bread": {
+    "opened": "2026-12-30",
+    "sources": {
+      "jordan-guinness-bread": "full"
+    },
+    "enough": false,
+    "note": ""
+  },
+  "jordan.wadi-rum": {
+    "opened": "2026-12-30",
+    "sources": {
+      "jordan-unesco-wadi-rum": "full"
+    },
+    "enough": true,
+    "note": ""
+  },
+  "jordan.madaba": {
+    "opened": "2026-12-30",
+    "sources": {
+      "jordan-natgeo-madaba": "full"
+    },
+    "enough": false,
+    "note": ""
+  },
+  "colombia.birds": {
+    "opened": "2026-12-30",
+    "sources": {
+      "colombia-gwr": "full"
+    },
+    "enough": true,
+    "note": "Gives 1,866 species, 16.7 percent."
+  },
+  "colombia.ciclovia": {
+    "opened": "2026-12-30",
+    "sources": {
+      "colombia-natgeo": "full"
+    },
+    "enough": false,
+    "note": "Gives about 120 km."
+  },
+  "new-zealand.long-name": {
+    "opened": "2026-12-30",
+    "sources": {
+      "new-zealand-guinness-name": "part"
+    },
+    "enough": false,
+    "note": "Confirms the name and its 85 letters. The short name was not found."
+  }
+}

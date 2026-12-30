@@ -11,6 +11,7 @@ const cards = readdirSync("content/cards")
   .map((file) => read(`content/cards/${file}`))
   .sort((a, b) => order.indexOf(a.slug) - order.indexOf(b.slug));
 const sources = read("content/sources.json");
+const opened = read("content/source-checks.json");
 const names = { ...read("content/planned.json"), ...Object.fromEntries(cards.map((c) => [c.slug, c.name])) };
 const tints = ["#ffd45e", "#f7a3b5", "#93d9b3", "#8fc7f5", "#ffb27d"];
 
@@ -29,6 +30,16 @@ const check = (id, name) =>
     )
     .join("")}</fieldset>`;
 
+// What Claude found when it opened the pages. It helps a reviewer, and never counts as their check.
+const found = (id) => {
+  const o = opened[id];
+  if (!o) return "";
+  const pages = Object.entries(o.sources).map(
+    ([k, v]) => `${esc(sources[k].publisher)} ${v === "full" ? "supports it" : "supports part of it"}`,
+  );
+  return `<p class="note"><b>${o.enough ? "Sources opened, fact supported" : "Sources opened, more needed"}</b> (Claude, ${esc(o.opened)}): ${pages.join("; ")}. ${esc(o.note)}</p>`;
+};
+
 const fact = (
   card,
   f,
@@ -39,7 +50,7 @@ const fact = (
       `<a href="${esc(sources[k].url)}">${esc(sources[k].publisher)}</a>${sources[k].kind === "primary" ? " (primary)" : ""}`,
   )
   .join(", ")}</p>
-${f.reviewerNote ? `<p class="note"><b>Check:</b> ${esc(f.reviewerNote)}</p>` : ""}${check(`${card.slug}.${f.id}`, `Result for ${label(f.id)}`)}</li>`;
+${f.reviewerNote ? `<p class="note"><b>Check:</b> ${esc(f.reviewerNote)}</p>` : ""}${found(`${card.slug}.${f.id}`)}${check(`${card.slug}.${f.id}`, `Result for ${label(f.id)}`)}</li>`;
 
 const section = (card, i) => `<section id="${card.slug}"><div class="wrap card-row"><div><div class="card">
 <div class="art" style="background:${tints[i % 5]}"><img alt="Card artwork" src="data:image/svg+xml;base64,${readFileSync(`public${card.image.path}`).toString("base64")}"></div>
