@@ -21,7 +21,13 @@
       "id": "hill",
       "text": "The green hill and blue sky on the Windows XP screen are a real place in California. A photographer took the picture in 1996.",
       "asOf": null,
-      "sources": ["microsoft-bliss-pcworld", "microsoft-bliss-abc7"],
+      "sources": [
+        "microsoft-bliss-pcworld",
+        "microsoft-bliss-abc7",
+        "microsoft-thenextweb",
+        "microsoft-mymodernmet",
+        "microsoft-fortune"
+      ],
       "reviewerNote": "The photographer was Charles O'Rear; the hill is in Sonoma County. Most sources say January 1996, one says June."
     },
     {

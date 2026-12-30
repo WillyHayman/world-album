@@ -21,7 +21,13 @@
       "id": "heard",
       "text": "Turkish has a special word ending, -miş, that can show you heard about something but did not see it.",
       "asOf": null,
-      "sources": ["turkish-iu", "turkish-euronews"],
+      "sources": [
+        "turkish-iu",
+        "turkish-euronews",
+        "turkish-frontiersin",
+        "turkish-frontiersin-2",
+        "turkish-wals"
+      ],
       "reviewerNote": "It can also show that the speaker worked something out from clues. The vowel changes with the word, so it is also written -mış, -muş or -müş."
     },
     {

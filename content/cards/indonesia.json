@@ -21,14 +21,26 @@
       "id": "komodo",
       "text": "Komodo dragons, the largest lizards alive, live in the wild only in Indonesia. They can grow to 3 metres.",
       "asOf": null,
-      "sources": ["indonesia-unesco-komodo", "indonesia-iucn-komodo", "indonesia-cambridge-komodo"],
+      "sources": [
+        "indonesia-unesco-komodo",
+        "indonesia-iucn-komodo",
+        "indonesia-cambridge-komodo",
+        "indonesia-discoverwildlife",
+        "indonesia-livescience"
+      ],
       "reviewerNote": "Superlative by size. Maximum lengths differ: about 3 metres in one source, over 3.6 metres in another."
     },
     {
       "id": "flower",
       "text": "The world's largest single flower grows here. One was 111 centimetres wide. It smells like rotten meat.",
       "asOf": "2020-01",
-      "sources": ["indonesia-gwr-flower", "indonesia-inquirer-flower", "indonesia-discoverwildlife-flower"],
+      "sources": [
+        "indonesia-gwr-flower",
+        "indonesia-inquirer-flower",
+        "indonesia-discoverwildlife-flower",
+        "indonesia-livescience-2",
+        "indonesia-thejakartapost"
+      ],
       "reviewerNote": "Rafflesia arnoldii, on Sumatra. Superlative by width of one flower. It also grows on Borneo. Some sources report slightly larger flowers."
     }
   ],

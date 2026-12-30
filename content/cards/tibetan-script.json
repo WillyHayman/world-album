@@ -14,7 +14,12 @@
       "id": "headless",
       "text": "One style of Tibetan writing is called \"headless\". Its letters do not have the line along the top.",
       "asOf": null,
-      "sources": ["tibetan-script-typotheque", "tibetan-script-delhi"],
+      "sources": [
+        "tibetan-script-typotheque",
+        "tibetan-script-delhi",
+        "tibetan-script-unicode-2",
+        "tibetan-script-github"
+      ],
       "reviewerNote": "The styles are uchen ('with a head') and ume ('headless'). A few 'headed' letters also lack a full top line."
     },
     {
@@ -28,7 +33,7 @@
       "id": "bhutan",
       "text": "The same script is used in Bhutan. The country's national language, Dzongkha, is written with it.",
       "asOf": null,
-      "sources": ["tibetan-script-dzongkha", "tibetan-script-virginia"],
+      "sources": ["tibetan-script-dzongkha", "tibetan-script-virginia", "tibetan-script-unicode-2"],
       "reviewerNote": "Dzongkha is a separate language from Tibetan. Bhutan also has its own handwriting styles of the script."
     }
   ],

@@ -21,14 +21,20 @@
       "id": "name",
       "text": "It was once called Legend in English. The new name joins \"Le\" from Legend with \"novo\", from the Latin word for new.",
       "asOf": null,
-      "sources": ["lenovo-ebsco", "lenovo-name-aa"],
+      "sources": ["lenovo-ebsco", "lenovo-name-aa", "lenovo-fortune", "sony-thenextweb", "lenovo-lenovo"],
       "reviewerNote": "The change was announced in 2003."
     },
     {
       "id": "bento",
       "text": "Its black ThinkPad laptops were first made by IBM. Their simple shape was inspired by a bento, a Japanese lunch box.",
       "asOf": null,
-      "sources": ["lenovo-bento-fortune", "lenovo-bento-time", "lenovo-ibm"],
+      "sources": [
+        "lenovo-bento-fortune",
+        "lenovo-bento-time",
+        "lenovo-ibm",
+        "lenovo-lenovo-2",
+        "lenovo-ibm-2"
+      ],
       "reviewerNote": "The designer, Richard Sapper, sometimes named a cigar box instead. Lenovo bought the IBM computer business in 2005. Check that the ibm card does not use the same fact."
     }
   ],

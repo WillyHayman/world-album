@@ -14,21 +14,31 @@
       "id": "built",
       "text": "It was established in 1395 as the main palace of the Joseon dynasty.",
       "asOf": null,
-      "sources": ["khs-palace"],
+      "sources": [
+        "khs-palace",
+        "gyeongbokgung-gulfnews",
+        "gyeongbokgung-cbsnews",
+        "gyeongbokgung-nationalgeographic"
+      ],
       "reviewerNote": null
     },
     {
       "id": "ruins",
       "text": "Destroyed during the invasion of 1592, it was not fully rebuilt until 1867.",
       "asOf": null,
-      "sources": ["khs-palace"],
+      "sources": [
+        "khs-palace",
+        "gyeongbokgung-gulfnews-2",
+        "gyeongbokgung-koreaherald",
+        "gyeongbokgung-koreaherald-2"
+      ],
       "reviewerNote": "The official page says 'the Japanese invasion'. Who set the fire is debated, so the card does not say."
     },
     {
       "id": "hanbok",
       "text": "Visitors who wear hanbok, traditional Korean dress, get in free.",
       "asOf": "2026-12",
-      "sources": ["khs-tickets"],
+      "sources": ["khs-tickets", "gyeongbokgung-nationalgeographic"],
       "reviewerNote": "Rules can change, and the outfit must be complete. Recheck yearly."
     }
   ],

@@ -14,21 +14,37 @@
       "id": "name",
       "text": "The country of Zimbabwe took its name from this place. In Shona, it means \"houses of stone\".",
       "asOf": null,
-      "sources": ["great-zimbabwe-gov", "great-zimbabwe-natgeo"],
+      "sources": [
+        "great-zimbabwe-gov",
+        "great-zimbabwe-natgeo",
+        "great-zimbabwe-unesco",
+        "great-zimbabwe-livescience"
+      ],
       "reviewerNote": "The government gives this meaning. Some scholars prefer 'venerated houses'."
     },
     {
       "id": "birds",
       "text": "Eight birds carved from soapstone were found in the ruins. One such bird is now on Zimbabwe's flag.",
       "asOf": null,
-      "sources": ["great-zimbabwe-met", "great-zimbabwe-bird"],
+      "sources": [
+        "great-zimbabwe-met",
+        "great-zimbabwe-bird",
+        "great-zimbabwe-livescience",
+        "great-zimbabwe-aljazeera",
+        "great-zimbabwe-unesco"
+      ],
       "reviewerNote": "The government page is about the Zimbabwe Bird as a national symbol."
     },
     {
       "id": "trade",
       "text": "Pottery from China was found here, though the city is hundreds of kilometres from the sea.",
       "asOf": null,
-      "sources": ["great-zimbabwe-pbs", "great-zimbabwe-blackpast"],
+      "sources": [
+        "great-zimbabwe-pbs",
+        "great-zimbabwe-blackpast",
+        "great-zimbabwe-livescience-2",
+        "great-zimbabwe-natgeo"
+      ],
       "reviewerNote": "PBS says the site is 300 miles (about 480 km) from the Indian Ocean. The pottery is green-glazed celadon."
     }
   ],

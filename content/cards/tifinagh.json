@@ -28,7 +28,7 @@
       "id": "morocco",
       "text": "In 2003, Morocco chose a modern form of this old script to write the Amazigh language, including in primary schools.",
       "asOf": null,
-      "sources": ["tifinagh-inalco", "tifinagh-leiden"],
+      "sources": ["tifinagh-inalco", "tifinagh-leiden", "tifinagh-github", "tifinagh-nih"],
       "reviewerNote": "The modern form is called Neo-Tifinagh. Many people also write Amazigh with Latin or Arabic letters."
     }
   ],

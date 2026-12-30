@@ -14,7 +14,14 @@
       "id": "kante",
       "text": "Solomana Kanté, a writer from Guinea, finished the alphabet in 1949. Its birthday is celebrated on 14 April.",
       "asOf": null,
-      "sources": ["nko-script-rtd", "nko-script-qeqg", "nko-script-endangered"],
+      "sources": [
+        "nko-script-rtd",
+        "nko-script-qeqg",
+        "nko-script-endangered",
+        "nko-script-cambridge",
+        "nko-script-cambridge-2",
+        "nko-script-unicode-2"
+      ],
       "reviewerNote": "Check which of these pages gives 14 April. One writer claims an older origin in the 1700s, but 1949 is the usual account."
     },
     {

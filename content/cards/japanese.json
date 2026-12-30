@@ -14,14 +14,14 @@
       "id": "kana",
       "text": "It combines kanji with two sets of 46 basic characters, called hiragana and katakana.",
       "asOf": null,
-      "sources": ["mit-kana", "caul-kana"],
+      "sources": ["mit-kana", "caul-kana", "japanese-ebsco", "japanese-ling-app"],
       "reviewerNote": "The search summary confirmed 46 for hiragana directly. Check that a source says the same for katakana."
     },
     {
       "id": "kanji",
       "text": "Japan's official list of everyday kanji has 2,136 characters, and pupils study them all at school.",
       "asOf": "2010-11",
-      "sources": ["heise-kanji", "x0213"],
+      "sources": ["heise-kanji", "x0213", "japanese-nih"],
       "reviewerNote": "Better source: the Agency for Cultural Affairs list at bunka.go.jp, which the search did not return."
     },
     {

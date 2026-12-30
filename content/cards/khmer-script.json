@@ -21,14 +21,19 @@
       "id": "feet",
       "text": "Many Khmer letters have a second, smaller shape that sits under another letter. It is called the letter's \"foot\".",
       "asOf": null,
-      "sources": ["khmer-script-r12a", "khmer-script-unicode"],
+      "sources": ["khmer-script-r12a", "khmer-script-unicode", "khmer-script-unicode-2"],
       "reviewerNote": "In Khmer, 'cheung aksar'. A few of these shapes stand partly beside the letter. Check which source gives the meaning 'foot'."
     },
     {
       "id": "letters",
       "text": "Khmer is often said to have the longest alphabet, with 74 letters. A few are no longer used.",
       "asOf": null,
-      "sources": ["khmer-script-worldatlas", "khmer-script-onzetaal", "khmer-script-seasia"],
+      "sources": [
+        "khmer-script-worldatlas",
+        "khmer-script-onzetaal",
+        "khmer-script-seasia",
+        "khmer-script-guinnessworldrecords"
+      ],
       "reviewerNote": "Superlative credited to Guinness World Records, but the Guinness page was not found. Onze Taal notes that Cherokee has 85 signs. The count includes vowel signs."
     }
   ],

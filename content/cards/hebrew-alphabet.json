@@ -14,14 +14,25 @@
       "id": "final",
       "text": "Five letters change shape when they come at the end of a word. They still sound the same.",
       "asOf": null,
-      "sources": ["hebrew-mjl", "hebrew-alphabet-chabad-final"],
+      "sources": [
+        "hebrew-mjl",
+        "hebrew-alphabet-chabad-final",
+        "arabic-script-unicode-2",
+        "hebrew-alphabet-github"
+      ],
       "reviewerNote": "The letters are kaf, mem, nun, pe and tsadi. For kaf and pe, a Hebrew speaker should check that 'sound the same' is clear enough."
     },
     {
       "id": "fifteen",
       "text": "Letters can stand for numbers. But 15 is written as 9 and 6, because 10 and 5 would spell a name of God.",
       "asOf": null,
-      "sources": ["hebrew-alphabet-mjl-tu", "hebrew-alphabet-tablet", "hebrew-alphabet-chabad-tu"],
+      "sources": [
+        "hebrew-alphabet-mjl-tu",
+        "hebrew-alphabet-tablet",
+        "hebrew-alphabet-chabad-tu",
+        "hebrew-alphabet-jewishcurrents",
+        "hebrew-alphabet-w3"
+      ],
       "reviewerNote": "The letters are tet and vav instead of yod and he. This is mostly seen in dates of the Hebrew calendar and in lists."
     },
     {

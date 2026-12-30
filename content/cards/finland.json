@@ -21,7 +21,7 @@
       "id": "midnight-sun",
       "text": "In Utsjoki, in the far north, the sun stays above the horizon for about 70 days each summer.",
       "asOf": null,
-      "sources": ["finland-rcinet-sun", "finland-finnair-sun"],
+      "sources": ["finland-rcinet-sun", "finland-finnair-sun", "finland-finland", "finland-finland-2"],
       "reviewerNote": "One report counts 71 days in 2017, Finnair says about 70. No official weather institute page was found."
     },
     {

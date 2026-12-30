@@ -14,14 +14,14 @@
       "id": "speed",
       "text": "The main building took only about five years to build. It opened in December 537.",
       "asOf": null,
-      "sources": ["hagia-sophia-met", "hagia-sophia-asce"],
+      "sources": ["hagia-sophia-met", "hagia-sophia-asce", "hagia-sophia-history", "hagia-sophia-pbs"],
       "reviewerNote": "Built between 532 and 537 for the emperor Justinian."
     },
     {
       "id": "dome",
       "text": "Its first dome fell down in 558. The new one, finished in 562, was built higher.",
       "asOf": null,
-      "sources": ["hagia-sophia-met", "hagia-sophia-columbia"],
+      "sources": ["hagia-sophia-met", "hagia-sophia-columbia", "hagia-sophia-asce-2"],
       "reviewerNote": "Sources differ on how much higher the new dome was, so the card gives no number."
     },
     {

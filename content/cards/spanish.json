@@ -28,7 +28,14 @@
       "id": "sugar",
       "text": "The Spanish words for sugar, oil and pillow all come from Arabic: azúcar, aceite and almohada.",
       "asOf": null,
-      "sources": ["spanish-dle", "spanish-natakallam", "spanish-spanishacademy"],
+      "sources": [
+        "spanish-dle",
+        "spanish-natakallam",
+        "spanish-rae-2",
+        "spanish-rae-3",
+        "spanish-rae-4",
+        "spanish-alhambra-patronato"
+      ],
       "reviewerNote": "The Academy's dictionary was found for azúcar only. Check aceite and almohada there too. The Arabic word for sugar came from older languages."
     }
   ],

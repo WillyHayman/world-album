@@ -14,7 +14,7 @@
       "id": "womens-hand",
       "text": "About 1,000 years ago, this kind of writing was called \"women's hand\". Men used it too.",
       "asOf": null,
-      "sources": ["hiragana-met", "hiragana-columbia"],
+      "sources": ["hiragana-met", "hiragana-columbia", "hiragana-upenn", "hiragana-columbia-2"],
       "reviewerNote": "The Met uses the word kana, the wider group that hiragana belongs to. Check that the Columbia page is the one that says both sexes used it."
     },
     {
@@ -28,7 +28,7 @@
       "id": "origin",
       "text": "Hiragana grew from Chinese characters written quickly. The sign あ (a) comes from 安.",
       "asOf": null,
-      "sources": ["hiragana-calligraphy", "hiragana-omniglot"],
+      "sources": ["hiragana-calligraphy", "hiragana-omniglot", "hiragana-upenn-2"],
       "reviewerNote": null
     }
   ],

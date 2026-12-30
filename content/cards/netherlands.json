@@ -14,7 +14,12 @@
       "id": "airport",
       "text": "Amsterdam's main airport lies on the bottom of a former lake, about four metres below sea level.",
       "asOf": null,
-      "sources": ["netherlands-schiphol-facts", "netherlands-flevoland-lake"],
+      "sources": [
+        "netherlands-schiphol-facts",
+        "netherlands-flevoland-lake",
+        "netherlands-amusingplanet",
+        "netherlands-unesco"
+      ],
       "reviewerNote": "Schiphol says 'over four metres', another Schiphol page 'around four'. The lake was drained in 1852."
     },
     {
@@ -31,7 +36,10 @@
       "sources": [
         "netherlands-dutchnews-skating",
         "netherlands-springer-skating",
-        "netherlands-nltimes-skating"
+        "netherlands-nltimes-skating",
+        "netherlands-cbsnews",
+        "netherlands-cbsnews-2",
+        "netherlands-nature"
       ],
       "reviewerNote": "The race is the Elfstedentocht. The ice must be at least 15 cm thick. Check that it was not held in early 2027."
     }

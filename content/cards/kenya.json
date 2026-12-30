@@ -14,21 +14,21 @@
       "id": "geothermal",
       "text": "Hot rocks under the ground help to light Kenya. In 2024, they gave over 40% of the electricity it produced.",
       "asOf": "2024",
-      "sources": ["kenya-zawya", "kenya-planete"],
+      "sources": ["kenya-zawya", "kenya-planete", "kenya-nature", "kenya-qz", "kenya-aljazeera"],
       "reviewerNote": "Zawya, from the official 2025 Economic Survey: 44.2% of local production. Planète Énergies: 46%. A Nation article, from the regulator: 39.8%, perhaps counting imports. Check the survey."
     },
     {
       "id": "turkana-boy",
       "text": "A boy who lived more than 1.5 million years ago was found near Lake Turkana. Much of his skeleton was still there.",
       "asOf": null,
-      "sources": ["kenya-museums", "kenya-scitable"],
+      "sources": ["kenya-museums", "kenya-scitable", "kenya-nature-2", "kenya-livescience"],
       "reviewerNote": "Found in 1984, with 108 bones. Dates vary: the National Museums of Kenya says over 1.6 million years, others 1.5 million. An early human, called Homo erectus or Homo ergaster."
     },
     {
       "id": "iten",
       "text": "So many running champions have trained in the small mountain town of Iten that it is called the Home of Champions.",
       "asOf": null,
-      "sources": ["kenya-athletics", "kenya-cbc"],
+      "sources": ["kenya-athletics", "kenya-cbc", "kenya-irishtimes", "kenya-cbc-2"],
       "reviewerNote": "World Athletics gave the town a heritage plaque in 2019. It is about 2,400 metres above sea level."
     }
   ],

@@ -21,7 +21,12 @@
       "id": "whales",
       "text": "In an Egyptian desert, there are bones of ancient whales that still had small back legs, with feet and toes.",
       "asOf": null,
-      "sources": ["egypt-unesco-whales", "egypt-livescience-whales"],
+      "sources": [
+        "egypt-unesco-whales",
+        "egypt-livescience-whales",
+        "egypt-nationalgeographic",
+        "egypt-smithsonianmag"
+      ],
       "reviewerNote": "Wadi Al-Hitan, or Whale Valley. Feet and toes are stated in the search results, probably by Live Science."
     },
     {

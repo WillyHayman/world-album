@@ -28,7 +28,12 @@
       "id": "irving",
       "text": "In 1829, the American writer Washington Irving lived in the palace. His book helped make it famous abroad.",
       "asOf": null,
-      "sources": ["alhambra-irving", "alhambra-writer"],
+      "sources": [
+        "alhambra-irving",
+        "alhambra-writer",
+        "alhambra-alhambra-patronato",
+        "alhambra-alhambra-patronato-2"
+      ],
       "reviewerNote": "The book, The Alhambra, came out in 1832. The Patronato says no writer did more to spread the palace's fame abroad since the 19th century. He stayed from May to July 1829."
     }
   ],

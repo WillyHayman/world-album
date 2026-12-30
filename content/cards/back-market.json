@@ -28,7 +28,12 @@
       "id": "mother",
       "text": "In a 2026 advert, its founder joked that his mother would lose her things if the company broke its quality promise.",
       "asOf": null,
-      "sources": ["back-market-promise", "back-market-drum"],
+      "sources": [
+        "back-market-promise",
+        "back-market-drum",
+        "back-market-backmarket",
+        "back-market-backmarket-2"
+      ],
       "reviewerNote": "Thibaud Hug de Larauze, one of three co-founders. The advert says he stakes his mother's life; the forfeit is her possessions. Check the wording against the advert."
     }
   ],

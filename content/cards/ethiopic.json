@@ -14,7 +14,7 @@
       "id": "forms",
       "text": "Each consonant has seven basic forms. The shape changes to show which vowel follows.",
       "asOf": null,
-      "sources": ["ethiopic-unicode-standard", "ethiopic-penn"],
+      "sources": ["ethiopic-unicode-standard", "ethiopic-penn", "ethiopic-github", "ethiopic-ling-app"],
       "reviewerNote": "Penn describes Tigrinya, which uses the same script. One of the seven can also mean no vowel. Some consonants have extra forms."
     },
     {
@@ -28,7 +28,13 @@
       "id": "gospels",
       "text": "Two Gospel books in an Ethiopian monastery are among the oldest illustrated Christian books known.",
       "asOf": null,
-      "sources": ["ethiopic-heritage-fund", "ethiopic-ucl", "ethiopic-history-information"],
+      "sources": [
+        "ethiopic-heritage-fund",
+        "ethiopic-ucl",
+        "ethiopic-history-information",
+        "ethiopic-ucl-2",
+        "ethiopic-ebsco"
+      ],
       "reviewerNote": "The Garima Gospels, written in Ge'ez. Tests point to roughly 330 to 660, but sources differ. Some say 'the oldest'; that is debated."
     }
   ],

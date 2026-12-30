@@ -14,14 +14,21 @@
       "id": "logo",
       "text": "Apple's first logo, from 1976, showed the scientist Isaac Newton sitting under an apple tree.",
       "asOf": null,
-      "sources": ["apple-infobae", "apple-creativebloq", "apple-cultofmac"],
+      "sources": [
+        "apple-infobae",
+        "apple-creativebloq",
+        "apple-thenextweb",
+        "apple-tedium",
+        "apple-techcrunch",
+        "apple-cbsnews"
+      ],
       "reviewerNote": "Drawn by co-founder Ronald Wayne and replaced within about a year by the bitten apple."
     },
     {
       "id": "board",
       "text": "Its first computer, the Apple-1, was sold as a circuit board. Buyers had to add a keyboard and a screen.",
       "asOf": null,
-      "sources": ["apple-si", "apple-chm"],
+      "sources": ["apple-si", "apple-chm", "apple-livescience"],
       "reviewerNote": "Buyers also needed a power supply. The Computer History Museum speaks of a kit, while others say the board came assembled. The card avoids this."
     },
     {

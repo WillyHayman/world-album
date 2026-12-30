@@ -14,21 +14,27 @@
       "id": "tones",
       "text": "Northern Vietnamese has six tones. Depending on the tone, \"ma\" can mean ghost, mother or tomb.",
       "asOf": null,
-      "sources": ["vietnamese-msu-tones", "vietnamese-omniglot"],
+      "sources": ["vietnamese-msu-tones", "vietnamese-omniglot", "vietnamese-ling-app"],
       "reviewerNote": "Many southern speakers merge two tones and have five. Ghost is ma, mother is má, tomb is mả."
     },
     {
       "id": "family",
       "text": "People often say \"older brother\" or \"aunt\" for \"you\", even to strangers. The choice depends partly on age.",
       "asOf": null,
-      "sources": ["vietnamese-tourism", "vietnamese-niu"],
+      "sources": ["vietnamese-tourism", "vietnamese-niu", "vietnamese-vnexpress", "vietnamese-upenn"],
       "reviewerNote": "NIU supports family words used in place of 'I' and 'you'. The tourism page supports using them with strangers."
     },
     {
       "id": "dictionary",
       "text": "A Vietnamese dictionary printed in Rome in 1651 helped shape the Latin-based script used today.",
       "asOf": null,
-      "sources": ["vietnamese-rhodes-paper", "vietnamese-vns"],
+      "sources": [
+        "vietnamese-rhodes-paper",
+        "vietnamese-vns",
+        "vietnamese-inalco",
+        "vietnamese-inalco-2",
+        "vietnamese-lepetitjournal"
+      ],
       "reviewerNote": "By Alexandre de Rhodes, building on earlier work by Portuguese Jesuits. Do not call him the inventor of the script. Check that both pages give the place and year."
     }
   ],

@@ -14,7 +14,13 @@
       "id": "start",
       "text": "Infosys started in the Indian city of Pune in 1981 with only 250 US dollars.",
       "asOf": null,
-      "sources": ["infosys-history"],
+      "sources": [
+        "infosys-history",
+        "infosys-fortune",
+        "infosys-gulfnews",
+        "infosys-techcrunch",
+        "infosys-inc42"
+      ],
       "reviewerNote": "Some older articles say about 1,000 dollars. The company's own history says 250."
     },
     {

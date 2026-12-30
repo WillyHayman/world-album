@@ -14,7 +14,7 @@
       "id": "south",
       "text": "Portuguese has more speakers than any other language in the southern half of the world.",
       "asOf": null,
-      "sources": ["portuguese-ec", "portuguese-lancaster"],
+      "sources": ["portuguese-ec", "portuguese-lancaster", "portuguese-unesco"],
       "reviewerNote": "By number of speakers in the southern hemisphere. The sources do not say if second-language speakers are included."
     },
     {

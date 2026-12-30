@@ -14,7 +14,7 @@
       "id": "tones",
       "text": "Yoruba has three tones: high, mid and low. Changing the tone can change the word.",
       "asOf": null,
-      "sources": ["uga-yoruba", "ucl-yoruba"],
+      "sources": ["uga-yoruba", "ucl-yoruba", "yoruba-frontiersin", "yoruba-nih"],
       "reviewerNote": "A Yoruba speaker could suggest a good example pair. The one in the source looked doubtful, so it was left out."
     },
     {
@@ -28,7 +28,7 @@
       "id": "crowther",
       "text": "Samuel Ajayi Crowther, later the first African Anglican bishop, published a Yoruba vocabulary in 1843.",
       "asOf": null,
-      "sources": ["soas-crowther", "wycliffe"],
+      "sources": ["soas-crowther", "wycliffe", "yoruba-cambridge", "yoruba-cambridge-2", "yoruba-ebsco"],
       "reviewerNote": "SOAS dates the volume 1843. A larger edition followed in 1852."
     }
   ],

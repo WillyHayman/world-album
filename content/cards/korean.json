@@ -14,21 +14,27 @@
       "id": "politeness",
       "text": "Korean verbs change their endings to suit the listener. A friend and an older stranger hear different endings.",
       "asOf": null,
-      "sources": ["korean-herald", "korean-calper"],
+      "sources": ["korean-herald", "korean-calper", "korean-ling-app"],
       "reviewerNote": "Grammars list up to seven levels, but only about three are common in daily life. A Korean speaker should confirm the simple wording."
     },
     {
       "id": "numbers",
       "text": "Korean has two sets of numbers. To tell the time, people use one set for the hours and the other for the minutes.",
       "asOf": null,
-      "sources": ["korean-monash", "korean-transparent"],
+      "sources": ["korean-monash", "korean-transparent", "korean-ling-app-2"],
       "reviewerNote": "Native Korean numbers for hours, Sino-Korean numbers for minutes. The 24-hour clock can differ."
     },
     {
       "id": "mukbang",
       "text": "In 2021, the Oxford English Dictionary added 26 words from Korean. One was \"mukbang\", a video of a person eating.",
       "asOf": null,
-      "sources": ["korean-npr", "korean-irish-times"],
+      "sources": [
+        "korean-npr",
+        "korean-irish-times",
+        "korean-cambridge",
+        "korean-koreaherald",
+        "korean-scmp"
+      ],
       "reviewerNote": "Most reports say 26; one Cambridge article says 28. Some of the 26 are English words with a Korean sense, such as 'fighting'."
     }
   ],

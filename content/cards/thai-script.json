@@ -14,14 +14,24 @@
       "id": "names",
       "text": "Each consonant is named after a word. The first is \"chicken\", and the second is \"egg\".",
       "asOf": null,
-      "sources": ["thai-script-thaipod", "thai-script-lingodeer", "thai-script-preply"],
+      "sources": [
+        "thai-script-thaipod",
+        "thai-script-lingodeer",
+        "thai-script-preply",
+        "thai-script-ling-app"
+      ],
       "reviewerNote": "ก ไก่ and ข ไข่. Only learning sites were found. Check that 'egg' is given as the second letter; a Thai speaker can confirm quickly."
     },
     {
       "id": "typewriter",
       "text": "Two letters were left off the first Thai typewriter in the 1890s. They are no longer used in normal writing.",
       "asOf": null,
-      "sources": ["thai-script-bangkokpost", "thai-script-thailetters"],
+      "sources": [
+        "thai-script-bangkokpost",
+        "thai-script-thailetters",
+        "thai-script-github",
+        "thai-script-ling-app"
+      ],
       "reviewerNote": "ฃ and ฅ. Sources date the machine 1891 or 1892, so check '1890s'. The letters were already rare, so the card does not say the typewriter was the cause."
     },
     {

@@ -14,7 +14,14 @@
       "id": "day",
       "text": "International Mother Language Day, 21 February, honours people, many of them students, killed in Dhaka in 1952 defending Bengali.",
       "asOf": null,
-      "sources": ["bengali-un", "bengali-govza", "bengali-banglapedia"],
+      "sources": [
+        "bengali-un",
+        "bengali-govza",
+        "bengali-banglapedia",
+        "bengali-un-2",
+        "bengali-gulfnews",
+        "bengali-banglapedia-2"
+      ],
       "reviewerNote": "Declared by UNESCO in 1999 after a proposal from Bangladesh. A sensitive event: check that the wording is right for children. Check that a source supports 'many of them students'."
     },
     {

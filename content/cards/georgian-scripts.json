@@ -28,7 +28,12 @@
       "id": "bolnisi",
       "text": "Writing on Bolnisi church in Georgia is about 1,500 years old. It uses the oldest of the three scripts.",
       "asOf": null,
-      "sources": ["georgian-scripts-exeter", "georgian-scripts-encyclopedia"],
+      "sources": [
+        "georgian-scripts-exeter",
+        "georgian-scripts-encyclopedia",
+        "georgian-scripts-georgianencyclopedia",
+        "georgian-scripts-unesco-2"
+      ],
       "reviewerNote": "Usually dated 493 or 494; some scholars say the early 500s. The script is called Asomtavruli or Mrgvlovani. Do not call it the oldest Georgian writing: texts found near Bethlehem may be older."
     }
   ],

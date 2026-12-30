@@ -14,7 +14,13 @@
       "id": "wedge",
       "text": "Writers pressed a cut reed into wet clay. The marks looked like wedges, and \"cuneiform\" means \"wedge-shaped\".",
       "asOf": null,
-      "sources": ["cuneiform-bm", "cuneiform-ucl"],
+      "sources": [
+        "cuneiform-bm",
+        "cuneiform-ucl",
+        "cuneiform-smithsonianmag",
+        "cuneiform-smithsonianmag-2",
+        "cuneiform-ebsco"
+      ],
       "reviewerNote": "The word comes from the Latin 'cuneus', a wedge."
     },
     {

@@ -21,14 +21,14 @@
       "id": "football",
       "text": "The Dutch football club PSV began in 1913 as a sports club for Philips workers. Outsiders could not join until 1928.",
       "asOf": null,
-      "sources": ["philips-psv", "philips-museum-psv"],
+      "sources": ["philips-psv", "philips-museum-psv", "philips-philips", "philips-philips-2"],
       "reviewerNote": "PSV stands for Philips Sport Vereniging, Philips Sports Association."
     },
     {
       "id": "xray",
       "text": "In the First World War, Dutch doctors asked Philips to repair their X-ray tubes. It then started making its own.",
       "asOf": null,
-      "sources": ["philips-xray"],
+      "sources": ["philips-xray", "philips-philips-3", "philips-philips-4"],
       "reviewerNote": "Philips pages give 1918 or 1919 for its first own tubes, so the card gives no year."
     }
   ],

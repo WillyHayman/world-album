@@ -21,7 +21,12 @@
       "id": "lower-case",
       "text": "Small letters are called \"lower case\" because printers kept them in a case below the capitals.",
       "asOf": null,
-      "sources": ["latin-alphabet-mental-floss", "latin-alphabet-myfonts"],
+      "sources": [
+        "latin-alphabet-mental-floss",
+        "latin-alphabet-myfonts",
+        "latin-alphabet-merriam-webster",
+        "latin-alphabet-dictionary"
+      ],
       "reviewerNote": null
     },
     {

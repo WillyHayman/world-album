@@ -21,14 +21,14 @@
       "id": "gender",
       "text": "A man says \"I go\" as \"main jata hoon\". A woman says \"main jati hoon\". The verb shows the speaker's gender.",
       "asOf": null,
-      "sources": ["hindi-unc-grammar", "hindi-colorado-gender"],
+      "sources": ["hindi-unc-grammar", "hindi-colorado-gender", "hindi-thequint", "hindi-ling-app"],
       "reviewerNote": "A Hindi speaker should check the spelling in Latin letters."
     },
     {
       "id": "day",
       "text": "Hindi Day is 14 September. On that date in 1949, Hindi was chosen as an official language of India's government.",
       "asOf": null,
-      "sources": ["hindi-constitution", "hindi-vikaspedia", "hindi-quint"],
+      "sources": ["hindi-constitution", "hindi-vikaspedia", "hindi-quint", "hindi-ling-app-2"],
       "reviewerNote": "The constitution (Article 343) covers the status only; the other two cover the date. Hindi is not India's 'national language', and English is also used officially. Keep the wording neutral."
     }
   ],

@@ -14,21 +14,31 @@
       "id": "radio",
       "text": "It was meant to stand for only 20 years. Its use as a radio antenna saved it.",
       "asOf": null,
-      "sources": ["eiffel-tower-radio"],
+      "sources": ["eiffel-tower-radio", "eiffel-tower-history", "eiffel-tower-mymodernmet"],
       "reviewerNote": null
     },
     {
       "id": "yellow",
       "text": "The tower has changed colour many times. In 1899 it was yellow, darker at the bottom and lighter at the top.",
       "asOf": null,
-      "sources": ["eiffel-tower-colours"],
+      "sources": [
+        "eiffel-tower-colours",
+        "eiffel-tower-history",
+        "eiffel-tower-nationalgeographic",
+        "eiffel-tower-smithsonianmag"
+      ],
       "reviewerNote": "Five shades, from orange-yellow to light yellow."
     },
     {
       "id": "names",
       "text": "It carries the names of 72 scientists, all men. In January 2026, Paris presented 72 women to add.",
       "asOf": "2026-01",
-      "sources": ["eiffel-tower-women", "eiffel-tower-physics-today"],
+      "sources": [
+        "eiffel-tower-women",
+        "eiffel-tower-physics-today",
+        "eiffel-tower-irishtimes",
+        "eiffel-tower-lepetitjournal"
+      ],
       "reviewerNote": "The women were proposals that still needed approval. Sources give 2026 or 2027 for adding them. Check whether the names are now in place."
     }
   ],

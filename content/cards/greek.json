@@ -14,14 +14,20 @@
       "id": "age",
       "text": "People have been writing Greek for at least 2,800 years. UNESCO now gives the language its own day, 9 February.",
       "asOf": null,
-      "sources": ["greek-mfa", "greek-tovima"],
+      "sources": ["greek-mfa", "greek-tovima", "greek-unesco", "greek-ebsco", "greek-greekcitytimes"],
       "reviewerNote": "Older Greek texts in another script (Linear B) are about 3,400 years old, so other sources give higher numbers. 'At least' is deliberate."
     },
     {
       "id": "yes",
       "text": "The Greek word for \"yes\" is ναι, said a little like \"neh\". To English speakers it can sound like \"no\".",
       "asOf": null,
-      "sources": ["greek-fluentin3months", "greek-culturetrip", "greek-trafalgar"],
+      "sources": [
+        "greek-fluentin3months",
+        "greek-culturetrip",
+        "greek-trafalgar",
+        "greek-greekcitytimes-2",
+        "greek-ling-app"
+      ],
       "reviewerNote": "The sources are language and travel sites. A Greek speaker should confirm the sound."
     },
     {

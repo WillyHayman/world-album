@@ -14,21 +14,21 @@
       "id": "start",
       "text": "Revolut began in July 2015. Its first product was a card and an app for spending money abroad with low fees.",
       "asOf": null,
-      "sources": ["revolut-about", "revolut-ara"],
+      "sources": ["revolut-about", "revolut-ara", "revolut-pulse2", "revolut-techcrunch", "revolut-qz"],
       "reviewerNote": "Founded by Nikolay Storonsky and Vlad Yatsenko."
     },
     {
       "id": "machines",
       "text": "Revolut started as an app. Ten years later, in 2025, its own first cash machines appeared at a music festival in Barcelona.",
       "asOf": null,
-      "sources": ["revolut-atms", "revolut-catalan"],
+      "sources": ["revolut-atms", "revolut-catalan", "revolut-ara", "revolut-ara-2"],
       "reviewerNote": "The festival was Primavera Sound, in June 2025."
     },
     {
       "id": "customers",
       "text": "Revolut said in May 2026 that it had more than 70 million customers around the world.",
       "asOf": "2026-05",
-      "sources": ["revolut-customers"],
+      "sources": ["revolut-customers", "revolut-irishtimes", "revolut-thenextweb", "revolut-techcrunch-2"],
       "reviewerNote": "The company's own figure. Another Revolut page, without a date, says over 75 million. Still private: in April 2026 its chief executive said a listing was about two years away."
     }
   ],

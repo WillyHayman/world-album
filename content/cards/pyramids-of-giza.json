@@ -32,7 +32,12 @@
       "id": "tallest",
       "text": "For about 3,800 years, the Great Pyramid was the tallest structure ever built by people.",
       "asOf": null,
-      "sources": ["pyramids-of-giza-history-tallest", "pyramids-of-giza-wef-tallest"],
+      "sources": [
+        "pyramids-of-giza-history-tallest",
+        "pyramids-of-giza-wef-tallest",
+        "pyramids-of-giza-smithsonianmag",
+        "pyramids-of-giza-livescience"
+      ],
       "reviewerNote": "By height, first about 146.6 metres. Lincoln Cathedral in England is usually named as the next, in about 1300 or 1311, though its spire's height is sometimes doubted."
     }
   ],

@@ -14,14 +14,14 @@
       "id": "family",
       "text": "Quechua is a family of languages. They grew from one older language, as Spanish and French grew from Latin.",
       "asOf": null,
-      "sources": ["quechua-heggarty", "quechua-utexas"],
+      "sources": ["quechua-heggarty", "quechua-utexas", "quechua-utexas-2"],
       "reviewerNote": "Many speakers and governments use the one name 'Quechua'. The card describes the view of linguists and should stay neutral."
     },
     {
       "id": "source",
       "text": "In many Quechua languages, word endings show how you know something: you saw it, or someone told you.",
       "asOf": null,
-      "sources": ["quechua-faller", "quechua-grzech"],
+      "sources": ["quechua-faller", "quechua-grzech", "quechua-utexas-2", "quechua-wals"],
       "reviewerNote": "Best described for Cuzco Quechua (-mi and -si). Linguists debate the exact meaning of -mi. A Quechua speaker should check this."
     },
     {

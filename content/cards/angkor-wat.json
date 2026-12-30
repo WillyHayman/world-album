@@ -21,7 +21,12 @@
       "id": "paintings",
       "text": "In 2014, scientists showed about 200 paintings on its walls that visitors had walked past without seeing.",
       "asOf": null,
-      "sources": ["angkor-wat-antiquity", "angkor-wat-archaeology"],
+      "sources": [
+        "angkor-wat-antiquity",
+        "angkor-wat-archaeology",
+        "angkor-wat-smithsonianmag",
+        "angkor-wat-livescience"
+      ],
       "reviewerNote": "The faint paint was made clear by changing the colours in digital photos. They show boats, animals and buildings. Some may be later graffiti."
     },
     {

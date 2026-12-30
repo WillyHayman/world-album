@@ -14,7 +14,13 @@
       "id": "song",
       "text": "A Georgian folk song called Chakrulo is travelling through space. NASA sent it on two spacecraft in 1977.",
       "asOf": null,
-      "sources": ["georgia-nasa-voyager", "georgia-agenda-chakrulo"],
+      "sources": [
+        "georgia-nasa-voyager",
+        "georgia-agenda-chakrulo",
+        "georgia-nasa",
+        "georgia-nasa-2",
+        "georgia-smithsonianmag"
+      ],
       "reviewerNote": "On the Golden Record of Voyager 1 and 2. NASA lists it under 'Georgian S.S.R., chorus'. The NASA address is a short form that should lead to the page 'Golden Record Sounds and Music'."
     },
     {
@@ -28,7 +34,12 @@
       "id": "dmanisi",
       "text": "Bones of early humans found at Dmanisi are about 1.8 million years old. They are among the oldest known outside Africa.",
       "asOf": null,
-      "sources": ["georgia-sciencenews-dmanisi", "georgia-discover-dmanisi"],
+      "sources": [
+        "georgia-sciencenews-dmanisi",
+        "georgia-discover-dmanisi",
+        "georgia-nationalgeographic",
+        "georgia-nature"
+      ],
       "reviewerNote": "Which species they belong to is debated. Older stone tools, but no bones, were reported from China in 2018."
     }
   ],

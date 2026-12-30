@@ -21,7 +21,13 @@
       "id": "metre",
       "text": "In the 1790s, French scientists based the metre on the distance from the North Pole to the equator.",
       "asOf": null,
-      "sources": ["france-nist-metre", "france-npl-metre"],
+      "sources": [
+        "france-nist-metre",
+        "france-npl-metre",
+        "france-nationalgeographic",
+        "france-atlasobscura",
+        "france-eos"
+      ],
       "reviewerNote": "Precisely: one ten-millionth of that distance, on a line through Paris. Proposed in 1791. The metre is defined differently today."
     },
     {

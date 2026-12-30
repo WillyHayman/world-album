@@ -14,14 +14,26 @@
       "id": "plaster",
       "text": "Every year, people from across the town cover its walls with fresh mud, to protect them from the rain.",
       "asOf": null,
-      "sources": ["djenne-mosque-arabnews", "djenne-mosque-ksat"],
+      "sources": [
+        "djenne-mosque-arabnews",
+        "djenne-mosque-ksat",
+        "djenne-mosque-unesco",
+        "djenne-mosque-voanews",
+        "djenne-mosque-smithsonianmag"
+      ],
       "reviewerNote": "The date changes from year to year. Sources give April to June."
     },
     {
       "id": "sticks",
       "text": "Bundles of palm sticks stick out of the walls. Workers climb on them to repair the building.",
       "asOf": null,
-      "sources": ["djenne-mosque-archnet", "djenne-mosque-smarthistory"],
+      "sources": [
+        "djenne-mosque-archnet",
+        "djenne-mosque-smarthistory",
+        "djenne-mosque-unesco-2",
+        "djenne-mosque-smithsonianmag",
+        "djenne-mosque-amusingplanet"
+      ],
       "reviewerNote": "The bundles are called toron."
     },
     {

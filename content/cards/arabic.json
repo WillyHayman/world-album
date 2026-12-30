@@ -21,14 +21,21 @@
       "id": "two",
       "text": "Arabic has a special form for exactly two things. One ending can turn 'a man' into 'two men'.",
       "asOf": null,
-      "sources": ["arabic-dual-transparent", "arabic-dual-pmc"],
+      "sources": ["arabic-dual-transparent", "arabic-dual-pmc", "arabic-wals", "arabic-ling-app"],
       "reviewerNote": "True of the standard language. Many spoken varieties use the form less. An Arabic speaker should check this card."
     },
     {
       "id": "words",
       "text": "The English words 'sugar' and 'cotton' came from Arabic. In Arabic they are 'sukkar' and 'qutn'.",
       "asOf": null,
-      "sources": ["arabic-etym-sugar", "arabic-etym-cotton", "arabic-theweek"],
+      "sources": [
+        "arabic-etym-sugar",
+        "arabic-theweek",
+        "arabic-merriam-webster",
+        "arabic-merriam-webster-2",
+        "arabic-dictionary",
+        "arabic-dictionary-2"
+      ],
       "reviewerNote": "Both reached English through other languages, such as French. 'Sukkar' itself came from Persian and Sanskrit."
     }
   ],

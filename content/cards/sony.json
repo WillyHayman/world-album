@@ -14,14 +14,14 @@
       "id": "rice",
       "text": "Before Sony, co-founder Masaru Ibuka built an electric rice cooker. It failed because the rice cooked unevenly.",
       "asOf": null,
-      "sources": ["sony-chapter1"],
+      "sources": ["sony-chapter1", "sony-atlasobscura", "sony-ebsco", "sony-ieee"],
       "reviewerNote": "Sony's history calls it a failed prototype and dates it 1945, before the company was formed in 1946. Reports that some were sold conflict."
     },
     {
       "id": "name",
       "text": "The name joins sonus, Latin for sound, and sonny, an English word for a young boy.",
       "asOf": null,
-      "sources": ["sony-name"],
+      "sources": ["sony-name", "sony-pbs", "sony-thenextweb", "sony-merriam-webster", "sony-ebsco"],
       "reviewerNote": "The company was called Tokyo Tsushin Kogyo until January 1958."
     },
     {

@@ -14,7 +14,13 @@
       "id": "leaves",
       "text": "Tamil letters may be rounded because people once wrote on palm leaves. Straight lines could tear the leaves.",
       "asOf": null,
-      "sources": ["tamil-script-openlearn", "tamil-script-rishikesh"],
+      "sources": [
+        "tamil-script-openlearn",
+        "tamil-script-rishikesh",
+        "tamil-script-unicode-2",
+        "tamil-script-nih",
+        "tamil-script-github"
+      ],
       "reviewerNote": "A common explanation, not proven, so 'may' is deliberate. The second source is a personal site; a museum or library page would be stronger."
     },
     {
@@ -28,7 +34,13 @@
       "id": "count",
       "text": "The full Tamil letter chart has 247 letters. Most join one of 18 consonants with one of 12 vowels.",
       "asOf": null,
-      "sources": ["tamil-script-learntamil", "tamil-script-academy", "tamil-script-openlearn"],
+      "sources": [
+        "tamil-script-learntamil",
+        "tamil-script-academy",
+        "tamil-script-openlearn",
+        "tamil-script-nature",
+        "latin-alphabet-geographical"
+      ],
       "reviewerNote": "12 vowels, 18 consonants, 216 combinations and one special sign. Six extra letters for borrowed sounds are not counted. The Open University page supports 12, 18 and one; only learning sites were found for 247."
     }
   ],

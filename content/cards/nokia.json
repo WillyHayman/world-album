@@ -28,7 +28,7 @@
       "id": "moon",
       "text": "In March 2025, a Nokia mobile network ran on the Moon for about 25 minutes. Its lander had tipped over.",
       "asOf": null,
-      "sources": ["nokia-moon", "nokia-moon-fierce", "nokia-moon-converge"],
+      "sources": ["nokia-moon", "nokia-moon-fierce", "nokia-moon-converge", "nokia-nasa", "nokia-ieee"],
       "reviewerNote": "The 25 minutes come from Fierce Network, quoting Nokia Bell Labs. The planned phone call was not made. Nokia calls it the first mobile network on the Moon."
     }
   ],

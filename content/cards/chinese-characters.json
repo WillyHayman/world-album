@@ -28,7 +28,13 @@
       "id": "forest",
       "text": "The character for \"tree\" is 木. Put three trees together and you get 森, which means \"forest\".",
       "asOf": null,
-      "sources": ["chinese-characters-houston", "chinese-characters-dong"],
+      "sources": [
+        "chinese-characters-houston",
+        "chinese-characters-dong",
+        "chinese-characters-nippon",
+        "chinese-characters-ling-app",
+        "chinese-characters-upenn"
+      ],
       "reviewerNote": "In modern Mandarin, the everyday word for forest is 森林."
     }
   ],

@@ -14,28 +14,28 @@
       "id": "sejong",
       "text": "Hangul was completed in 1443 and introduced in 1446, under King Sejong.",
       "asOf": null,
-      "sources": ["hangeul-museum", "unesco-hangul"],
+      "sources": ["hangeul-museum", "unesco-hangul", "hangul-unesco", "hangul-koreaherald"],
       "reviewerNote": "Scholars debate how much Sejong did himself. 'Under' is deliberate."
     },
     {
       "id": "shapes",
       "text": "Its five basic consonants are drawn from the shapes the mouth makes when saying them.",
       "asOf": null,
-      "sources": ["hangeul-museum"],
+      "sources": ["hangeul-museum", "hangul-nih", "hangul-ling-app"],
       "reviewerNote": "Precisely: the shapes of the speech organs."
     },
     {
       "id": "day",
       "text": "South Korea celebrates its alphabet with a public holiday, Hangeul Day, on 9 October.",
       "asOf": null,
-      "sources": ["mofa-holidays"],
+      "sources": ["mofa-holidays", "hangul-koreaherald-2", "hangul-ling-app-2"],
       "reviewerNote": null
     },
     {
       "id": "register",
       "text": "A 1446 book explaining the alphabet joined UNESCO's Memory of the World register in 1997.",
       "asOf": null,
-      "sources": ["unesco-hangul", "kt-haerye"],
+      "sources": ["unesco-hangul", "kt-haerye", "hangul-unesco", "hangul-koreaherald"],
       "reviewerNote": "A UNESCO Silk Roads page describes a different, older book by mistake. Do not use it."
     }
   ],

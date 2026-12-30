@@ -14,7 +14,7 @@
       "id": "trader",
       "text": "Samsung started in Daegu in 1938 as a trading company. Its goods included dried fish and noodles.",
       "asOf": null,
-      "sources": ["samsung-heritage", "ebsco-samsung", "gsm-samsung"],
+      "sources": ["samsung-heritage", "ebsco-samsung", "gsm-samsung", "samsung-fortune", "samsung-qz"],
       "reviewerNote": null
     },
     {
@@ -28,7 +28,7 @@
       "id": "tv",
       "text": "Its first electronics product was a black-and-white television, launched in 1970.",
       "asOf": null,
-      "sources": ["samsung-heritage", "gsm-samsung"],
+      "sources": ["samsung-heritage", "gsm-samsung", "samsung-samsung", "samsung-techcrunch"],
       "reviewerNote": "The set was made by Samsung-Sanyo, a joint venture. Some sources say 'first product', which ignores the trading years."
     }
   ],

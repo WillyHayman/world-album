@@ -14,7 +14,7 @@
       "id": "people",
       "text": "About 242 million people live in Nigeria, more than in any other African country.",
       "asOf": "2026-07",
-      "sources": ["nairametrics-pop", "statista-pop"],
+      "sources": ["nairametrics-pop", "statista-pop", "nigeria-un"],
       "reviewerNote": "A UN estimate. The last census was in 2006. Better source: UN World Population Prospects."
     },
     {

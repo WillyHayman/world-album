@@ -14,7 +14,7 @@
       "id": "restaurant",
       "text": "In 1993, its three founders met at a Denny's restaurant in San Jose, California, to plan their first chip.",
       "asOf": null,
-      "sources": ["nvidia-dennys"],
+      "sources": ["nvidia-dennys", "nvidia-sequoiacap", "nvidia-qz", "nvidia-fortune"],
       "reviewerNote": null
     },
     {

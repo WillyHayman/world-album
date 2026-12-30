@@ -14,7 +14,12 @@
       "id": "vote",
       "text": "In 1893, New Zealand became the first self-governing country to let all adult women vote for parliament.",
       "asOf": null,
-      "sources": ["new-zealand-nzhistory", "new-zealand-auckland"],
+      "sources": [
+        "new-zealand-nzhistory",
+        "new-zealand-auckland",
+        "new-zealand-ebsco",
+        "new-zealand-history"
+      ],
       "reviewerNote": "'Self-governing' matters: New Zealand was still a British colony, and some smaller places gave women the vote earlier. Women could not stand for parliament until 1919."
     },
     {
@@ -28,7 +33,14 @@
       "id": "long-name",
       "text": "A hill in New Zealand has a Māori name with 85 letters. People call it Taumata for short.",
       "asOf": null,
-      "sources": ["new-zealand-guinness-name", "new-zealand-tourism-name", "new-zealand-atlas-name"],
+      "sources": [
+        "new-zealand-guinness-name",
+        "new-zealand-tourism-name",
+        "new-zealand-atlas-name",
+        "new-zealand-amusingplanet",
+        "new-zealand-atlasobscura",
+        "new-zealand-mentalfloss"
+      ],
       "reviewerNote": "Often called the world's longest place name, but Guinness now gives that record to Bangkok's official name (168 letters), so the card claims no record. Longer and shorter versions exist."
     }
   ],

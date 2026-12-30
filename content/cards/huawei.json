@@ -14,21 +14,21 @@
       "id": "agent",
       "text": "Huawei began in Shenzhen in 1987. It first sold office phone switches made by a Hong Kong company.",
       "asOf": null,
-      "sources": ["huawei-milestones"],
+      "sources": ["huawei-milestones", "huawei-edu", "huawei-ebsco", "huawei-ieee"],
       "reviewerNote": "The product was the private branch exchange (PBX), which connects phone calls inside a building."
     },
     {
       "id": "campus",
       "text": "One Huawei campus has 12 areas, each designed to look like a different European town. A tram links them.",
       "asOf": null,
-      "sources": ["huawei-ox-horn", "huawei-rappler"],
+      "sources": ["huawei-ox-horn", "huawei-rappler", "huawei-kr-asia"],
       "reviewerNote": "The Ox Horn campus in Dongguan. Lists of the 12 places differ between sources."
     },
     {
       "id": "everest",
       "text": "In 2020, Huawei and China Mobile set up a 5G station on Mount Everest, 6,500 metres above sea level.",
       "asOf": null,
-      "sources": ["huawei-telecoms", "huawei-rcr", "huawei-comsoc"],
+      "sources": ["huawei-telecoms", "huawei-rcr", "huawei-comsoc", "huawei-scmp", "huawei-people"],
       "reviewerNote": "At the forward camp, not the summit. Some reports call it the highest 5G station. The card does not repeat that claim."
     }
   ],

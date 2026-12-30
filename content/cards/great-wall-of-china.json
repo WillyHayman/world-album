@@ -14,7 +14,12 @@
       "id": "length",
       "text": "A Chinese survey measured all the known walls and ruins, from many periods. The total was 21,196 km.",
       "asOf": "2012-06",
-      "sources": ["great-wall-of-china-bloomberg", "great-wall-of-china-cbc"],
+      "sources": [
+        "great-wall-of-china-bloomberg",
+        "great-wall-of-china-cbc",
+        "great-wall-of-china-unesco",
+        "great-wall-of-china-livescience"
+      ],
       "reviewerNote": "Result announced in June 2012 by China's State Administration of Cultural Heritage. It is a sum of many walls, not one line. Tell apart from 8,850 km, the 2009 figure for the Ming wall."
     },
     {
@@ -28,7 +33,13 @@
       "id": "signals",
       "text": "Guards sent warnings from tower to tower. They used smoke in the daytime and fire at night.",
       "asOf": null,
-      "sources": ["great-wall-of-china-tcg", "great-wall-of-china-highlights"],
+      "sources": [
+        "great-wall-of-china-tcg",
+        "great-wall-of-china-highlights",
+        "great-wall-of-china-smithsonianmag",
+        "great-wall-of-china-people",
+        "great-wall-of-china-nationalgeographic"
+      ],
       "reviewerNote": "Both sources are travel companies. A museum or UNESCO page would be stronger."
     }
   ],

@@ -14,14 +14,14 @@
       "id": "borders",
       "text": "Brazil shares a border with every country in South America except two: Chile and Ecuador.",
       "asOf": null,
-      "sources": ["brazil-sela", "brazil-nations"],
+      "sources": ["brazil-sela", "brazil-nations", "brazil-ebsco", "brazil-mercopress"],
       "reviewerNote": "Brazil also borders French Guiana, which is part of France, so sources count nine or ten neighbours."
     },
     {
       "id": "snake-island",
       "text": "A snake called the golden lancehead lives in the wild on just one small island, off the coast of Brazil.",
       "asOf": null,
-      "sources": ["brazil-icmbio", "brazil-wildlife"],
+      "sources": ["brazil-icmbio", "brazil-wildlife", "brazil-atlasobscura"],
       "reviewerNote": "The island is Queimada Grande. Superlatives about the number of snakes there vary widely, so the card gives none."
     },
     {

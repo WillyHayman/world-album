@@ -14,7 +14,13 @@
       "id": "urn",
       "text": "The stone urn on the Treasury has bullet marks. People shot at it, hoping to find treasure inside.",
       "asOf": null,
-      "sources": ["petra-visit-treasury", "petra-pdtra-treasury"],
+      "sources": [
+        "petra-visit-treasury",
+        "petra-pdtra-treasury",
+        "petra-aljazeera",
+        "petra-mymodernmet",
+        "petra-smithsonianmag"
+      ],
       "reviewerNote": "The date of the shooting is unclear: some sources say the 1800s, others the early 1900s. The building was probably a tomb."
     },
     {
@@ -28,7 +34,7 @@
       "id": "platform",
       "text": "In 2016, scientists used satellites and drones to reveal a huge stone platform near the city centre.",
       "asOf": null,
-      "sources": ["petra-natgeo-platform", "petra-npr-platform"],
+      "sources": ["petra-natgeo-platform", "petra-npr-platform", "petra-biblicalarchaeology", "petra-cbc"],
       "reviewerNote": "2016 is the year of publication. It is about 800 metres south of the centre."
     }
   ],

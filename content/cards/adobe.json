@@ -28,7 +28,7 @@
       "id": "photoshop",
       "text": "Photoshop grew from Display, a program that student Thomas Knoll began in 1987 and built with his brother.",
       "asOf": null,
-      "sources": ["adobe-umich", "adobe-chm-knoll"],
+      "sources": ["adobe-umich", "adobe-chm-knoll", "adobe-computerhistory", "adobe-ilm"],
       "reviewerNote": "Adobe licensed it later and released Photoshop 1.0 in February 1990. Check that both pages use the name Display."
     }
   ],

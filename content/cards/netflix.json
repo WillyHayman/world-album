@@ -21,14 +21,26 @@
       "id": "kibble",
       "text": "Before it opened, the company used the temporary name Kibble, an English word for dry pet food.",
       "asOf": null,
-      "sources": ["netflix-kibble-ent", "netflix-kibble-wrap"],
+      "sources": [
+        "netflix-kibble-ent",
+        "netflix-kibble-wrap",
+        "netflix-25",
+        "netflix-fortune",
+        "netflix-mentalfloss"
+      ],
       "reviewerNote": "Told by co-founder Marc Randolph, who already owned the web address kibble.com."
     },
     {
       "id": "sound",
       "text": "The \"ta-dum\" sound at the start includes a sound designer knocking his wedding ring on furniture. A goat was also considered.",
       "asOf": null,
-      "sources": ["netflix-sound-yahoo", "netflix-sound-musicradar", "netflix-sound-nerdist"],
+      "sources": [
+        "netflix-sound-yahoo",
+        "netflix-sound-musicradar",
+        "netflix-sound-nerdist",
+        "netflix-bgr",
+        "netflix-25"
+      ],
       "reviewerNote": "The designer is Lon Bender. Accounts differ on the furniture: a cabinet, a chest of drawers or a nightstand. One outlet mentions a rival story that it comes from the series House of Cards."
     }
   ],

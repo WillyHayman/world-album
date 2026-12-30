@@ -14,21 +14,21 @@
       "id": "start",
       "text": "Five people who had worked at IBM started SAP in 1972. The letters came from German words for system analysis and programs.",
       "asOf": null,
-      "sources": ["sap-history", "sap-early"],
+      "sources": ["sap-history", "sap-early", "sap-qz", "sap-heise"],
       "reviewerNote": "The original name was Systemanalyse Programmentwicklung, \"system analysis program development\"."
     },
     {
       "id": "night",
       "text": "In the early years, SAP tested its software on its customers' computers at night and at weekends, when nobody else needed them.",
       "asOf": null,
-      "sources": ["sap-early"],
+      "sources": ["sap-early", "sap-heise-2"],
       "reviewerNote": "Its first customer was the German branch of the chemical company ICI."
     },
     {
       "id": "town",
       "text": "SAP is based in the small town of Walldorf. The famous Waldorf hotel in New York got its name from this town.",
       "asOf": null,
-      "sources": ["sap-walldorf-net", "sap-walldorf-hrs"],
+      "sources": ["sap-walldorf-net", "sap-walldorf-hrs", "sap-qz", "sap-history-2"],
       "reviewerNote": "The Astor family, who built the hotel in 1893, came from Walldorf. Both sources are guides, not official: look for a town or hotel page to add."
     }
   ],

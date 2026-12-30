@@ -14,14 +14,14 @@
       "id": "carved",
       "text": "The churches were not built from blocks. People carved them out of solid rock, from the top down.",
       "asOf": null,
-      "sources": ["lalibela-unesco", "lalibela-met"],
+      "sources": ["lalibela-unesco", "lalibela-met", "lalibela-cbsnews", "lalibela-aljazeera"],
       "reviewerNote": "UNESCO supports carving from solid rock. The top-down detail is from the Met."
     },
     {
       "id": "angels",
       "text": "A legend says that people carved the churches by day, and angels continued the work at night.",
       "asOf": null,
-      "sources": ["lalibela-cnewa", "lalibela-bas"],
+      "sources": ["lalibela-cnewa", "lalibela-bas", "lalibela-smithsonian", "lalibela-pbs"],
       "reviewerNote": "Told as a legend. Tradition credits King Lalibela, about 1181 to 1221, but many scholars think the work took centuries."
     },
     {

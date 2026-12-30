@@ -28,7 +28,13 @@
       "id": "mayday",
       "text": "The emergency call \"mayday\" has nothing to do with May. It comes from the French \"m'aider\", about asking for help.",
       "asOf": null,
-      "sources": ["french-wordorigins", "french-etymonline", "french-connexion"],
+      "sources": [
+        "french-wordorigins",
+        "french-etymonline",
+        "french-connexion",
+        "french-merriam-webster",
+        "french-dictionary"
+      ],
       "reviewerNote": "Some sources give the form 'm'aidez'. The popular story that Frederick Mockford invented the call is not proven, so it was left out."
     }
   ],

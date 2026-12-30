@@ -21,14 +21,14 @@
       "id": "walking",
       "text": "In a test, 18 people with ropes made a copy of a moai \"walk\" by rocking it from side to side.",
       "asOf": null,
-      "sources": ["moai-binghamton", "moai-livescience"],
+      "sources": ["moai-binghamton", "moai-livescience", "moai-nature"],
       "reviewerNote": "The test was in 2012, with a copy of more than 4 tonnes, and was described again in a 2025 study. Not all experts agree that the real statues moved this way."
     },
     {
       "id": "eyes",
       "text": "Some moai once had eyes of white coral. A coral eye was found on the island in 1978.",
       "asOf": null,
-      "sources": ["moai-library", "moai-factum"],
+      "sources": ["moai-library", "moai-factum", "moai-nationalgeographic", "moai-smithsonianmag"],
       "reviewerNote": "Some sources give 1979 for the conclusion that the sockets held coral eyes."
     }
   ],

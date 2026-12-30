@@ -21,14 +21,23 @@
       "id": "numbers",
       "text": "Armenian letters could also be numbers. People added the values of the letters to write a number or a year.",
       "asOf": null,
-      "sources": ["armenian-alphabet-unesco", "armenian-alphabet-princeton"],
+      "sources": [
+        "armenian-alphabet-unesco",
+        "armenian-alphabet-princeton",
+        "armenian-alphabet-github",
+        "hebrew-alphabet-w3"
+      ],
       "reviewerNote": "The UNESCO page says letters were used as numbers. The Princeton-hosted library guide shows how years were written. Today Armenians use the usual digits."
     },
     {
       "id": "monument",
       "text": "In 2005 the alphabet turned 1,600. Armenia marked it with a park of 39 large letters carved from stone.",
       "asOf": null,
-      "sources": ["armenian-alphabet-atlas", "armenian-alphabet-amusingplanet"],
+      "sources": [
+        "armenian-alphabet-atlas",
+        "armenian-alphabet-amusingplanet",
+        "armenian-alphabet-atlasobscura"
+      ],
       "reviewerNote": "Near the village of Artashavan, by Mount Aragats. One source gives 2007. Some people count 38 letters, not 39."
     }
   ],

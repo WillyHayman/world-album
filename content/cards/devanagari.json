@@ -14,7 +14,7 @@
       "id": "line",
       "text": "Most letters hang from a line along the top, which joins the letters of a word together.",
       "asOf": null,
-      "sources": ["devanagari-w3c", "devanagari-ishida"],
+      "sources": ["devanagari-w3c", "devanagari-ishida", "devanagari-upenn", "devanagari-ebsco"],
       "reviewerNote": "The line is called the shirorekha. Some letters leave gaps in it. Richard Ishida also worked on the W3C pages, so these two sources are not independent. Find a third."
     },
     {

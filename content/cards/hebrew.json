@@ -14,14 +14,14 @@
       "id": "child",
       "text": "Itamar Ben-Avi, born in 1882, is often called the first child in modern times to grow up speaking Hebrew.",
       "asOf": null,
-      "sources": ["hebrew-jvl", "hebrew-currents"],
+      "sources": ["hebrew-jvl", "hebrew-currents", "hebrew-myjewishlearning"],
       "reviewerNote": "A 'first' claim, so the card says 'often called'. One source says his mother did not always keep to Hebrew."
     },
     {
       "id": "dictionary",
       "text": "Ben-Avi's father, Eliezer Ben-Yehuda, made new Hebrew words for modern life. The first one meant 'dictionary'.",
       "asOf": null,
-      "sources": ["hebrew-academy-by"],
+      "sources": ["hebrew-academy-by", "hebrew-jewishcurrents", "hebrew-myjewishlearning"],
       "reviewerNote": "The word is 'millon'."
     },
     {

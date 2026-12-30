@@ -28,7 +28,14 @@
       "id": "bluetooth",
       "text": "Ericsson engineers began work on Bluetooth in Sweden in 1994. It is named after a Viking king.",
       "asOf": null,
-      "sources": ["ericsson-bluetooth", "ericsson-bluetooth-sig"],
+      "sources": [
+        "ericsson-bluetooth-sig",
+        "ericsson-nih",
+        "ericsson-nih-2",
+        "ericsson-atlasobscura",
+        "ericsson-smithsonianmag",
+        "ericsson-cbsnews"
+      ],
       "reviewerNote": "King Harald Bluetooth. The name was suggested in 1996 by Jim Kardach of Intel, not by Ericsson. Some sources give a slightly different start year."
     }
   ],

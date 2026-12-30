@@ -14,7 +14,13 @@
       "id": "name",
       "text": "The name Google comes from googol, a word for the number 1 followed by 100 zeros.",
       "asOf": null,
-      "sources": ["google-stanford-name", "google-androidauthority"],
+      "sources": [
+        "google-stanford-name",
+        "google-androidauthority",
+        "sony-thenextweb",
+        "google-merriam-webster",
+        "google-livescience"
+      ],
       "reviewerNote": "Whether the new spelling was an accident is told in different ways, so the card does not say."
     },
     {

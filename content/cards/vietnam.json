@@ -14,21 +14,32 @@
       "id": "cave",
       "text": "Son Doong in Vietnam is the world's largest cave passage by size. It even has jungle growing inside.",
       "asOf": null,
-      "sources": ["vietnam-gwr-cave", "vietnam-livescience-cave"],
+      "sources": ["vietnam-gwr-cave", "vietnam-livescience-cave", "vietnam-cbsnews"],
       "reviewerNote": "Superlative. Guinness measures length, width and height added together; other sources use volume. A chamber in Borneo is the largest single enclosed space."
     },
     {
       "id": "puppets",
       "text": "Vietnam has a puppet theatre where the stage is water. It began in villages of the Red River Delta.",
       "asOf": null,
-      "sources": ["vietnam-tourism-puppets", "vietnam-indiana-puppets", "vietnam-vov-puppets"],
+      "sources": [
+        "vietnam-tourism-puppets",
+        "vietnam-indiana-puppets",
+        "vietnam-vov-puppets",
+        "vietnam-vietnam"
+      ],
       "reviewerNote": "The date is left out: most sources say 11th century, others 10th or 12th."
     },
     {
       "id": "egg-coffee",
       "text": "Hanoi is known for egg coffee. A barman is said to have invented it in 1946, when milk was hard to find.",
       "asOf": null,
-      "sources": ["vietnam-atlas-coffee", "vietnam-mentalfloss-coffee"],
+      "sources": [
+        "vietnam-atlas-coffee",
+        "vietnam-mentalfloss-coffee",
+        "vietnam-fortune",
+        "vietnam-vnexpress",
+        "vietnam-atlasobscura"
+      ],
       "reviewerNote": "The story comes mostly from the family of the inventor, Nguyen Van Giang, so the card says 'is said to'."
     }
   ],

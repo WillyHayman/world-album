@@ -21,14 +21,20 @@
       "id": "family",
       "text": "Amharic is a relative of Arabic and Hebrew. All three are Semitic languages.",
       "asOf": null,
-      "sources": ["amharic-cambridge", "amharic-springer"],
+      "sources": [
+        "amharic-cambridge",
+        "amharic-springer",
+        "amharic-wals",
+        "amharic-ebsco",
+        "amharic-ling-app"
+      ],
       "reviewerNote": null
     },
     {
       "id": "verb",
       "text": "The verb usually comes last in an Amharic sentence. The order is like \"I coffee drink\".",
       "asOf": null,
-      "sources": ["amharic-aethiopica", "amharic-kiraz"],
+      "sources": ["amharic-aethiopica", "amharic-kiraz", "amharic-wals-2", "amharic-ling-app"],
       "reviewerNote": "Other orders exist, so keep 'usually'. The English example is ours, not from a source."
     }
   ],

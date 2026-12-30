@@ -21,14 +21,26 @@
       "id": "newspaper",
       "text": "In 1828 it was used in the Cherokee Phoenix, the first Native American newspaper in the United States.",
       "asOf": null,
-      "sources": ["cherokee-syllabary-georgia", "cherokee-syllabary-uga", "cherokee-syllabary-oklahoma"],
+      "sources": [
+        "cherokee-syllabary-georgia",
+        "cherokee-syllabary-uga",
+        "cherokee-syllabary-oklahoma",
+        "cherokee-syllabary-ebsco",
+        "cherokee-syllabary-smithsonianmag"
+      ],
       "reviewerNote": "A 'first' claim. The paper was printed in both Cherokee and English. The first issue is dated 21 February 1828."
     },
     {
       "id": "iphone",
       "text": "Since 2010, people have been able to type Cherokee letters on an iPhone. The Cherokee Nation worked with Apple on this.",
       "asOf": null,
-      "sources": ["cherokee-syllabary-npr", "cherokee-syllabary-upi", "cherokee-syllabary-apple"],
+      "sources": [
+        "cherokee-syllabary-npr",
+        "cherokee-syllabary-upi",
+        "cherokee-syllabary-apple",
+        "cherokee-syllabary-cbc",
+        "cherokee-syllabary-apple-2"
+      ],
       "reviewerNote": "The September 2010 release came from the Cherokee Nation. Apple's 2026 page confirms the keyboard, not the 2010 date."
     }
   ],

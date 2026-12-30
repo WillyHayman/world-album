@@ -14,7 +14,7 @@
       "id": "power",
       "text": "The first ARM chip, tested in 1985, ran with no power supply connected. Leaking current was enough.",
       "asOf": null,
-      "sources": ["arm-register", "arm-ieee"],
+      "sources": ["arm-register", "arm-ieee", "arm-arm"],
       "reviewerNote": "Made at Acorn Computers, before the company Arm existed. The current leaked in from nearby circuits. Check that the IEEE Spectrum page also tells this story."
     },
     {

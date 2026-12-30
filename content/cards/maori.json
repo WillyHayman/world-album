@@ -14,14 +14,14 @@
       "id": "tupaia",
       "text": "In 1769, Tupaia, a Tahitian on Captain Cook's ship, could talk with Māori people. Their languages were similar.",
       "asOf": null,
-      "sources": ["maori-teara-tupaia", "maori-nhm"],
+      "sources": ["maori-teara-tupaia", "maori-nhm", "maori-nationalgeographic", "maori-pbs"],
       "reviewerNote": "Tupaia came from Raiatea and joined the ship in Tahiti, so 'Tahitian' could be made more exact."
     },
     {
       "id": "nest",
       "text": "To help save the language, families began preschools called \"language nests\". The first opened in 1982.",
       "asOf": null,
-      "sources": ["maori-nzhistory", "maori-kohanga"],
+      "sources": ["maori-nzhistory", "maori-kohanga", "maori-kohanga-2", "maori-nationalgeographic-2"],
       "reviewerNote": "Kōhanga reo in Māori. The first was Pukeatua in Wainuiomata, April 1982. Government officials and elders also helped start the movement."
     },
     {

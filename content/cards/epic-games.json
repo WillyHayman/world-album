@@ -21,7 +21,12 @@
       "id": "zzt",
       "text": "Its first game, ZZT, used text symbols as pictures. In 2009, 18 years later, Sweeney's father still posted copies to buyers.",
       "asOf": null,
-      "sources": ["epic-games-howtogeek", "epic-games-gamedeveloper", "epic-games-slashdot"],
+      "sources": [
+        "epic-games-howtogeek",
+        "epic-games-gamedeveloper",
+        "epic-games-slashdot",
+        "epic-games-gamesbeat"
+      ],
       "reviewerNote": "ZZT came out in January 1991. The detail about his father comes from Sweeney's own 2009 interview, which Slashdot quotes."
     },
     {

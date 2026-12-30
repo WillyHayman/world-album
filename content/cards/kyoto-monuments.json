@@ -14,7 +14,12 @@
       "id": "garden",
       "text": "A garden at Ryoan-ji temple has 15 stones. From the ground, you can never see all of them at once.",
       "asOf": null,
-      "sources": ["kyoto-monuments-ryoanji", "kyoto-monuments-natgeo"],
+      "sources": [
+        "kyoto-monuments-ryoanji",
+        "kyoto-monuments-natgeo",
+        "kyoto-monuments-kyoto",
+        "kyoto-monuments-japantimes"
+      ],
       "reviewerNote": "Sources agree that at least one stone is always hidden. Some say all 15 can be seen from above."
     },
     {

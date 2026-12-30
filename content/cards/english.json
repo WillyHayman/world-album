@@ -14,21 +14,27 @@
       "id": "run",
       "text": "An editor of the Oxford English Dictionary spent nine months on the verb \"run\". He counted 645 meanings.",
       "asOf": "2011",
-      "sources": ["english-npr", "english-mentalfloss"],
+      "sources": ["english-npr", "english-mentalfloss", "english-irishtimes"],
       "reviewerNote": "The editor is Peter Gilliver. The number is for the verb only, and may have changed since."
     },
     {
       "id": "pilots",
       "text": "Pilots and air traffic controllers on international flights must show that they can speak and understand English.",
       "asOf": null,
-      "sources": ["english-icao", "english-skybrary"],
+      "sources": ["english-icao", "english-skybrary", "english-gulfnews"],
       "reviewerNote": "The rule has applied since 2008. Pilots may also use the local language of the ground station."
     },
     {
       "id": "goodbye",
       "text": "The word \"goodbye\" began as a longer phrase: \"God be with ye\". \"Ye\" is an old word for \"you\".",
       "asOf": null,
-      "sources": ["english-etymonline", "english-dictionary"],
+      "sources": [
+        "english-etymonline",
+        "english-dictionary",
+        "english-dictionary-2",
+        "english-merriam-webster",
+        "english-merriam-webster-2"
+      ],
       "reviewerNote": "The oldest short forms are from the late 1500s."
     }
   ],

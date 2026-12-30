@@ -14,14 +14,14 @@
       "id": "crowdfunding",
       "text": "Its founders first wanted to build a website to raise money for good causes. Taking payments online was too hard.",
       "asOf": null,
-      "sources": ["razorpay-inc42", "razorpay-yc", "razorpay-entrepreneur"],
+      "sources": ["razorpay-inc42", "razorpay-yc", "razorpay-entrepreneur", "razorpay-techcrunch"],
       "reviewerNote": "Sources give 2013 or 2014 for this first project. That difficulty led them to build Razorpay."
     },
     {
       "id": "banks",
       "text": "Co-founder Harshil Mathur says that nearly 100 banks turned Razorpay down at the start.",
       "asOf": null,
-      "sources": ["razorpay-bt", "razorpay-ys"],
+      "sources": ["razorpay-bt", "razorpay-ys", "razorpay-razorpay", "razorpay-techcrunch"],
       "reviewerNote": null
     },
     {

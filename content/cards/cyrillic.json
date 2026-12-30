@@ -14,21 +14,21 @@
       "id": "cyril",
       "text": "It is named after Saint Cyril, but most experts think his followers created it, in Bulgaria.",
       "asOf": null,
-      "sources": ["cyrillic-ebsco", "cyrillic-worldhistory"],
+      "sources": ["cyrillic-ebsco", "cyrillic-worldhistory", "cyrillic-ling-app"],
       "reviewerNote": "Cyril and his brother Methodius made an earlier script, Glagolitic, in about 863. A few scholars disagree about the order."
     },
     {
       "id": "euro",
       "text": "Newer euro banknotes also show the word \"euro\" in Cyrillic letters: ЕВРО. The first one came out in 2013.",
       "asOf": null,
-      "sources": ["cyrillic-ecb", "cyrillic-novinite"],
+      "sources": ["cyrillic-ecb", "cyrillic-novinite", "cyrillic-europa", "cyrillic-europa-2"],
       "reviewerNote": "The first was the new 5 euro note. Bulgaria, which uses Cyrillic, joined the EU in 2007 and the euro in 2026."
     },
     {
       "id": "holiday",
       "text": "Every year on 24 May, Bulgaria has a public holiday for its alphabet, education and culture.",
       "asOf": null,
-      "sources": ["cyrillic-bnt", "cyrillic-bta"],
+      "sources": ["cyrillic-bnt", "cyrillic-bta", "cyrillic-ling-app-2"],
       "reviewerNote": "The official name, changed in 2020, also honours Saints Cyril and Methodius."
     }
   ],

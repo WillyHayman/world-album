@@ -14,21 +14,27 @@
       "id": "yearbooks",
       "text": "Before Canva, two of its founders made an online tool for designing school yearbooks. It launched in 2007.",
       "asOf": null,
-      "sources": ["canva-vivatech"],
+      "sources": ["canva-vivatech", "canva-techcrunch", "canva-gulfnews", "canva-exame"],
       "reviewerNote": "The tool was Fusion Books, by Melanie Perkins and Cliff Obrecht. Fortune gives 2011 for its launch. Canva's own pages say 2007."
     },
     {
       "id": "rejections",
       "text": "More than 100 investors said no to co-founder Melanie Perkins. Getting the first yes took three years.",
       "asOf": null,
-      "sources": ["canva-inc", "canva-fortune", "canva-smartcompany"],
+      "sources": ["canva-inc", "canva-fortune", "canva-smartcompany", "canva-gulfnews"],
       "reviewerNote": "Over 100 is a round figure repeated by several outlets. Still a private company in late 2026: press reports expect a listing in 2027 or later. Recheck every three months."
     },
     {
       "id": "languages",
       "text": "The first language it added after English was Spanish, in 2016. It now works in more than 100 languages.",
       "asOf": "2026-12",
-      "sources": ["canva-vivatech", "canva-about"],
+      "sources": [
+        "canva-vivatech",
+        "canva-about",
+        "canva-fortune",
+        "canva-techcrunch-2",
+        "canva-techcrunch-3"
+      ],
       "reviewerNote": "Canva's pages differ on when it reached 100 languages, so the card gives no year for that."
     }
   ],

@@ -14,7 +14,7 @@
       "id": "iceland",
       "text": "In 2017, DeepL trained its translator on a supercomputer in Iceland. Its power came from water and from heat under the ground.",
       "asOf": null,
-      "sources": ["deepl-dcd", "deepl-insidehpc", "deepl-top500"],
+      "sources": ["deepl-dcd", "deepl-insidehpc", "deepl-top500", "deepl-heise"],
       "reviewerNote": "The computer stood in the Verne Global data centre. DeepL later added one in Sweden. Not known if it still uses Iceland."
     },
     {

@@ -14,14 +14,20 @@
       "id": "coffee",
       "text": "The idea came from a coffee shop. Its owners paid high fees when they bought cups and labels from China.",
       "asOf": null,
-      "sources": ["airwallex-about", "airwallex-cnbc", "airwallex-contrary"],
+      "sources": [
+        "airwallex-about",
+        "airwallex-cnbc",
+        "airwallex-contrary",
+        "airwallex-techcrunch",
+        "airwallex-kr-asia"
+      ],
       "reviewerNote": "The cups and labels are named by Contrary Research. The company's own page confirms the Melbourne coffee shop and the trouble with overseas payments."
     },
     {
       "id": "investor",
       "text": "Co-founder Lucy Liu put 1 million US dollars into the idea in 2015, when she barely knew co-founder Jack Zhang.",
       "asOf": null,
-      "sources": ["airwallex-forbes-au", "airwallex-tatler"],
+      "sources": ["airwallex-forbes-au", "airwallex-tatler", "airwallex-fortune", "airwallex-fortune-2"],
       "reviewerNote": "'Barely knew' comes from Forbes Australia. Sources disagree on whether it was agreed at a dinner or in the coffee shop, and Fortune says she first offered 2 million."
     },
     {

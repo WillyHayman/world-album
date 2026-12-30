@@ -14,21 +14,28 @@
       "id": "doughnuts",
       "text": "In 2015, Rappi's founders gave free doughnuts to people in Bogotá who downloaded their app.",
       "asOf": null,
-      "sources": ["rappi-careers", "rappi-lavca"],
+      "sources": ["rappi-careers", "rappi-lavca", "rappi-restofworld"],
       "reviewerNote": "Accounts differ on the place: a parking lot, tents or the street. The Rappi page does not name the city in the search summary; LAVCA does."
     },
     {
       "id": "cash",
       "text": "Couriers do not only bring food. If customers run out of cash, Rappi can deliver that too.",
       "asOf": "2026-12",
-      "sources": ["rappi-appstore", "rappi-fortune"],
+      "sources": ["rappi-appstore", "rappi-fortune", "rappi-techcrunch", "rappi-restofworld-2"],
       "reviewerNote": "From the app's own store listing. Check that the service is still offered, and in which countries."
     },
     {
       "id": "countries",
       "text": "Rappi began in Colombia and now works in nine countries in Latin America.",
       "asOf": "2026-12",
-      "sources": ["rappi-about", "rappi-valora", "rappi-forbes-co"],
+      "sources": [
+        "rappi-about",
+        "rappi-valora",
+        "rappi-exame",
+        "rappi-techcrunch",
+        "rappi-prnewswire",
+        "rappi-restofworld"
+      ],
       "reviewerNote": "Rappi lists Argentina, Brazil, Chile, Colombia, Costa Rica, Ecuador, Mexico, Peru and Uruguay. In December 2026 the press reported a possible sale, perhaps only of the Brazil business. The CEO denied it. Recheck the count and the ownership before publishing."
     }
   ],
