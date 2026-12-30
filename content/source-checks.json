@@ -515,6 +515,14 @@
     "enough": false,
     "note": ""
   },
+  "zipline.blood": {
+    "opened": "2026-12-30",
+    "sources": {
+      "zipline-itu": "part"
+    },
+    "enough": false,
+    "note": "Confirms blood flown to hospitals in Rwanda and the parachutes. The starting year was not found."
+  },
   "zipline.toy": {
     "opened": "2026-12-30",
     "sources": {
